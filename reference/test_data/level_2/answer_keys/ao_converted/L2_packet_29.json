@@ -1,0 +1,84 @@
+{
+  "case": "L2_packet_29",
+  "claim_id": "SYN-L2-029",
+  "level": 2,
+  "line": "CGL",
+  "note": "Converted from Auto-Owners' 'Level 2 Claim Packet 29 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-07-25",
+      "event_type": "loss",
+      "summary": "Loss occurred: landscaper property damage",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-29",
+      "ao_event_label": "Loss occurred: landscaper property damage"
+    },
+    {
+      "event_date": "2026-07-27",
+      "event_type": "repair",
+      "summary": "emergency service completed",
+      "source": [
+        "02_Adjuster_Diary",
+        "09_Service_Invoice"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-28",
+      "ao_event_label": "emergency service completed"
+    },
+    {
+      "event_date": "2026-07-30",
+      "event_type": "inspection",
+      "summary": "adjuster inspected",
+      "source": [
+        "03_Insured_Email",
+        "07_Incident_Report"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-08-03",
+      "ao_event_label": "adjuster inspected"
+    },
+    {
+      "event_date": "2026-08-03",
+      "event_type": "estimate",
+      "summary": "estimate received",
+      "source": [
+        "04_Vendor_Work_Order",
+        "08_Contractor_Letter"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-08-06",
+      "ao_event_label": "estimate received"
+    },
+    {
+      "event_date": "2026-08-08",
+      "event_type": "repair",
+      "summary": "restoration completed",
+      "source": [
+        "05_Inspection_Report"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-08-16",
+      "ao_event_label": "restoration completed"
+    },
+    {
+      "event_date": "2026-08-15",
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": [
+        "06_Payment_Advice"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-08-26",
+      "ao_event_label": "payment issued"
+    }
+  ]
+}

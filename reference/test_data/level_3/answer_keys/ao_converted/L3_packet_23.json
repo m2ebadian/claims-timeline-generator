@@ -1,0 +1,83 @@
+{
+  "case": "L3_packet_23",
+  "claim_id": "SYN-L3-023-2026",
+  "level": 3,
+  "line": "CGL",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 23 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-06-10",
+      "event_type": "loss",
+      "summary": "visitor tripped",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-06",
+      "ao_event_label": "visitor tripped"
+    },
+    {
+      "event_date": "2026-06-10",
+      "event_type": "other",
+      "summary": "staff incident report",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-06-02",
+      "ao_event_label": "staff incident report"
+    },
+    {
+      "event_date": "2026-06-10",
+      "event_type": "other",
+      "summary": "claimant urgent care",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-06-13",
+      "ao_event_label": "claimant urgent care",
+      "date_text": "ten days ago"
+    },
+    {
+      "event_date": "2026-06-10",
+      "event_type": "inspection",
+      "summary": "site inspection",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-08",
+      "ao_event_label": "site inspection"
+    },
+    {
+      "event_date": "2026-06-10",
+      "event_type": "contact",
+      "summary": "witness interview",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-06-14",
+      "ao_event_label": "witness interview",
+      "date_text": "one week ago"
+    },
+    {
+      "event_date": "2026-06-10",
+      "event_type": "decision",
+      "summary": "liability evaluation",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-06-10",
+      "ao_event_label": "liability evaluation"
+    }
+  ]
+}

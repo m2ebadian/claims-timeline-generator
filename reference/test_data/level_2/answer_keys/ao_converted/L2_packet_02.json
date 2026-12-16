@@ -1,0 +1,87 @@
+{
+  "case": "L2_packet_02",
+  "claim_id": "SYN-L2-002",
+  "level": 2,
+  "line": "Homeowners",
+  "note": "Converted from Auto-Owners' 'Level 2 Claim Packet 2 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-01-17",
+      "event_type": "loss",
+      "summary": "Loss occurred: burst kitchen supply line",
+      "source": [
+        "01_First_Notice_of_Loss",
+        "08_Contractor_Letter"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-01-18",
+      "ao_event_label": "Loss occurred: burst kitchen supply line"
+    },
+    {
+      "event_date": "2026-01-19",
+      "event_type": "repair",
+      "summary": "emergency service completed",
+      "source": [
+        "02_Adjuster_Diary",
+        "07_Incident_Report",
+        "10_Recorded_Call_Summary"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-01-29",
+      "ao_event_label": "emergency service completed"
+    },
+    {
+      "event_date": "2026-01-22",
+      "event_type": "inspection",
+      "summary": "adjuster inspected",
+      "source": [
+        "03_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-01-31",
+      "ao_event_label": "adjuster inspected"
+    },
+    {
+      "event_date": "2026-01-26",
+      "event_type": "estimate",
+      "summary": "estimate received",
+      "source": [
+        "04_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-01-28",
+      "ao_event_label": "estimate received"
+    },
+    {
+      "event_date": "2026-01-31",
+      "event_type": "repair",
+      "summary": "restoration completed",
+      "source": [
+        "05_Inspection_Report",
+        "09_Service_Invoice"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-02-01",
+      "ao_event_label": "restoration completed"
+    },
+    {
+      "event_date": "2026-02-07",
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": [
+        "06_Payment_Advice",
+        "07_Incident_Report",
+        "10_Recorded_Call_Summary"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-02-13",
+      "ao_event_label": "payment issued"
+    }
+  ]
+}

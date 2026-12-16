@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-2261013d821a5e10837017bec668c27d",
+  "level": 2,
+  "line_of_business": "BOP",
+  "claim_id": "SYN-L2-016",
+  "origin": "reference/test_data/level_2/Packet C/Ground Truth/Level 2 Claim Packet 16 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-04-25",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Loss occurred: salon burglary",
+      "source": "art-93c334cb718c57d989828a4020f0cada",
+      "artifact_date": "2026-04-27",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-93c334cb718c57d989828a4020f0cada",
+          "artifact_date": "2026-04-27",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-04-27",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "claim reported",
+      "source": "art-6484289551a7553d98cfe4ae23d846f6",
+      "artifact_date": "2026-04-30",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-6484289551a7553d98cfe4ae23d846f6",
+          "artifact_date": "2026-04-30",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-04-30",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "inspection completed",
+      "source": "art-3c4c8cbb545a58fbb42719bf3cacaf63",
+      "artifact_date": "2026-05-08",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-3c4c8cbb545a58fbb42719bf3cacaf63",
+          "artifact_date": "2026-05-08",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-2062b4c253c95617968b464e3f4efbf4",
+          "artifact_date": "2026-05-03",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-05-04",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "estimate prepared",
+      "source": "art-6f5ef42782f0503ba21510fb0cd0c349",
+      "artifact_date": "2026-05-05",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-6f5ef42782f0503ba21510fb0cd0c349",
+          "artifact_date": "2026-05-05",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-05-09",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "repairs authorized",
+      "source": "art-a483d47e0b465effa5ba37f6982ea096",
+      "artifact_date": "2026-05-17",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-a483d47e0b465effa5ba37f6982ea096",
+          "artifact_date": "2026-05-17",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-05-16",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": "art-db1f7975807653fcbba979e3631d8f34",
+      "artifact_date": "2026-05-22",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-db1f7975807653fcbba979e3631d8f34",
+          "artifact_date": "2026-05-22",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-2ee8fe70e38652ab94b5ac769eb67204",
+          "artifact_date": "2026-05-26",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

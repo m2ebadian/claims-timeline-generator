@@ -1,0 +1,28 @@
+{
+  "note": "Developer-reviewed date links for one saved run of Level 4 Claim Packet 1. NOT official AO ground truth, and only valid for that run.",
+  "case_id": "case-afe94ff2ab355aa3a077f9d0283b4999",
+  "case_sha256": "4f7761f05016f5e23b42ba47ef38933e3e53014ff18cba2d7a765c78bcfe2a76",
+  "extraction_sha256": "45f596be5c91b18eedfce33b442000c08c0ed327ee6a4b5a33abe67af24bfbec",
+  "links": [
+    {
+      "dependent_index": 5,
+      "dependent_artifact_id": "art-a275c8b744485854933088a63155e736",
+      "dependent_event_index": 2,
+      "anchor_index": 2,
+      "anchor_artifact_id": "art-c8cb022961405f5591b4d8abdd872296",
+      "anchor_event_index": 0,
+      "reference_id": "INSP-001-A",
+      "offset_days": 0
+    },
+    {
+      "dependent_index": 8,
+      "dependent_artifact_id": "art-4e980f2e4e3f5fb083868dc5a31de0db",
+      "dependent_event_index": 0,
+      "anchor_index": 6,
+      "anchor_artifact_id": "art-4c7c46517f0458efb8331ec1570ef435",
+      "anchor_event_index": 0,
+      "reference_id": "WO-001-B",
+      "offset_days": 3
+    }
+  ]
+}

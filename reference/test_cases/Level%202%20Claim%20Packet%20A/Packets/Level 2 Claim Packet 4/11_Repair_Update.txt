@@ -1,0 +1,7 @@
+Repair Update
+
+Claim: SYN-L2-004
+Policy line: BOP
+Loss category: retail sprinkler discharge
+Document date: February 25, 2026
+Event referenced: Payment issued on February 21, 2026. 

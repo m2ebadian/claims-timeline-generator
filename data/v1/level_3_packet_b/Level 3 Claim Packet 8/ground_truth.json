@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-8f7e08631612566392c6b336bee971a0",
+  "level": 3,
+  "line_of_business": "Homeowners",
+  "claim_id": "SYN-L3-008-2026",
+  "origin": "reference/test_data/level_3/Packet B/Ground Truth/Level 3 Claim Packet 8 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-03-12",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "wind damage discovered",
+      "source": "art-56fefa6e7f8a55b682237ecf90f455dc",
+      "artifact_date": "2026-03-08",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-56fefa6e7f8a55b682237ecf90f455dc",
+          "artifact_date": "2026-03-08",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-03-12",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "two days ago",
+      "event_type": "repair",
+      "summary": "emergency tarp",
+      "source": "art-1346e681e3e7527286f938176b39b113",
+      "artifact_date": "2026-03-06",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-1346e681e3e7527286f938176b39b113",
+          "artifact_date": "2026-03-06",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "two days ago (anchor 2026-03-06)"
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-03-12",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "five days ago",
+      "event_type": "contact",
+      "summary": "claim reported",
+      "source": "art-756d6f110a7d54cba9fe03947996afc7",
+      "artifact_date": "2026-03-10",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-756d6f110a7d54cba9fe03947996afc7",
+          "artifact_date": "2026-03-10",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "five days ago (anchor 2026-03-10)"
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-03-12",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "roofer inspection",
+      "source": "art-48d1e7a25e4950cf8af2732123ba5de3",
+      "artifact_date": "2026-03-08",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-48d1e7a25e4950cf8af2732123ba5de3",
+          "artifact_date": "2026-03-08",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-03-12",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "two days ago",
+      "event_type": "inspection",
+      "summary": "adjuster inspection",
+      "source": "art-22b5b1059a4d5533990fbd285fe0af41",
+      "artifact_date": "2026-03-11",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-22b5b1059a4d5533990fbd285fe0af41",
+          "artifact_date": "2026-03-11",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "two days ago (anchor 2026-03-11)"
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-03-12",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "roof replacement",
+      "source": "art-99e19e75581855b8bb2ca01109801f0b",
+      "artifact_date": "2026-03-12",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-99e19e75581855b8bb2ca01109801f0b",
+          "artifact_date": "2026-03-12",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

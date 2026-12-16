@@ -1,0 +1,106 @@
+{
+  "case": "L3-MINT-02",
+  "level": 3,
+  "what_makes_it_hard": "Nearly every date is relative ('this past Saturday', 'three days ago', 'last Friday'); inspection slipped a day from plan; 'restoration starts next week' is a plan, not an event",
+  "events": [
+    {
+      "event_date": "2026-07-11",
+      "event_type": "loss",
+      "summary": "Basement flooded after sump pump failure",
+      "source": [
+        "01_FNOL"
+      ],
+      "source_excerpt": "Insured reports the basement flooded early this past Saturday after the sump pump failed during heavy rain."
+    },
+    {
+      "event_date": "2026-07-13",
+      "event_type": "contact",
+      "summary": "Claim called in",
+      "source": [
+        "01_FNOL"
+      ],
+      "source_excerpt": "Claim called in today at 9:10 AM."
+    },
+    {
+      "event_date": "2026-07-13",
+      "event_type": "repair",
+      "summary": "Mitigation crew began water extraction",
+      "source": [
+        "02_Mitigation_Work_Order"
+      ],
+      "source_excerpt": "Our crew arrived three days ago and began water extraction."
+    },
+    {
+      "event_date": "2026-07-14",
+      "event_type": "contact",
+      "summary": "Adjuster spoke with insured",
+      "source": [
+        "03_Adjuster_Activity_Log"
+      ],
+      "source_excerpt": "Spoke with Ruth Okafor."
+    },
+    {
+      "event_date": "2026-07-16",
+      "event_type": "repair",
+      "summary": "Drying equipment removed",
+      "source": [
+        "02_Mitigation_Work_Order"
+      ],
+      "source_excerpt": "Drying equipment was removed today after final moisture readings."
+    },
+    {
+      "event_date": "2026-07-17",
+      "event_type": "inspection",
+      "summary": "Basement inspected (one day later than planned)",
+      "source": [
+        "03_Adjuster_Activity_Log"
+      ],
+      "source_excerpt": "Inspection completed this morning, one day later than planned."
+    },
+    {
+      "event_date": "2026-07-21",
+      "event_type": "estimate",
+      "summary": "Restoration estimate of $8,090 prepared",
+      "source": [
+        "04_Repair_Estimate"
+      ],
+      "source_excerpt": "Prepared: 07/21/26"
+    },
+    {
+      "event_date": "2026-07-22",
+      "event_type": "contact",
+      "summary": "Adjuster discussed coverage by phone",
+      "source": [
+        "05_Coverage_Letter"
+      ],
+      "source_excerpt": "As we discussed by phone yesterday, we have completed our review."
+    },
+    {
+      "event_date": "2026-07-23",
+      "event_type": "decision",
+      "summary": "Water damage covered; sump pump not covered",
+      "source": [
+        "05_Coverage_Letter"
+      ],
+      "source_excerpt": "the resulting water damage to the finished basement is covered"
+    },
+    {
+      "event_date": "2026-07-28",
+      "event_type": "payment",
+      "summary": "Payment of $7,590 issued",
+      "source": [
+        "06_Payment_Letter"
+      ],
+      "source_excerpt": "Payment for covered repairs was issued today."
+    },
+    {
+      "event_date": "2026-07-31",
+      "event_type": "other",
+      "summary": "Insured received payment check",
+      "source": [
+        "07_Insured_Email"
+      ],
+      "source_excerpt": "The check came in the mail last Friday."
+    }
+  ]
+}

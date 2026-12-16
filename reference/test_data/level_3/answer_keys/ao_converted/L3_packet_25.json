@@ -1,0 +1,108 @@
+{
+  "case": "L3_packet_25",
+  "claim_id": "SYN-L3-025-2026",
+  "level": 3,
+  "line": "Personal Auto",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 25 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-06-30",
+      "event_type": "loss",
+      "summary": "hail impact",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-16",
+      "ao_event_label": "hail impact"
+    },
+    {
+      "event_date": "2026-06-30",
+      "event_type": "contact",
+      "summary": "glass vendor contacted",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-06-14",
+      "ao_event_label": "glass vendor contacted"
+    },
+    {
+      "event_date": "2026-06-30",
+      "event_type": "contact",
+      "summary": "claim filed",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-06-20",
+      "ao_event_label": "claim filed",
+      "date_text": "five days ago"
+    },
+    {
+      "event_date": "2026-06-30",
+      "event_type": "inspection",
+      "summary": "photo review",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-20",
+      "ao_event_label": "photo review"
+    },
+    {
+      "event_date": "2026-06-30",
+      "event_type": "repair",
+      "summary": "glass service",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-06-22",
+      "ao_event_label": "glass service",
+      "date_text": "three days ago"
+    },
+    {
+      "event_date": "2026-06-30",
+      "event_type": "estimate",
+      "summary": "dent estimate",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-06-22",
+      "ao_event_label": "dent estimate"
+    },
+    {
+      "event_date": "2026-06-30",
+      "event_type": "repair",
+      "summary": "dent repair",
+      "source": [
+        "07_Contractor_Status"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-07-05",
+      "ao_event_label": "dent repair",
+      "date_text": "ten days ago"
+    },
+    {
+      "event_date": "2026-06-30",
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": [
+        "08_Claim_Review"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-06-30",
+      "ao_event_label": "payment issued"
+    }
+  ]
+}

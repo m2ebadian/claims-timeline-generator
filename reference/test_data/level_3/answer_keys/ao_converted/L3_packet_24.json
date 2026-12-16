@@ -1,0 +1,84 @@
+{
+  "case": "L3_packet_24",
+  "claim_id": "SYN-L3-024-2026",
+  "level": 3,
+  "line": "Commercial Property / TPP",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 24 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-06-16",
+      "event_type": "loss",
+      "summary": "racking impact",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-10",
+      "ao_event_label": "racking impact"
+    },
+    {
+      "event_date": "2026-06-16",
+      "event_type": "other",
+      "summary": "warehouse shutdown",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-06-10",
+      "ao_event_label": "warehouse shutdown",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-06-16",
+      "event_type": "inspection",
+      "summary": "safety inspection",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-06-12",
+      "ao_event_label": "safety inspection",
+      "date_text": "three days ago"
+    },
+    {
+      "event_date": "2026-06-16",
+      "event_type": "inspection",
+      "summary": "engineer assessment",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-14",
+      "ao_event_label": "engineer assessment"
+    },
+    {
+      "event_date": "2026-06-16",
+      "event_type": "other",
+      "summary": "inventory relocation",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-06-15",
+      "ao_event_label": "inventory relocation",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-06-16",
+      "event_type": "estimate",
+      "summary": "repair quote",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-06-16",
+      "ao_event_label": "repair quote"
+    }
+  ]
+}

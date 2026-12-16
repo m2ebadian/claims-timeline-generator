@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-007,2026-02-21,Loss occurred: parking lot sideswipe,Referenced,01_First_Notice_of_Loss.docx; 15_Followup_Message.csv,2026-02-26; 2026-03-01,Personal Auto
+SYN-L2-007,2026-02-23,claim reported,Referenced,02_Adjuster_Diary.jpg; 09_Service_Invoice.jpg; 10_Recorded_Call_Summary.txt; 13_Field_Note.docx,2026-03-03; 2026-03-06; 2026-03-16; 2026-03-26,Personal Auto
+SYN-L2-007,2026-02-26,inspection completed,Referenced,03_Insured_Email.txt,2026-03-04,Personal Auto
+SYN-L2-007,2026-03-02,estimate prepared,Referenced,04_Vendor_Work_Order.docx; 07_Incident_Report.docx; 12_Third_Party_Letter.txt; 14_Claim_Activity.jpg,2026-03-08; 2026-03-04; 2026-03-05; 2026-03-12,Personal Auto
+SYN-L2-007,2026-03-07,repairs authorized,Referenced,05_Inspection_Report.txt; 08_Contractor_Letter.txt,2026-03-18; 2026-03-17,Personal Auto
+SYN-L2-007,2026-03-14,payment issued,Referenced,06_Payment_Advice.jpg; 10_Recorded_Call_Summary.txt; 11_Repair_Update.csv; 13_Field_Note.docx,2026-03-16; 2026-03-16; 2026-03-20; 2026-03-26,Personal Auto

@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-024,2026-06-20,Loss occurred: apartment complex pipe burst,Referenced,01_First_Notice_of_Loss.txt; 07_Incident_Report.txt; 11_Repair_Update.docx,2026-06-26; 2026-06-22; 2026-06-25,Commercial Property / TPP
+SYN-L2-024,2026-06-22,incident report filed,Referenced,02_Adjuster_Diary.csv; 09_Service_Invoice.pdf; 10_Recorded_Call_Summary.txt; 13_Field_Note.docx,2026-06-23; 2026-07-04; 2026-07-15; 2026-07-04,Commercial Property / TPP
+SYN-L2-024,2026-06-25,third party contacted,Referenced,03_Insured_Email.csv; 12_Third_Party_Letter.txt,2026-07-02; 2026-07-04,Commercial Property / TPP
+SYN-L2-024,2026-06-29,assessment completed,Referenced,04_Vendor_Work_Order.docx; 13_Field_Note.docx,2026-07-04; 2026-07-04,Commercial Property / TPP
+SYN-L2-024,2026-07-04,review concluded,Referenced,05_Inspection_Report.pdf; 08_Contractor_Letter.txt; 14_Claim_Activity.csv,2026-07-06; 2026-07-08; 2026-07-14,Commercial Property / TPP
+SYN-L2-024,2026-07-11,settlement paid,Referenced,06_Payment_Advice.docx; 10_Recorded_Call_Summary.txt,2026-07-14; 2026-07-15,Commercial Property / TPP

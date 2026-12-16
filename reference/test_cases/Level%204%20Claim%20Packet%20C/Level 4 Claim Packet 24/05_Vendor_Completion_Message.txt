@@ -1,0 +1,8 @@
+Claim: SYN-L4-024
+Policy line: CGL
+Loss description: completed-work water damage
+Record date: July 25, 2026
+
+RE: WO-024-B
+Work for WO-024-B was completed 2 calendar days after the start date recorded on the work order.
+The completion message does not separately list the completion date.

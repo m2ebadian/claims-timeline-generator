@@ -1,0 +1,7 @@
+First Notice of Loss
+
+Claim: SYN-L2-028
+Policy line: BOP
+Loss category: bookstore storefront impact
+Document date: July 23, 2026
+Event referenced: Loss occurred: bookstore storefront impact on July 18, 2026. 

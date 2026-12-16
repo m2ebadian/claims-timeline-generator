@@ -1,0 +1,274 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-b8c5bfd0d99d50a8a43e561e52791d24",
+  "level": 4,
+  "line_of_business": "Personal Auto",
+  "claim_id": null,
+  "origin": "reference/test_data/level_1/answer_keys/auto_claim_test_cases/L1test-MINT-05.json (hand-written by Mint Menakanit; converted by eval/import_mint_keys.py)",
+  "events": [
+    {
+      "event_id": "l1test-mint-05-01",
+      "event_date": "2026-05-04",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Sideswiped while merging on I-496",
+      "source": "art-54939f2030d1534c9ffe4dc85245ec41",
+      "artifact_date": null,
+      "source_excerpt": "Date of Loss: May 4, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-54939f2030d1534c9ffe4dc85245ec41",
+          "artifact_date": null,
+          "excerpt": "Date of Loss: May 4, 2026"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-05-02",
+      "event_date": "2026-05-04",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Claim reported to insurer",
+      "source": "art-54939f2030d1534c9ffe4dc85245ec41",
+      "artifact_date": null,
+      "source_excerpt": "Date Reported: May 4, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-54939f2030d1534c9ffe4dc85245ec41",
+          "artifact_date": null,
+          "excerpt": "Date Reported: May 4, 2026"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-05-03",
+      "event_date": "2026-05-04",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Adjuster spoke with insured",
+      "source": "art-0a2d9dd38659522cb95b7e6fddfd44f7",
+      "artifact_date": null,
+      "source_excerpt": "Spoke with insured on the day of loss.",
+      "evidence": [
+        {
+          "artifact_id": "art-0a2d9dd38659522cb95b7e6fddfd44f7",
+          "artifact_date": null,
+          "excerpt": "Spoke with insured on the day of loss."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-05-04",
+      "event_date": "2026-05-04",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Vehicle towed to Eastside Auto Body",
+      "source": "art-c8e2d96e66ac5c6d8209d9e39ffbbf3a",
+      "artifact_date": null,
+      "source_excerpt": "Delivered to Eastside Auto Body: May 4, 2026 at 6:10 PM",
+      "evidence": [
+        {
+          "artifact_id": "art-c8e2d96e66ac5c6d8209d9e39ffbbf3a",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-05-05",
+      "event_date": "2026-05-07",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "Field inspection at Eastside Auto Body",
+      "source": "art-0a2d9dd38659522cb95b7e6fddfd44f7",
+      "artifact_date": null,
+      "source_excerpt": "Field inspection completed three days after the vehicle arrived at Eastside Auto Body.",
+      "evidence": [
+        {
+          "artifact_id": "art-0a2d9dd38659522cb95b7e6fddfd44f7",
+          "artifact_date": null,
+          "excerpt": "Field inspection completed three days after the vehicle arrived at Eastside Auto Body."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-05-06",
+      "event_date": "2026-05-08",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "Initial estimate of $4,000.70 prepared",
+      "source": "art-7eec7fb23926536cbfdfe3579d8595c4",
+      "artifact_date": null,
+      "source_excerpt": "Estimate prepared the day after the field inspection.",
+      "evidence": [
+        {
+          "artifact_id": "art-7eec7fb23926536cbfdfe3579d8595c4",
+          "artifact_date": null,
+          "excerpt": "Estimate prepared the day after the field inspection."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-05-07",
+      "event_date": "2026-05-12",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "Supplement of $1,318.25 submitted (airbag sensor)",
+      "source": "art-15b468c918065add9569f82f13e8c23b",
+      "artifact_date": null,
+      "source_excerpt": "Supplement submitted: 05/12/2026",
+      "evidence": [
+        {
+          "artifact_id": "art-15b468c918065add9569f82f13e8c23b",
+          "artifact_date": null,
+          "excerpt": "Supplement submitted: 05/12/2026"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-05-08",
+      "event_date": "2026-05-14",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Supplement approved",
+      "source": "art-0a2d9dd38659522cb95b7e6fddfd44f7",
+      "artifact_date": null,
+      "source_excerpt": "Supplement approved two business days after the shop submitted it.",
+      "evidence": [
+        {
+          "artifact_id": "art-0a2d9dd38659522cb95b7e6fddfd44f7",
+          "artifact_date": null,
+          "excerpt": "Supplement approved two business days after the shop submitted it."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-05-09",
+      "event_date": "2026-05-22",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Repairs completed",
+      "source": "art-9fb1123a905d5822867e9d3a6ca9222d",
+      "artifact_date": null,
+      "source_excerpt": "Repairs completed May 22, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-9fb1123a905d5822867e9d3a6ca9222d",
+          "artifact_date": null,
+          "excerpt": "Repairs completed May 22, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-05-10",
+      "event_date": "2026-05-23",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Insured picked up repaired vehicle",
+      "source": "art-be79d0c02ac2509baaaec6fd4c15bbe7",
+      "artifact_date": null,
+      "source_excerpt": "I picked up my Tucson on Saturday, May 23.",
+      "evidence": [
+        {
+          "artifact_id": "art-be79d0c02ac2509baaaec6fd4c15bbe7",
+          "artifact_date": null,
+          "excerpt": "I picked up my Tucson on Saturday, May 23."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-05-11",
+      "event_date": "2026-05-23",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Rental vehicle returned",
+      "source": "art-ccd54100f4525b6e8681a5ff34d26941",
+      "artifact_date": null,
+      "source_excerpt": "Rental returned the same day the renter picked up her repaired vehicle.",
+      "evidence": [
+        {
+          "artifact_id": "art-ccd54100f4525b6e8681a5ff34d26941",
+          "artifact_date": null,
+          "excerpt": "Rental returned the same day the renter picked up her repaired vehicle."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-05-12",
+      "event_date": "2026-05-29",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "Final payment of $4,818.95 issued",
+      "source": "art-480ae2a1a75b5ef4b8ce68df2f1f83c7",
+      "artifact_date": null,
+      "source_excerpt": "Payment was issued one week after the repair facility reported completion.",
+      "evidence": [
+        {
+          "artifact_id": "art-480ae2a1a75b5ef4b8ce68df2f1f83c7",
+          "artifact_date": null,
+          "excerpt": "Payment was issued one week after the repair facility reported completion."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    }
+  ]
+}

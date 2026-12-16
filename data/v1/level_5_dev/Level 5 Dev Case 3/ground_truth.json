@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-d81de4ddf5265aeab0407656c0583db3",
+  "level": 5,
+  "line_of_business": "Commercial Property / TPP",
+  "claim_id": "DEV-L5-003",
+  "origin": "generated: data/generated/build_level5_6.py (developer-made, not AO data)",
+  "events": [
+    {
+      "event_id": "dev-l5-003-01",
+      "event_date": "2026-11-03",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "November 3, 2026",
+      "event_type": "contact",
+      "summary": "Loss notice filed",
+      "source": "art-04f857f2e57c558b98fc20dfd1e00f36",
+      "artifact_date": "2026-11-03",
+      "source_excerpt": "Claim: DEV-L5-003 | Notice date: November 3, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-04f857f2e57c558b98fc20dfd1e00f36",
+          "artifact_date": "2026-11-03",
+          "excerpt": "Claim: DEV-L5-003 | Notice date: November 3, 2026"
+        }
+      ],
+      "amounts": [],
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l5-003-02",
+      "event_date": "2026-11-02",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "November 2, 2026",
+      "event_type": "loss",
+      "summary": "Hail storm damaged the warehouse roof",
+      "source": "art-04f857f2e57c558b98fc20dfd1e00f36",
+      "artifact_date": "2026-11-03",
+      "source_excerpt": "Hail storm damaged the warehouse roof on November 2, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-04f857f2e57c558b98fc20dfd1e00f36",
+          "artifact_date": "2026-11-03",
+          "excerpt": "Hail storm damaged the warehouse roof on November 2, 2026."
+        }
+      ],
+      "amounts": [],
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l5-003-03",
+      "event_date": "2026-11-04",
+      "date_precision": "day",
+      "date_basis": "cross_artifact",
+      "date_text": "two days after the storm",
+      "event_type": "repair",
+      "summary": "Temporary roof tarping installed",
+      "source": "art-6788e2fcebb75f05807ce2d61833ebc9",
+      "artifact_date": "2026-11-06",
+      "source_excerpt": "Temporary roof tarping was installed two days after the storm.",
+      "evidence": [
+        {
+          "artifact_id": "art-6788e2fcebb75f05807ce2d61833ebc9",
+          "artifact_date": "2026-11-06",
+          "excerpt": "Temporary roof tarping was installed two days after the storm."
+        }
+      ],
+      "amounts": [],
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l5-003-04",
+      "event_date": "2026-11-20",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "November 20, 2026",
+      "event_type": "payment",
+      "summary": "Roof repair payment issued",
+      "source": "art-64cada48d16252aeb54b2e184edc5b14",
+      "artifact_date": "2026-11-20",
+      "source_excerpt": "A payment of $9,800.00 was issued on November 20, 2026 for roof repairs.",
+      "evidence": [
+        {
+          "artifact_id": "art-64cada48d16252aeb54b2e184edc5b14",
+          "artifact_date": "2026-11-20",
+          "excerpt": "A payment of $9,800.00 was issued on November 20, 2026 for roof repairs."
+        },
+        {
+          "artifact_id": "art-84f227c84b6356fabb3cb95b503aefe2",
+          "artifact_date": null,
+          "excerpt": "Roof repair payment issued: $8,900.00"
+        }
+      ],
+      "amounts": [
+        "$9,800.00"
+      ],
+      "flags": [
+        "contradiction"
+      ],
+      "conflicts": [
+        {
+          "attribute": "amounts",
+          "values": [
+            "$8,900.00",
+            "$9,800.00"
+          ],
+          "artifact_ids": [
+            "art-84f227c84b6356fabb3cb95b503aefe2",
+            "art-64cada48d16252aeb54b2e184edc5b14"
+          ]
+        }
+      ]
+    }
+  ]
+}

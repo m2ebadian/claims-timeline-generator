@@ -1,0 +1,7 @@
+Vendor Work Order
+
+Claim: SYN-L2-022
+Policy line: BOP
+Loss category: bakery refrigeration loss
+Document date: June 19, 2026
+Event referenced: Estimate prepared on June 15, 2026. 

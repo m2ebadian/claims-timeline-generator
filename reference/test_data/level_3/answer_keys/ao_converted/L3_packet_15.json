@@ -1,0 +1,108 @@
+{
+  "case": "L3_packet_15",
+  "claim_id": "SYN-L3-015-2026",
+  "level": 3,
+  "line": "Commercial Auto",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 15 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-05-01",
+      "event_type": "loss",
+      "summary": "truck theft discovered",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-04-15",
+      "ao_event_label": "truck theft discovered"
+    },
+    {
+      "event_date": "2026-05-01",
+      "event_type": "other",
+      "summary": "police notified",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-04-15",
+      "ao_event_label": "police notified"
+    },
+    {
+      "event_date": "2026-05-01",
+      "event_type": "other",
+      "summary": "fleet report",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-04-18",
+      "ao_event_label": "fleet report",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-05-01",
+      "event_type": "other",
+      "summary": "vehicle recovered",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-04-21",
+      "ao_event_label": "vehicle recovered"
+    },
+    {
+      "event_date": "2026-05-01",
+      "event_type": "other",
+      "summary": "recovery tow",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-04-22",
+      "ao_event_label": "recovery tow",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-05-01",
+      "event_type": "estimate",
+      "summary": "damage appraisal",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-04-23",
+      "ao_event_label": "damage appraisal"
+    },
+    {
+      "event_date": "2026-05-01",
+      "event_type": "repair",
+      "summary": "repair completion",
+      "source": [
+        "07_Contractor_Status"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-06",
+      "ao_event_label": "repair completion",
+      "date_text": "ten days ago"
+    },
+    {
+      "event_date": "2026-05-01",
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": [
+        "08_Claim_Review"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-05-01",
+      "ao_event_label": "payment issued"
+    }
+  ]
+}

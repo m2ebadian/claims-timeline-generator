@@ -1,0 +1,90 @@
+{
+  "case": "L2_packet_27",
+  "claim_id": "SYN-L2-027",
+  "level": 2,
+  "line": "Commercial Auto",
+  "note": "Converted from Auto-Owners' 'Level 2 Claim Packet 27 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-07-11",
+      "event_type": "loss",
+      "summary": "Loss occurred: construction pickup collision",
+      "source": [
+        "01_First_Notice_of_Loss",
+        "09_Service_Invoice",
+        "11_Repair_Update",
+        "15_Followup_Message"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-17",
+      "ao_event_label": "Loss occurred: construction pickup collision"
+    },
+    {
+      "event_date": "2026-07-13",
+      "event_type": "other",
+      "summary": "incident report filed",
+      "source": [
+        "02_Adjuster_Diary"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-24",
+      "ao_event_label": "incident report filed"
+    },
+    {
+      "event_date": "2026-07-16",
+      "event_type": "contact",
+      "summary": "third party contacted",
+      "source": [
+        "03_Insured_Email",
+        "07_Incident_Report",
+        "10_Recorded_Call_Summary",
+        "13_Field_Note"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-27",
+      "ao_event_label": "third party contacted"
+    },
+    {
+      "event_date": "2026-07-20",
+      "event_type": "inspection",
+      "summary": "assessment completed",
+      "source": [
+        "04_Vendor_Work_Order",
+        "12_Third_Party_Letter"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-21",
+      "ao_event_label": "assessment completed"
+    },
+    {
+      "event_date": "2026-07-25",
+      "event_type": "decision",
+      "summary": "review concluded",
+      "source": [
+        "05_Inspection_Report",
+        "08_Contractor_Letter"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-29",
+      "ao_event_label": "review concluded"
+    },
+    {
+      "event_date": "2026-08-01",
+      "event_type": "payment",
+      "summary": "settlement paid",
+      "source": [
+        "06_Payment_Advice",
+        "14_Claim_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-08-13",
+      "ao_event_label": "settlement paid"
+    }
+  ]
+}

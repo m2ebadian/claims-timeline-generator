@@ -1,0 +1,7 @@
+First Notice of Loss
+
+Claim: SYN-L2-024
+Policy line: Commercial Property / TPP
+Loss category: apartment complex pipe burst
+Document date: June 26, 2026
+Event referenced: Loss occurred: apartment complex pipe burst on June 20, 2026. 

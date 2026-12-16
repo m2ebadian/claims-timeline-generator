@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-c0f64f35113a568a9f5d51110a7e07eb",
+  "level": 2,
+  "line_of_business": "Commercial Property / TPP",
+  "claim_id": "SYN-L2-006",
+  "origin": "reference/test_data/level_2/Packet A/Ground Truth/Level 2 Claim Packet 6 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-02-14",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Loss occurred: warehouse roof wind damage",
+      "source": "art-6440ec508c80518b87b41ab09ddf630b",
+      "artifact_date": "2026-02-24",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-6440ec508c80518b87b41ab09ddf630b",
+          "artifact_date": "2026-02-24",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-02-16",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "incident report filed",
+      "source": "art-d7f76cc138e85eb0bc82ba0022b393af",
+      "artifact_date": "2026-02-22",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-d7f76cc138e85eb0bc82ba0022b393af",
+          "artifact_date": "2026-02-22",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-0c891a09a6f75dd0abd99cb312aaf49f",
+          "artifact_date": "2026-03-08",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-02-19",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "third party contacted",
+      "source": "art-2918cd305c6c573eb151d4fd4b04a9f8",
+      "artifact_date": "2026-02-24",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-2918cd305c6c573eb151d4fd4b04a9f8",
+          "artifact_date": "2026-02-24",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-02-23",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "assessment completed",
+      "source": "art-2b4110c392dc536c9b0b7117f3c4ca9b",
+      "artifact_date": "2026-02-24",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-2b4110c392dc536c9b0b7117f3c4ca9b",
+          "artifact_date": "2026-02-24",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-02-28",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "review concluded",
+      "source": "art-631f48eb1668558387e079e2f1388719",
+      "artifact_date": "2026-03-11",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-631f48eb1668558387e079e2f1388719",
+          "artifact_date": "2026-03-11",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-ef486938f396587389d22f9d2bd3cb7f",
+          "artifact_date": "2026-03-09",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-03-07",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "settlement paid",
+      "source": "art-6943d40960c95e2ea6abb82eb1e55e7c",
+      "artifact_date": "2026-03-19",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-6943d40960c95e2ea6abb82eb1e55e7c",
+          "artifact_date": "2026-03-19",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-0c891a09a6f75dd0abd99cb312aaf49f",
+          "artifact_date": "2026-03-08",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

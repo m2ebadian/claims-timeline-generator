@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-020,2026-05-23,Loss occurred: lightning electronics damage,Referenced,01_First_Notice_of_Loss.jpg,2026-05-26,Homeowners
+SYN-L2-020,2026-05-25,emergency service completed,Referenced,02_Adjuster_Diary.txt,2026-06-01,Homeowners
+SYN-L2-020,2026-05-28,adjuster inspected,Referenced,03_Insured_Email.pdf,2026-05-29,Homeowners
+SYN-L2-020,2026-06-01,estimate received,Referenced,04_Vendor_Work_Order.csv,2026-06-12,Homeowners
+SYN-L2-020,2026-06-06,restoration completed,Referenced,05_Inspection_Report.pdf,2026-06-13,Homeowners
+SYN-L2-020,2026-06-13,payment issued,Referenced,06_Payment_Advice.jpg,2026-06-24,Homeowners

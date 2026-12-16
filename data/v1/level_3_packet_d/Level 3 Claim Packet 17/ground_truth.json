@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-99124d7a911c552086d7d04452744f1f",
+  "level": 3,
+  "line_of_business": "CGL",
+  "claim_id": "SYN-L3-017-2026",
+  "origin": "reference/test_data/level_3/Packet D/Ground Truth/Level 3 Claim Packet 17 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-05-05",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "pipe fitting failure",
+      "source": "art-09211160214a53a8996120297ee0a8da",
+      "artifact_date": "2026-05-01",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-09211160214a53a8996120297ee0a8da",
+          "artifact_date": "2026-05-01",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-05-05",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "property manager complaint",
+      "source": "art-1e97e63eef2654c0b62d99ccb8b0b09d",
+      "artifact_date": "2026-04-27",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-1e97e63eef2654c0b62d99ccb8b0b09d",
+          "artifact_date": "2026-04-27",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-05-05",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "one week ago",
+      "event_type": "inspection",
+      "summary": "contractor site visit",
+      "source": "art-52cebf71f02458e0ba6c1b425fa71cf6",
+      "artifact_date": "2026-05-05",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-52cebf71f02458e0ba6c1b425fa71cf6",
+          "artifact_date": "2026-05-05",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "one week ago (anchor 2026-05-05)"
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-05-05",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "mitigation started",
+      "source": "art-177e6d5b880a52a69c8bc3fb4abed35c",
+      "artifact_date": "2026-05-01",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-177e6d5b880a52a69c8bc3fb4abed35c",
+          "artifact_date": "2026-05-01",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-05-05",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "four days ago",
+      "event_type": "inspection",
+      "summary": "expert evaluation",
+      "source": "art-0ebb0f4009a35739ac6fe1c200a1de63",
+      "artifact_date": "2026-05-06",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-0ebb0f4009a35739ac6fe1c200a1de63",
+          "artifact_date": "2026-05-06",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "four days ago (anchor 2026-05-06)"
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-05-05",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "liability determination",
+      "source": "art-c2e263c80a905f3c94d48ee12bf5e9fa",
+      "artifact_date": "2026-05-05",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-c2e263c80a905f3c94d48ee12bf5e9fa",
+          "artifact_date": "2026-05-05",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

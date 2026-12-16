@@ -1,0 +1,51 @@
+{
+  "origin": "Backend draft (2026-12-03) for SG-14 / issue #29: about 20 questions over 4 indexed cases, replacing the 6-question example key. Every answer_contains phrase was checked verbatim against the cited source file in data/v1 before this key was written; the 4 unanswerable questions were checked to have no matching fact in the case (no policy number, no dollar amount, no installer name, no insured name). Awaiting review by Mint and Yernar. Committed to main 2026-12-03 after Srikar reviewed it; live scoring is still blocked until OPENROUTER_API_KEY in .env is valid (it returns 401). One question (WO-026-B completion) needs a date computed from the document, which is the point of the Level 4 check.",
+  "cases": [
+    {
+      "batch_key": "level_1",
+      "case_key": "Auto Claim 11",
+      "questions": [
+        {"question": "When did the loss occur?", "answer_contains": ["October 3, 2026"], "source_files": ["01_FNOL.pdf"]},
+        {"question": "What animal did the vehicle strike?", "answer_contains": ["deer"], "source_files": ["01_FNOL.pdf"]},
+        {"question": "What was the estimated repair amount?", "answer_contains": ["4,862.44"], "source_files": ["06_Field_Appraisal.pdf"]},
+        {"question": "When were all repairs completed?", "answer_contains": ["October 15, 2026"], "source_files": ["07_Repair_Status_Notice.docx"]},
+        {"question": "What was the deductible?", "answer_contains": ["$500"], "source_files": ["08_Claim_Payment_Summary.pdf"]},
+        {"question": "What is the insured's policy number?", "answerable": false}
+      ]
+    },
+    {
+      "batch_key": "level_2_packet_d",
+      "case_key": "Level 2 Claim Packet 24",
+      "questions": [
+        {"question": "When did the pipe burst loss occur?", "answer_contains": ["June 20, 2026"], "source_files": ["01_First_Notice_of_Loss.txt"]},
+        {"question": "When was the incident report filed?", "answer_contains": ["June 22, 2026"], "source_files": ["07_Incident_Report.txt"]},
+        {"question": "When was the third party contacted?", "answer_contains": ["June 25, 2026"], "source_files": ["03_Insured_Email.csv"]},
+        {"question": "When was the assessment completed?", "answer_contains": ["June 29, 2026"], "source_files": ["04_Vendor_Work_Order.docx", "13_Field_Note.docx"]},
+        {"question": "When was the settlement paid?", "answer_contains": ["July 11, 2026"], "source_files": ["06_Payment_Advice.docx", "10_Recorded_Call_Summary.txt"]},
+        {"question": "How much was the settlement paid?", "answerable": false}
+      ]
+    },
+    {
+      "batch_key": "level_4_packet_d",
+      "case_key": "Level 4 Claim Packet 26",
+      "questions": [
+        {"question": "When was inspection INSP-026-A performed?", "answer_contains": ["August 4, 2026"], "source_files": ["02_Inspection_Register.csv"]},
+        {"question": "When did work order WO-026-B start?", "answer_contains": ["August 6, 2026"], "source_files": ["04_Vendor_Work_Order.pdf"]},
+        {"question": "When was work order WO-026-B completed?", "answer_contains": ["August 10, 2026"], "source_files": ["05_Vendor_Completion_Message.txt"]},
+        {"question": "What is the payment reference?", "answer_contains": ["PAY-0026"], "source_files": ["06_Payment_Advice.pdf"]},
+        {"question": "When was the claim payment issued?", "answer_contains": ["August 14, 2026"], "source_files": ["06_Payment_Advice.pdf"]},
+        {"question": "Who installed the temporary protective measures?", "answerable": false}
+      ]
+    },
+    {
+      "batch_key": "level_5_dev",
+      "case_key": "Level 5 Dev Case 1",
+      "questions": [
+        {"question": "What date does the police report give for the collision?", "answer_contains": ["September 7, 2026"], "source_files": ["02_Police_Report.txt"]},
+        {"question": "What was the shop's estimate total?", "answer_contains": ["2,400.00"], "source_files": ["03_Repair_Estimate.txt"]},
+        {"question": "How much was paid to the body shop?", "answer_contains": ["2,150.00"], "source_files": ["04_Adjuster_Log.csv"]},
+        {"question": "What is the insured's name?", "answerable": false}
+      ]
+    }
+  ]
+}

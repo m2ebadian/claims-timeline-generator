@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-018,2026-05-09,Loss occurred: office hail damage,Referenced,01_First_Notice_of_Loss.docx,2026-05-11,Commercial Property / TPP
+SYN-L2-018,2026-05-11,incident report filed,Referenced,02_Adjuster_Diary.docx; 12_Third_Party_Letter.pdf,2026-05-16; 2026-05-23,Commercial Property / TPP
+SYN-L2-018,2026-05-14,third party contacted,Referenced,03_Insured_Email.pdf; 07_Incident_Report.txt; 09_Service_Invoice.jpg,2026-05-23; 2026-05-21; 2026-05-26,Commercial Property / TPP
+SYN-L2-018,2026-05-18,assessment completed,Referenced,04_Vendor_Work_Order.txt; 10_Recorded_Call_Summary.jpg; 11_Repair_Update.docx,2026-05-28; 2026-05-23; 2026-05-20,Commercial Property / TPP
+SYN-L2-018,2026-05-23,review concluded,Referenced,05_Inspection_Report.docx,2026-05-28,Commercial Property / TPP
+SYN-L2-018,2026-05-30,settlement paid,Referenced,06_Payment_Advice.docx; 08_Contractor_Letter.jpg,2026-06-09; 2026-06-05,Commercial Property / TPP

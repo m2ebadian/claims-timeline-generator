@@ -1,0 +1,99 @@
+{
+  "case": "L2-MINT-02",
+  "level": 2,
+  "what_makes_it_hard": "Contractor letter recaps the tarp, inspection and estimate days later; fence repair date given only as 'the 2nd' in a May email",
+  "events": [
+    {
+      "event_date": "2026-04-14",
+      "event_type": "loss",
+      "summary": "Windstorm damaged roof shingles and fence panels",
+      "source": [
+        "01_FNOL"
+      ],
+      "source_excerpt": "Date of loss: April 14, 2026, approx. 11 PM."
+    },
+    {
+      "event_date": "2026-04-15",
+      "event_type": "contact",
+      "summary": "Claim reported to insurer",
+      "source": [
+        "01_FNOL"
+      ],
+      "source_excerpt": "Claim reported: April 15, 2026 at 7:52 AM."
+    },
+    {
+      "event_date": "2026-04-15",
+      "event_type": "contact",
+      "summary": "Claim assigned; adjuster called insured",
+      "source": [
+        "03_Adjuster_Notes"
+      ],
+      "source_excerpt": "Claim assigned. Called insured; tarp already arranged by roofer."
+    },
+    {
+      "event_date": "2026-04-15",
+      "event_type": "repair",
+      "summary": "Emergency roof tarp installed",
+      "source": [
+        "02_Contractor_Letter"
+      ],
+      "source_excerpt": "our crew installed an emergency tarp on 4/15"
+    },
+    {
+      "event_date": "2026-04-20",
+      "event_type": "inspection",
+      "summary": "Adjuster inspected roof with roofer",
+      "source": [
+        "03_Adjuster_Notes",
+        "02_Contractor_Letter"
+      ],
+      "source_excerpt": "Inspection completed Mon 4/20 with roofer present."
+    },
+    {
+      "event_date": "2026-04-23",
+      "event_type": "estimate",
+      "summary": "Roof and fence estimate of $9,870 prepared",
+      "source": [
+        "04_Roof_Estimate",
+        "02_Contractor_Letter"
+      ],
+      "source_excerpt": "Estimate Date: 04/23/26"
+    },
+    {
+      "event_date": "2026-04-28",
+      "event_type": "decision",
+      "summary": "Coverage confirmed for roof and fence",
+      "source": [
+        "03_Adjuster_Notes"
+      ],
+      "source_excerpt": "Coverage confirmed for roof and fence (other structures)."
+    },
+    {
+      "event_date": "2026-05-02",
+      "event_type": "repair",
+      "summary": "Fence panels replaced by handyman",
+      "source": [
+        "05_Insured_Email"
+      ],
+      "source_excerpt": "The fence was replaced by a handyman back on the 2nd"
+    },
+    {
+      "event_date": "2026-05-11",
+      "event_type": "repair",
+      "summary": "New roof completed",
+      "source": [
+        "05_Insured_Email"
+      ],
+      "source_excerpt": "The roofer finished the new roof on May 11."
+    },
+    {
+      "event_date": "2026-05-15",
+      "event_type": "payment",
+      "summary": "Payment of $8,870 issued",
+      "source": [
+        "06_Payment_Letter"
+      ],
+      "source_excerpt": "Payment issued May 15, 2026 for covered roof and fence repairs."
+    }
+  ]
+}

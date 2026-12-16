@@ -1,0 +1,8 @@
+Vendor Work Order
+Claim: SYN-L3-010-2026 | Policy: BOP | Record date: March 24, 2026
+
+Loss type: Retail burglary. Reference: SYN-L3-010-2026. This is a synthetic claim record for evaluation.
+
+Case update: Door secured occurred one week ago. The responsible team confirmed the activity was completed.
+
+Follow-up routed to the claim file.

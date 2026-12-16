@@ -1,0 +1,6 @@
+Claim: SYN-L4-020
+Policy line: BOP
+Loss description: salon water damage
+Record date: June 22, 2026
+
+On June 22, 2026, adjuster reviewed coverage and vendor documentation.

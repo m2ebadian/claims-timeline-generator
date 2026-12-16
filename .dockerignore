@@ -1,0 +1,16 @@
+**
+!Dockerfile
+!pyproject.toml
+!uv.lock
+!backend/
+!backend/**
+!timeline_pipeline/
+!timeline_pipeline/**
+!frontend/
+!frontend/**
+!prompts/
+!prompts/**
+**/__pycache__/
+**/*.pyc
+**/.env*
+frontend/uploads/

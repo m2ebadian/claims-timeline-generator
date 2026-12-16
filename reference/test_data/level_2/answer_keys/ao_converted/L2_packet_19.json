@@ -1,0 +1,85 @@
+{
+  "case": "L2_packet_19",
+  "claim_id": "SYN-L2-019",
+  "level": 2,
+  "line": "Personal Auto",
+  "note": "Converted from Auto-Owners' 'Level 2 Claim Packet 19 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-05-16",
+      "event_type": "loss",
+      "summary": "Loss occurred: vehicle theft recovery",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-24",
+      "ao_event_label": "Loss occurred: vehicle theft recovery"
+    },
+    {
+      "event_date": "2026-05-18",
+      "event_type": "contact",
+      "summary": "claim reported",
+      "source": [
+        "02_Adjuster_Diary",
+        "07_Incident_Report"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-24",
+      "ao_event_label": "claim reported"
+    },
+    {
+      "event_date": "2026-05-21",
+      "event_type": "inspection",
+      "summary": "inspection completed",
+      "source": [
+        "03_Insured_Email",
+        "08_Contractor_Letter"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-26",
+      "ao_event_label": "inspection completed"
+    },
+    {
+      "event_date": "2026-05-25",
+      "event_type": "estimate",
+      "summary": "estimate prepared",
+      "source": [
+        "04_Vendor_Work_Order",
+        "09_Service_Invoice"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-02",
+      "ao_event_label": "estimate prepared"
+    },
+    {
+      "event_date": "2026-05-30",
+      "event_type": "decision",
+      "summary": "repairs authorized",
+      "source": [
+        "05_Inspection_Report"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-31",
+      "ao_event_label": "repairs authorized"
+    },
+    {
+      "event_date": "2026-06-06",
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": [
+        "06_Payment_Advice",
+        "07_Incident_Report"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-15",
+      "ao_event_label": "payment issued"
+    }
+  ]
+}

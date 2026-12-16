@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-38b0254f318c5574a4dcbcb24d64e1b1",
+  "level": 3,
+  "line_of_business": "Commercial Property / TPP",
+  "claim_id": "SYN-L3-024-2026",
+  "origin": "reference/test_data/level_3/Packets 20-29/Ground Truth/Level 3 Claim Packet 24 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-06-16",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "racking impact",
+      "source": "art-d58664234c175c49ad02273076615e84",
+      "artifact_date": "2026-06-10",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-d58664234c175c49ad02273076615e84",
+          "artifact_date": "2026-06-10",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-06-16",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "two days ago",
+      "event_type": "other",
+      "summary": "warehouse shutdown",
+      "source": "art-69d2d70b019c5bb98e394cd391c13213",
+      "artifact_date": "2026-06-10",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-69d2d70b019c5bb98e394cd391c13213",
+          "artifact_date": "2026-06-10",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "two days ago (anchor 2026-06-10)"
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-06-16",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "three days ago",
+      "event_type": "inspection",
+      "summary": "safety inspection",
+      "source": "art-cb9721b6e40a54aaa45fd61c4597f6de",
+      "artifact_date": "2026-06-12",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-cb9721b6e40a54aaa45fd61c4597f6de",
+          "artifact_date": "2026-06-12",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "three days ago (anchor 2026-06-12)"
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-06-16",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "engineer assessment",
+      "source": "art-14cfbb8a84ab513085876895943ee4b8",
+      "artifact_date": "2026-06-14",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-14cfbb8a84ab513085876895943ee4b8",
+          "artifact_date": "2026-06-14",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-06-16",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "two days ago",
+      "event_type": "other",
+      "summary": "inventory relocation",
+      "source": "art-6e750753b02b5a76bfc6f3113cb9f674",
+      "artifact_date": "2026-06-15",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-6e750753b02b5a76bfc6f3113cb9f674",
+          "artifact_date": "2026-06-15",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "two days ago (anchor 2026-06-15)"
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-06-16",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "repair quote",
+      "source": "art-0b4e80d344c75e7ca90e21fc5ad8f564",
+      "artifact_date": "2026-06-16",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-0b4e80d344c75e7ca90e21fc5ad8f564",
+          "artifact_date": "2026-06-16",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

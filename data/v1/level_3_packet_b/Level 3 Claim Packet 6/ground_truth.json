@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-2c840a99afa550c1861e8134d29872b5",
+  "level": 3,
+  "line_of_business": "Commercial Property / TPP",
+  "claim_id": "SYN-L3-006-2026",
+  "origin": "reference/test_data/level_3/Packet B/Ground Truth/Level 3 Claim Packet 6 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-03-08",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "roof leak discovered",
+      "source": "art-9470ad77a2905e6b834a71849f7e34de",
+      "artifact_date": "2026-02-24",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-9470ad77a2905e6b834a71849f7e34de",
+          "artifact_date": "2026-02-24",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-03-08",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "two days ago",
+      "event_type": "repair",
+      "summary": "inventory moved",
+      "source": "art-f9a71a1c9065580680ae63ab49b2b284",
+      "artifact_date": "2026-02-22",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-f9a71a1c9065580680ae63ab49b2b284",
+          "artifact_date": "2026-02-22",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "two days ago (anchor 2026-02-22)"
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-03-08",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "one week ago",
+      "event_type": "repair",
+      "summary": "temporary roof tarp",
+      "source": "art-58ad53da96e85dad91371429b7b5b17d",
+      "artifact_date": "2026-02-28",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-58ad53da96e85dad91371429b7b5b17d",
+          "artifact_date": "2026-02-28",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "one week ago (anchor 2026-02-28)"
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-03-08",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "adjuster visit",
+      "source": "art-9d6abc9decd152d0a745759c948f0a9e",
+      "artifact_date": "2026-02-28",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-9d6abc9decd152d0a745759c948f0a9e",
+          "artifact_date": "2026-02-28",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-03-08",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "four days ago",
+      "event_type": "inspection",
+      "summary": "moisture inspection",
+      "source": "art-65a86ce4354857f48259d53f8698beab",
+      "artifact_date": "2026-03-01",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-65a86ce4354857f48259d53f8698beab",
+          "artifact_date": "2026-03-01",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "four days ago (anchor 2026-03-01)"
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-03-08",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "roof bid",
+      "source": "art-e6e8097a150a59999a56c7c682e7d0fb",
+      "artifact_date": "2026-02-28",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-e6e8097a150a59999a56c7c682e7d0fb",
+          "artifact_date": "2026-02-28",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_007",
+      "event_date": "2026-03-08",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "two days ago",
+      "event_type": "repair",
+      "summary": "repair completion",
+      "source": "art-2ad16b50a14b58ce92ea7e4d75bfd2cd",
+      "artifact_date": "2026-03-05",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-2ad16b50a14b58ce92ea7e4d75bfd2cd",
+          "artifact_date": "2026-03-05",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "two days ago (anchor 2026-03-05)"
+    },
+    {
+      "event_id": "gt_008",
+      "event_date": "2026-03-08",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": "art-5a8a55de348c54e795b630d5139cb156",
+      "artifact_date": "2026-03-08",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-5a8a55de348c54e795b630d5139cb156",
+          "artifact_date": "2026-03-08",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

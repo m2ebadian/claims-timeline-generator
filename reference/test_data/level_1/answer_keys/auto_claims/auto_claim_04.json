@@ -1,0 +1,182 @@
+{
+  "case": "Auto Claim 4",
+  "claim_number": "SYN-AUTO-004",
+  "level": 1,
+  "events": [
+    {
+      "event_date": "2026-08-12",
+      "event_type": "loss",
+      "summary": "Insured's Subaru and claimant's Honda collided in intersection",
+      "source": [
+        "01_Accident_Report",
+        "02_FNOL",
+        "03_Witness_Statement"
+      ],
+      "source_excerpt": "Crash Date: August 12, 2026."
+    },
+    {
+      "event_date": "2026-08-12",
+      "event_type": "other",
+      "summary": "Officer Ortiz arrived at scene",
+      "source": [
+        "01_Accident_Report"
+      ],
+      "source_excerpt": "Officer Lena Ortiz arrived at the scene on August 12, 2026 at 4:55 PM."
+    },
+    {
+      "event_date": "2026-08-12",
+      "event_type": "other",
+      "summary": "Witness gave statement to police at scene",
+      "source": [
+        "01_Accident_Report",
+        "03_Witness_Statement"
+      ],
+      "source_excerpt": "Witness Morgan Price provided a statement to Officer Ortiz on August 12, 2026."
+    },
+    {
+      "event_date": "2026-08-13",
+      "event_type": "contact",
+      "summary": "Claim reported",
+      "source": [
+        "02_FNOL"
+      ],
+      "source_excerpt": "Date reported: August 13, 2026 at 8:18 AM."
+    },
+    {
+      "event_date": "2026-08-13",
+      "event_type": "contact",
+      "summary": "Adjuster contacted insured",
+      "source": [
+        "05_Adjuster_Activity"
+      ],
+      "source_excerpt": "Assigned claim; reviewed FNOL and contacted insured Jordan Ellis."
+    },
+    {
+      "event_date": "2026-08-13",
+      "event_type": "other",
+      "summary": "Witness statement taken by phone",
+      "source": [
+        "03_Witness_Statement",
+        "05_Adjuster_Activity",
+        "09_Liability_Determination"
+      ],
+      "source_excerpt": "Statement taken by telephone on August 13, 2026 at 2:10 PM."
+    },
+    {
+      "event_date": "2026-08-14",
+      "event_type": "contact",
+      "summary": "Adjuster spoke with claimant",
+      "source": [
+        "05_Adjuster_Activity",
+        "04_Claimant_Email"
+      ],
+      "source_excerpt": "Spoke with claimant Avery Monroe; claimant reported no injury and requested vehicle inspection."
+    },
+    {
+      "event_date": "2026-08-17",
+      "event_type": "inspection",
+      "summary": "Claimant's Honda inspected",
+      "source": [
+        "06_Claimant_Appraisal",
+        "04_Claimant_Email"
+      ],
+      "source_excerpt": "Inspection date: August 17, 2026 at 10:00 AM."
+    },
+    {
+      "event_date": "2026-08-17",
+      "event_type": "estimate",
+      "summary": "Claimant appraisal of $4,286.70 completed",
+      "source": [
+        "06_Claimant_Appraisal",
+        "05_Adjuster_Activity",
+        "10_Claimant_Payment"
+      ],
+      "source_excerpt": "Appraisal completed: August 17, 2026 at 2:25 PM."
+    },
+    {
+      "event_date": "2026-08-18",
+      "event_type": "inspection",
+      "summary": "Insured's Subaru inspected",
+      "source": [
+        "07_Insured_Vehicle_Estimate",
+        "05_Adjuster_Activity"
+      ],
+      "source_excerpt": "Inspection performed August 18, 2026 at 9:30 AM."
+    },
+    {
+      "event_date": "2026-08-18",
+      "event_type": "estimate",
+      "summary": "Insured estimate of $3,742.18 prepared",
+      "source": [
+        "07_Insured_Vehicle_Estimate"
+      ],
+      "source_excerpt": "Estimate prepared August 18, 2026 at 11:05 AM."
+    },
+    {
+      "event_date": "2026-08-19",
+      "event_type": "other",
+      "summary": "Insured dropped Subaru at Northside Auto Body",
+      "source": [
+        "08_Insured_Followup"
+      ],
+      "source_excerpt": "I dropped my Subaru at Northside Auto Body for repairs on August 19, 2026 at 7:30 AM."
+    },
+    {
+      "event_date": "2026-08-20",
+      "event_type": "decision",
+      "summary": "Liability review completed; payment handling authorized",
+      "source": [
+        "09_Liability_Determination",
+        "05_Adjuster_Activity"
+      ],
+      "source_excerpt": "Review completed: August 20, 2026 at 1:15 PM."
+    },
+    {
+      "event_date": "2026-08-20",
+      "event_type": "repair",
+      "summary": "Insured repairs began",
+      "source": [
+        "11_Repair_Completion"
+      ],
+      "source_excerpt": "Repairs began August 20, 2026."
+    },
+    {
+      "event_date": "2026-08-24",
+      "event_type": "payment",
+      "summary": "Claimant payment of $4,286.70 issued",
+      "source": [
+        "10_Claimant_Payment",
+        "05_Adjuster_Activity"
+      ],
+      "source_excerpt": "Payment issued: August 24, 2026. Amount: $4,286.70."
+    },
+    {
+      "event_date": "2026-08-25",
+      "event_type": "repair",
+      "summary": "Insured repairs completed",
+      "source": [
+        "11_Repair_Completion"
+      ],
+      "source_excerpt": "Repairs were completed August 25, 2026 at 3:20 PM."
+    },
+    {
+      "event_date": "2026-08-25",
+      "event_type": "contact",
+      "summary": "Insured told vehicle is ready",
+      "source": [
+        "11_Repair_Completion"
+      ],
+      "source_excerpt": "Customer was notified on August 25, 2026 at 3:35 PM that the vehicle was ready for pickup."
+    },
+    {
+      "event_date": "2026-08-26",
+      "event_type": "payment",
+      "summary": "Insured repair payment of $3,242.18 issued",
+      "source": [
+        "12_Insured_Payment",
+        "05_Adjuster_Activity"
+      ],
+      "source_excerpt": "Payment issued: August 26, 2026."
+    }
+  ]
+}

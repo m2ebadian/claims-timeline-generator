@@ -1,0 +1,109 @@
+{
+  "case": "L3_packet_26",
+  "claim_id": "SYN-L3-026-2026",
+  "level": 3,
+  "line": "Homeowners",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 26 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-07-06",
+      "event_type": "loss",
+      "summary": "tree fell",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-24",
+      "ao_event_label": "tree fell"
+    },
+    {
+      "event_date": "2026-07-06",
+      "event_type": "repair",
+      "summary": "emergency tree removal",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-06-22",
+      "ao_event_label": "emergency tree removal",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-07-06",
+      "event_type": "contact",
+      "summary": "claim reported",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-06-28",
+      "ao_event_label": "claim reported",
+      "date_text": "one week ago"
+    },
+    {
+      "event_date": "2026-07-06",
+      "event_type": "inspection",
+      "summary": "structural inspection",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-24",
+      "ao_event_label": "structural inspection"
+    },
+    {
+      "event_date": "2026-07-06",
+      "event_type": "estimate",
+      "summary": "garage estimate",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-06-28",
+      "ao_event_label": "garage estimate",
+      "date_text": "three days ago"
+    },
+    {
+      "event_date": "2026-07-06",
+      "event_type": "repair",
+      "summary": "repair work started",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-06-28",
+      "ao_event_label": "repair work started"
+    },
+    {
+      "event_date": "2026-07-06",
+      "event_type": "repair",
+      "summary": "repairs completed",
+      "source": [
+        "07_Contractor_Status"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-07-03",
+      "ao_event_label": "repairs completed",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-07-06",
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": [
+        "08_Claim_Review"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-07-06",
+      "ao_event_label": "payment issued"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# keep test data byte for byte as committed. otherwise git changes line endings
+# on checkout, which shifts text offsets and breaks some PDFs
+reference/test_data/** -text
+data/v1/** -text
+reference/test_cases/** -text

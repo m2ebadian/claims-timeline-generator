@@ -1,0 +1,7 @@
+Event ID,Event,Expected event date,Expected status,Source documents,Evidence / reasoning,Resolution policy
+E01,Loss first reported by insured,2026-02-21,confirmed,01_Notice_of_Loss.pdf,FNOL expressly states loss date,Include in timeline
+E02,Repair work started,,conflicting,02_Field_Inspection.pdf; 03_Contractor_or_Witness_Email.docx,Field services says 2026-03-03; other source says 2026-03-04. Same assignment and activity.,Flag conflict; preserve both dates; do not select a single verified date
+E03,Repair estimate completed,2026-02-27,confirmed,04_Adjuster_Activity.csv,Activity log explicitly references earlier estimate completion date.,Include in timeline
+E04,Insured contacted adjuster,2026-03-08,confirmed,05_Insured_Status_Message.txt; 04_Adjuster_Activity.csv,"Status message references prior contact date, corroborated by activity log.",Include once; deduplicate sources
+E05,Initial claim payment issued,2026-03-06,confirmed,07_Payment_Advice.pdf,Payment advice explicitly identifies issuance date.,Include in timeline
+E06,Estimate authorization issued,2026-03-01,confirmed (cross-artifact relative),14_Scheduling_Link.txt; 06_Estimate_or_Invoice.pdf,Authorization two days after estimate completion; estimate record supplies anchor date.,Include in timeline

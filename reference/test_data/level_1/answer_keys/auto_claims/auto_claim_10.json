@@ -1,0 +1,169 @@
+{
+  "case": "Auto Claim 10",
+  "claim_number": "AC10-33106",
+  "level": 1,
+  "events": [
+    {
+      "event_date": "2026-09-18",
+      "event_type": "loss",
+      "summary": "Three-car chain-reaction crash; insured in the middle",
+      "source": [
+        "01_FNOL",
+        "02_Police_Report"
+      ],
+      "source_excerpt": "Loss occurred September 18, 2026 at 8:12 AM."
+    },
+    {
+      "event_date": "2026-09-18",
+      "event_type": "contact",
+      "summary": "Claim reported",
+      "source": [
+        "01_FNOL"
+      ],
+      "source_excerpt": "Claim reported September 18, 2026 at 9:04 AM."
+    },
+    {
+      "event_date": "2026-09-18",
+      "event_type": "other",
+      "summary": "Police arrived at scene",
+      "source": [
+        "02_Police_Report"
+      ],
+      "source_excerpt": "Officer arrival: September 18, 2026 at 8:24 AM."
+    },
+    {
+      "event_date": "2026-09-18",
+      "event_type": "other",
+      "summary": "EMS evaluated claimant (Vehicle 3 driver), who declined transport",
+      "source": [
+        "05_Claimant_EMS",
+        "02_Police_Report"
+      ],
+      "source_excerpt": "Claimant evaluated for right shoulder pain on September 18, 2026"
+    },
+    {
+      "event_date": "2026-09-18",
+      "event_type": "other",
+      "summary": "Vehicle towed to Metro Collision",
+      "source": [
+        "04_Tow_Invoice",
+        "03_Insured_Email"
+      ],
+      "source_excerpt": "Vehicle delivered to Metro Collision on September 18, 2026."
+    },
+    {
+      "event_date": "2026-09-19",
+      "event_type": "contact",
+      "summary": "Statements taken from insured and rear driver",
+      "source": [
+        "06_Adjuster_Activity"
+      ],
+      "source_excerpt": "Statements obtained from insured and rear driver on September 19, 2026."
+    },
+    {
+      "event_date": "2026-09-20",
+      "event_type": "inspection",
+      "summary": "Vehicle inspected",
+      "source": [
+        "06_Adjuster_Activity",
+        "07_Repair_Estimate"
+      ],
+      "source_excerpt": "Vehicle inspection completed September 20, 2026."
+    },
+    {
+      "event_date": "2026-09-20",
+      "event_type": "estimate",
+      "summary": "Initial estimate of $8,942.31 prepared",
+      "source": [
+        "07_Repair_Estimate"
+      ],
+      "source_excerpt": "Estimate date: September 20, 2026."
+    },
+    {
+      "event_date": "2026-09-21",
+      "event_type": "contact",
+      "summary": "Claimant called about ongoing shoulder pain",
+      "source": [
+        "08_Claimant_Call_Summary"
+      ],
+      "source_excerpt": "Call date: September 21, 2026."
+    },
+    {
+      "event_date": "2026-09-21",
+      "event_type": "other",
+      "summary": "Claimant urgent care visit (shoulder strain)",
+      "source": [
+        "09_Urgent_Care_Record",
+        "08_Claimant_Call_Summary"
+      ],
+      "source_excerpt": "Visit date: September 21, 2026."
+    },
+    {
+      "event_date": "2026-09-22",
+      "event_type": "decision",
+      "summary": "Liability determined: insured was rear-ended and pushed forward",
+      "source": [
+        "10_Liability_Letter",
+        "06_Adjuster_Activity"
+      ],
+      "source_excerpt": "Liability review completed September 22, 2026."
+    },
+    {
+      "event_date": "2026-09-28",
+      "event_type": "estimate",
+      "summary": "Supplement prepared for hidden damage",
+      "source": [
+        "11_Supplement"
+      ],
+      "source_excerpt": "Supplement prepared: September 28, 2026."
+    },
+    {
+      "event_date": "2026-09-28",
+      "event_type": "other",
+      "summary": "Claimant follow-up; released from care",
+      "source": [
+        "12_Claimant_Followup",
+        "09_Urgent_Care_Record"
+      ],
+      "source_excerpt": "Claimant released from care on September 28, 2026."
+    },
+    {
+      "event_date": "2026-09-29",
+      "event_type": "decision",
+      "summary": "Supplement approved",
+      "source": [
+        "11_Supplement",
+        "06_Adjuster_Activity"
+      ],
+      "source_excerpt": "Supplement approved by insurer September 29, 2026."
+    },
+    {
+      "event_date": "2026-10-05",
+      "event_type": "repair",
+      "summary": "Repairs completed",
+      "source": [
+        "13_Repair_Completion"
+      ],
+      "source_excerpt": "Repairs completed October 5, 2026."
+    },
+    {
+      "event_date": "2026-10-05",
+      "event_type": "other",
+      "summary": "Insured picked up vehicle",
+      "source": [
+        "13_Repair_Completion"
+      ],
+      "source_excerpt": "Vehicle picked up by insured October 5, 2026."
+    },
+    {
+      "event_date": "2026-10-06",
+      "event_type": "payment",
+      "summary": "Property damage payment approved and issued",
+      "source": [
+        "14_Payment_Summary",
+        "06_Adjuster_Activity"
+      ],
+      "source_excerpt": "Payment issued October 6, 2026."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+First Notice of Loss
+
+Claim: SYN-L2-025
+Policy line: Personal Auto
+Loss category: intersection injury crash
+Document date: July 03, 2026
+Event referenced: Loss occurred: intersection injury crash on June 27, 2026. 

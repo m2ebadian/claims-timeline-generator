@@ -1,0 +1,6 @@
+Claim: SYN-L4-008
+Policy line: Homeowners
+Loss description: kitchen smoke and fire
+Record date: March 18, 2026
+
+On March 18, 2026, adjuster reviewed coverage and vendor documentation.

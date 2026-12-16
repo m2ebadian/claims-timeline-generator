@@ -1,0 +1,7 @@
+Packet,Claim ID,Policy Type,Scenario,Event,Event Date,Source Document,Source Document Date,Extraction Type,Relative Expression,Anchor Date,Relative Unit,Status
+24,SYN-L3-024-2026,Commercial Property / TPP,Forklift impact to racking,racking impact,"June 16, 2026",01_First_Notice_of_Loss.csv,"June 10, 2026",Referenced,,,,Completed
+24,SYN-L3-024-2026,Commercial Property / TPP,Forklift impact to racking,warehouse shutdown,"June 16, 2026",02_Adjuster_Activity.pdf,"June 10, 2026",Relative,two days ago,"June 10, 2026",day,Completed
+24,SYN-L3-024-2026,Commercial Property / TPP,Forklift impact to racking,safety inspection,"June 16, 2026",03_Vendor_Work_Order.txt,"June 12, 2026",Relative,three days ago,"June 12, 2026",day,Completed
+24,SYN-L3-024-2026,Commercial Property / TPP,Forklift impact to racking,engineer assessment,"June 16, 2026",04_Insured_Email.jpg,"June 14, 2026",Referenced,,,,Completed
+24,SYN-L3-024-2026,Commercial Property / TPP,Forklift impact to racking,inventory relocation,"June 16, 2026",05_Field_Inspection.docx,"June 15, 2026",Relative,two days ago,"June 15, 2026",day,Completed
+24,SYN-L3-024-2026,Commercial Property / TPP,Forklift impact to racking,repair quote,"June 16, 2026",06_Claims_Correspondence.csv,"June 16, 2026",Explicit,,,,Completed

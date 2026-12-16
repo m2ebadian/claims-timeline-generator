@@ -1,0 +1,85 @@
+{
+  "case": "L5_packet_29",
+  "level": 5,
+  "note": "Converted from Auto-Owners' 'Level 5 Claim Packet 29 Ground Truth.csv' without changing events, dates, sources or statuses. event_type and flags were added by us from the event name and expected status.",
+  "events": [
+    {
+      "event_date": "2026-07-01",
+      "event_type": "loss",
+      "summary": "Loss first reported by insured",
+      "source": [
+        "01_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "flags": [],
+      "ao_event_id": "E01",
+      "ao_expected_status": "confirmed",
+      "ao_evidence": "FNOL expressly states loss date",
+      "ao_resolution_policy": "Include in timeline"
+    },
+    {
+      "event_date": "2026-07-07",
+      "event_type": "estimate",
+      "summary": "Repair estimate completed",
+      "source": [
+        "04_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "flags": [],
+      "ao_event_id": "E03",
+      "ao_expected_status": "confirmed",
+      "ao_evidence": "Activity log explicitly references earlier estimate completion date.",
+      "ao_resolution_policy": "Include in timeline"
+    },
+    {
+      "event_date": "2026-07-14",
+      "event_type": "payment",
+      "summary": "Initial claim payment issued",
+      "source": [
+        "07_Payment_Advice"
+      ],
+      "source_excerpt": "",
+      "flags": [],
+      "ao_event_id": "E05",
+      "ao_expected_status": "confirmed",
+      "ao_evidence": "Payment advice explicitly identifies issuance date.",
+      "ao_resolution_policy": "Include in timeline"
+    },
+    {
+      "event_date": "2026-07-16",
+      "event_type": "contact",
+      "summary": "Insured contacted adjuster",
+      "source": [
+        "05_Insured_Status_Message",
+        "04_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "flags": [],
+      "ao_event_id": "E04",
+      "ao_expected_status": "confirmed",
+      "ao_evidence": "Status message references prior contact date, corroborated by activity log.",
+      "ao_resolution_policy": "Include once; deduplicate sources"
+    },
+    {
+      "event_date": null,
+      "event_type": "repair",
+      "summary": "Emergency mitigation completed",
+      "source": [
+        "02_Field_Inspection",
+        "03_Contractor_or_Witness_Email"
+      ],
+      "source_excerpt": "",
+      "flags": [
+        "contradiction"
+      ],
+      "ao_event_id": "E02",
+      "ao_expected_status": "conflicting",
+      "ao_evidence": "Field services says 2026-07-05; other source says 2026-07-03. Same assignment and activity.",
+      "ao_resolution_policy": "Flag conflict; preserve both dates; do not select a single verified date",
+      "conflict_dates": [
+        "2026-07-05",
+        "2026-07-03"
+      ]
+    }
+  ]
+}

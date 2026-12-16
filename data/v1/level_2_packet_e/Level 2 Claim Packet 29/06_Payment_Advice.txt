@@ -1,0 +1,7 @@
+Payment Advice
+
+Claim: SYN-L2-029
+Policy line: CGL
+Loss category: landscaper property damage
+Document date: August 26, 2026
+Event referenced: Payment issued on August 15, 2026. 

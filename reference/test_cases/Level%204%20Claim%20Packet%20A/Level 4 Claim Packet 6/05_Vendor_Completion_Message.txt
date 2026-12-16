@@ -1,0 +1,8 @@
+Claim: SYN-L4-006
+Policy line: Homeowners
+Loss description: water heater supply line failure
+Record date: March 5, 2026
+
+RE: WO-006-B
+Work for WO-006-B was completed 4 calendar days after the start date recorded on the work order.
+The completion message does not separately list the completion date.

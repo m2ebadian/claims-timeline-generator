@@ -1,0 +1,7 @@
+First Notice of Loss
+
+Claim: SYN-L2-022
+Policy line: BOP
+Loss category: bakery refrigeration loss
+Document date: June 09, 2026
+Event referenced: Loss occurred: bakery refrigeration loss on June 06, 2026. 

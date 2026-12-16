@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-5a4bef4ad4d75ca09f99ef6918df112b",
+  "level": 6,
+  "line_of_business": "Homeowners",
+  "claim_id": "DEV-L6-002",
+  "origin": "generated: data/generated/build_level5_6.py (developer-made, not AO data)",
+  "events": [
+    {
+      "event_id": "dev-l6-002-01",
+      "event_date": "2026-03-01",
+      "date_precision": "month",
+      "date_basis": "explicit",
+      "date_text": "March 2026",
+      "event_type": "loss",
+      "summary": "Basement flooded after heavy rain",
+      "source": "art-b1ec9e5af34b58f9b995bddaa17b3002",
+      "artifact_date": null,
+      "source_excerpt": "Our basement flooded in March 2026 after heavy rain.",
+      "evidence": [
+        {
+          "artifact_id": "art-b1ec9e5af34b58f9b995bddaa17b3002",
+          "artifact_date": null,
+          "excerpt": "Our basement flooded in March 2026 after heavy rain."
+        }
+      ],
+      "amounts": [],
+      "flags": [
+        "missing_artifact_date"
+      ],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l6-002-02",
+      "event_date": "2026-04-02",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "April 2, 2026",
+      "event_type": "contact",
+      "summary": "Flood reported by phone",
+      "source": "art-b1ec9e5af34b58f9b995bddaa17b3002",
+      "artifact_date": null,
+      "source_excerpt": "We reported it by phone on April 2, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-b1ec9e5af34b58f9b995bddaa17b3002",
+          "artifact_date": null,
+          "excerpt": "We reported it by phone on April 2, 2026."
+        }
+      ],
+      "amounts": [],
+      "flags": [
+        "missing_artifact_date"
+      ],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l6-002-03",
+      "event_date": "2026-04-30",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "April 30, 2026",
+      "event_type": "payment",
+      "summary": "Payment issued for flood cleanup",
+      "source": "art-1510b927943453c28183119217485c64",
+      "artifact_date": "2026-04-30",
+      "source_excerpt": "Payment of $3,200.00 issued on April 30, 2026 for flood cleanup.",
+      "evidence": [
+        {
+          "artifact_id": "art-1510b927943453c28183119217485c64",
+          "artifact_date": "2026-04-30",
+          "excerpt": "Payment of $3,200.00 issued on April 30, 2026 for flood cleanup."
+        }
+      ],
+      "amounts": [
+        "$3,200.00"
+      ],
+      "flags": [
+        "gap"
+      ],
+      "conflicts": []
+    }
+  ]
+}

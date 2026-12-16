@@ -1,0 +1,7 @@
+Inspection Report
+
+Claim: SYN-L2-004
+Policy line: BOP
+Loss category: retail sprinkler discharge
+Document date: February 25, 2026
+Event referenced: Repairs authorized on February 14, 2026. 

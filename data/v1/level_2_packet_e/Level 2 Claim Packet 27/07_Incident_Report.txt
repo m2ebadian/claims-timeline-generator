@@ -1,0 +1,7 @@
+Incident Report
+
+Claim: SYN-L2-027
+Policy line: Commercial Auto
+Loss category: construction pickup collision
+Document date: July 24, 2026
+Event referenced: Third party contacted on July 16, 2026. 

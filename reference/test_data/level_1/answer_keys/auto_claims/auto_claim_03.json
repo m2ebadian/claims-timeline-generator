@@ -1,0 +1,211 @@
+{
+  "case": "Auto Claim 3",
+  "claim_number": "SYN-AUTO-003",
+  "level": 1,
+  "events": [
+    {
+      "event_date": "2026-10-03",
+      "event_type": "loss",
+      "summary": "Insured struck a deer on M-52",
+      "source": [
+        "01_FNOL",
+        "02_Law_Enforcement_Incident"
+      ],
+      "source_excerpt": "Date of Loss: October 3, 2026"
+    },
+    {
+      "event_date": "2026-10-03",
+      "event_type": "other",
+      "summary": "Deputy arrived at scene",
+      "source": [
+        "02_Law_Enforcement_Incident"
+      ],
+      "source_excerpt": "Deputy arrived: October 3, 2026 at 7:08 AM"
+    },
+    {
+      "event_date": "2026-10-03",
+      "event_type": "other",
+      "summary": "Vehicle towed to Northside Collision Center",
+      "source": [
+        "03_Towing_Invoice",
+        "02_Law_Enforcement_Incident",
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "Delivered To Northside Collision Center at 8:04 AM on October 3, 2026"
+    },
+    {
+      "event_date": "2026-10-03",
+      "event_type": "contact",
+      "summary": "Claim reported",
+      "source": [
+        "01_FNOL"
+      ],
+      "source_excerpt": "Reported to Insurer: October 3, 2026 at 8:15 AM"
+    },
+    {
+      "event_date": "2026-10-04",
+      "event_type": "other",
+      "summary": "Insured gave shop keys and signed authorization to inspect",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "I went to the shop on October 4, 2026 at 8:30 AM and provided the keys and signed their authorization to inspect the vehicle."
+    },
+    {
+      "event_date": "2026-10-04",
+      "event_type": "contact",
+      "summary": "Insured uploaded damage photos to claim portal",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "I also sent six photos of the damage to the claim portal on October 4, 2026 at 8:48 AM."
+    },
+    {
+      "event_date": "2026-10-05",
+      "event_type": "contact",
+      "summary": "Adjuster spoke with insured",
+      "source": [
+        "05_Adjuster_Notes"
+      ],
+      "source_excerpt": "Spoke with insured on October 5, 2026 at 10:05 AM."
+    },
+    {
+      "event_date": "2026-10-06",
+      "event_type": "inspection",
+      "summary": "Field appraiser inspected vehicle",
+      "source": [
+        "06_Field_Appraisal",
+        "05_Adjuster_Notes"
+      ],
+      "source_excerpt": "Inspection Date: October 6, 2026"
+    },
+    {
+      "event_date": "2026-10-07",
+      "event_type": "estimate",
+      "summary": "Estimate of $4,862.44 completed",
+      "source": [
+        "06_Field_Appraisal",
+        "05_Adjuster_Notes"
+      ],
+      "source_excerpt": "Estimate completed: October 7, 2026"
+    },
+    {
+      "event_date": "2026-10-08",
+      "event_type": "decision",
+      "summary": "Repair authorization issued to shop",
+      "source": [
+        "05_Adjuster_Notes",
+        "07_Repair_Status_Notice"
+      ],
+      "source_excerpt": "Repair authorization issued to Northside Collision Center on October 8, 2026 at 3:15 PM."
+    },
+    {
+      "event_date": "2026-10-08",
+      "event_type": "payment",
+      "summary": "Initial repair payment of $4,362.44 authorized",
+      "source": [
+        "08_Claim_Payment_Summary"
+      ],
+      "source_excerpt": "October 8, 2026 - Initial repair payment authorized: $4,362.44 after deductible."
+    },
+    {
+      "event_date": "2026-10-09",
+      "event_type": "repair",
+      "summary": "Disassembly began; hidden damage found",
+      "source": [
+        "07_Repair_Status_Notice"
+      ],
+      "source_excerpt": "Vehicle disassembly began on October 9, 2026 at 9:00 AM."
+    },
+    {
+      "event_date": "2026-10-09",
+      "event_type": "estimate",
+      "summary": "Supplement of $638.20 submitted",
+      "source": [
+        "07_Repair_Status_Notice"
+      ],
+      "source_excerpt": "A supplemental estimate for $638.20 was prepared and submitted to the insurer on October 9, 2026 at 2:14 PM."
+    },
+    {
+      "event_date": "2026-10-10",
+      "event_type": "decision",
+      "summary": "Supplement authorized",
+      "source": [
+        "07_Repair_Status_Notice"
+      ],
+      "source_excerpt": "Supplemental authorization was received on October 10, 2026 at 11:36 AM."
+    },
+    {
+      "event_date": "2026-10-10",
+      "event_type": "payment",
+      "summary": "Supplemental payment of $638.20 authorized",
+      "source": [
+        "08_Claim_Payment_Summary"
+      ],
+      "source_excerpt": "October 10, 2026 - Supplemental repair payment authorized: $638.20."
+    },
+    {
+      "event_date": "2026-10-10",
+      "event_type": "repair",
+      "summary": "Repairs resumed",
+      "source": [
+        "07_Repair_Status_Notice"
+      ],
+      "source_excerpt": "Repairs resumed on October 10, 2026 at 1:00 PM."
+    },
+    {
+      "event_date": "2026-10-15",
+      "event_type": "repair",
+      "summary": "All repairs completed",
+      "source": [
+        "07_Repair_Status_Notice"
+      ],
+      "source_excerpt": "All repairs were completed on October 15, 2026."
+    },
+    {
+      "event_date": "2026-10-15",
+      "event_type": "contact",
+      "summary": "Insured told vehicle is ready",
+      "source": [
+        "07_Repair_Status_Notice"
+      ],
+      "source_excerpt": "The customer was notified that the vehicle was ready for pickup on October 15, 2026 at 4:02 PM."
+    },
+    {
+      "event_date": "2026-10-16",
+      "event_type": "other",
+      "summary": "Insured picked up repaired vehicle",
+      "source": [
+        "08_Claim_Payment_Summary"
+      ],
+      "source_excerpt": "The insured picked up the repaired vehicle from Northside Collision Center on October 16, 2026 at 10:18 AM."
+    },
+    {
+      "event_date": "2026-10-16",
+      "event_type": "payment",
+      "summary": "Towing reimbursement of $214.00 issued",
+      "source": [
+        "08_Claim_Payment_Summary"
+      ],
+      "source_excerpt": "October 16, 2026 - Towing reimbursement of $214.00 issued to insured."
+    },
+    {
+      "event_date": "2026-10-16",
+      "event_type": "contact",
+      "summary": "Adjuster confirmed vehicle received and no more damage claimed",
+      "source": [
+        "08_Claim_Payment_Summary"
+      ],
+      "source_excerpt": "the adjuster confirmed with the insured that the vehicle had been received"
+    },
+    {
+      "event_date": "2026-10-16",
+      "event_type": "decision",
+      "summary": "Property-damage portion of claim closed",
+      "source": [
+        "08_Claim_Payment_Summary"
+      ],
+      "source_excerpt": "The property-damage portion of claim SYN-AUTO-003 was closed on"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Claim ID,Event Date,Event,Primary Source,Source Document Date,Extraction Type,Required Source Documents,Dependency Chain
+SYN-L4-028,2026-08-17,Loss occurred,01_Notice_of_Loss.pdf,2026-08-18,Explicit,,Loss date stated in notice
+SYN-L4-028,2026-08-19,Incident report filed,08_Police_or_Incident_Report.pdf,2026-08-19,Explicit,,Event date in same document
+SYN-L4-028,2026-08-19,Insured requested status,07_Insured_Email.docx,2026-08-19,Explicit,,Event date in same document
+SYN-L4-028,2026-08-20,Inspection performed,02_Inspection_Register.csv,2026-08-21,Referenced,,Register states inspection date
+SYN-L4-028,2026-08-20,Temporary protective measures installed,03_Adjuster_Review.docx,2026-08-23,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-028-A; inspection register dates INSP-028-A
+SYN-L4-028,2026-08-22,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-08-22,Explicit,,Event date in same document
+SYN-L4-028,2026-08-22,Vendor work started,04_Vendor_Work_Order.pdf,2026-08-23,Referenced,,Work order states start date
+SYN-L4-028,2026-08-24,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-08-24,Explicit,,Event date in same document
+SYN-L4-028,2026-08-24,Vendor work completed,05_Vendor_Completion_Message.txt,2026-08-26,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-028-B started 2026-08-22; add 2 calendar days
+SYN-L4-028,2026-08-25,Coverage and documents reviewed,12_Adjuster_Diary.txt,2026-08-25,Explicit,,Event date in same document
+SYN-L4-028,2026-08-27,Estimate prepared,13_Estimate.docx,2026-08-27,Explicit,,Event date in same document
+SYN-L4-028,2026-08-27,Vendor invoice issued,11_Invoice.pdf,2026-08-27,Explicit,,Event date in same document
+SYN-L4-028,2026-08-28,Approval recorded,14_Approval_Register.csv,2026-08-28,Explicit,,Event date in same document
+SYN-L4-028,2026-08-30,Claim payment issued,06_Payment_Advice.pdf,2026-08-30,Explicit,,Payment date directly stated
+SYN-L4-028,2026-09-01,Closeout correspondence issued,15_Closeout_Letter.pdf,2026-09-01,Explicit,,Event date in same document

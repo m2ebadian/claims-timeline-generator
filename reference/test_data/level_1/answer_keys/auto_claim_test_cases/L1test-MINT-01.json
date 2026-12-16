@@ -1,0 +1,111 @@
+{
+  "case": "L2-MINT-01",
+  "level": 2,
+  "what_makes_it_hard": "Most events are only described in later recaps (log recap, shop invoice, insured email); dates lack years or months ('the 26th')",
+  "events": [
+    {
+      "event_date": "2026-06-06",
+      "event_type": "loss",
+      "summary": "Parked vehicle struck in Frandor lot (hit and run)",
+      "source": [
+        "01_FNOL_Report",
+        "02_Police_Report_Summary"
+      ],
+      "source_excerpt": "Date of Loss: 06/06/2026"
+    },
+    {
+      "event_date": "2026-06-07",
+      "event_type": "other",
+      "summary": "Owner reported hit and run to Lansing Police",
+      "source": [
+        "02_Police_Report_Summary"
+      ],
+      "source_excerpt": "Incident reported to LPD on June 7 by the vehicle owner."
+    },
+    {
+      "event_date": "2026-06-08",
+      "event_type": "contact",
+      "summary": "Claim reported to insurer",
+      "source": [
+        "01_FNOL_Report"
+      ],
+      "source_excerpt": "Date Reported: June 8, 2026"
+    },
+    {
+      "event_date": "2026-06-08",
+      "event_type": "contact",
+      "summary": "Adjuster set up claim and spoke with insured",
+      "source": [
+        "03_Adjuster_Activity_Log"
+      ],
+      "source_excerpt": "Claim set up. Spoke with insured, who confirmed the vehicle is drivable."
+    },
+    {
+      "event_date": "2026-06-10",
+      "event_type": "inspection",
+      "summary": "Vehicle inspected at insured's workplace",
+      "source": [
+        "03_Adjuster_Activity_Log"
+      ],
+      "source_excerpt": "inspection was done 6/10 at insured's workplace"
+    },
+    {
+      "event_date": "2026-06-11",
+      "event_type": "estimate",
+      "summary": "Repair estimate of $3,214.88 prepared",
+      "source": [
+        "04_Repair_Estimate",
+        "03_Adjuster_Activity_Log"
+      ],
+      "source_excerpt": "Estimate Prepared: 11-Jun-2026"
+    },
+    {
+      "event_date": "2026-06-12",
+      "event_type": "decision",
+      "summary": "Repair estimate approved",
+      "source": [
+        "03_Adjuster_Activity_Log"
+      ],
+      "source_excerpt": "estimate approved 6/12"
+    },
+    {
+      "event_date": "2026-06-22",
+      "event_type": "repair",
+      "summary": "Repairs started",
+      "source": [
+        "03_Adjuster_Activity_Log",
+        "05_Repair_Invoice",
+        "07_Insured_Email"
+      ],
+      "source_excerpt": "Shop confirmed by phone that repairs started June 22"
+    },
+    {
+      "event_date": "2026-06-26",
+      "event_type": "repair",
+      "summary": "Repairs completed",
+      "source": [
+        "03_Adjuster_Activity_Log",
+        "05_Repair_Invoice"
+      ],
+      "source_excerpt": "wrapped up on the 26th"
+    },
+    {
+      "event_date": "2026-06-27",
+      "event_type": "other",
+      "summary": "Insured picked up repaired vehicle",
+      "source": [
+        "07_Insured_Email"
+      ],
+      "source_excerpt": "I picked the car up on June 27."
+    },
+    {
+      "event_date": "2026-07-01",
+      "event_type": "payment",
+      "summary": "Payment of $2,714.88 issued",
+      "source": [
+        "06_Payment_Letter"
+      ],
+      "source_excerpt": "Payment issued 7/1/26 for claim SYN-AUTO-2026-0141."
+    }
+  ]
+}

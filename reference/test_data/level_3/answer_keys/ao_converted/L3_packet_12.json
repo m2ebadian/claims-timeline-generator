@@ -1,0 +1,84 @@
+{
+  "case": "L3_packet_12",
+  "claim_id": "SYN-L3-012-2026",
+  "level": 3,
+  "line": "Commercial Property / TPP",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 12 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-04-05",
+      "event_type": "loss",
+      "summary": "sprinkler release",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-03-30",
+      "ao_event_label": "sprinkler release"
+    },
+    {
+      "event_date": "2026-04-05",
+      "event_type": "other",
+      "summary": "facility shutdown",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-04-07",
+      "ao_event_label": "facility shutdown",
+      "date_text": "ten days ago"
+    },
+    {
+      "event_date": "2026-04-05",
+      "event_type": "repair",
+      "summary": "water extraction",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-04-01",
+      "ao_event_label": "water extraction",
+      "date_text": "three days ago"
+    },
+    {
+      "event_date": "2026-04-05",
+      "event_type": "inspection",
+      "summary": "equipment assessment",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-04-03",
+      "ao_event_label": "equipment assessment"
+    },
+    {
+      "event_date": "2026-04-05",
+      "event_type": "inspection",
+      "summary": "adjuster inspection",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-04-05",
+      "ao_event_label": "adjuster inspection",
+      "date_text": "three days ago"
+    },
+    {
+      "event_date": "2026-04-05",
+      "event_type": "other",
+      "summary": "inventory reconciliation",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-04-05",
+      "ao_event_label": "inventory reconciliation"
+    }
+  ]
+}

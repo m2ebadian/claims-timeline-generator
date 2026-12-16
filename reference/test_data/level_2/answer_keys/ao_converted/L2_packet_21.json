@@ -1,0 +1,89 @@
+{
+  "case": "L2_packet_21",
+  "claim_id": "SYN-L2-021",
+  "level": 2,
+  "line": "Commercial Auto",
+  "note": "Converted from Auto-Owners' 'Level 2 Claim Packet 21 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-05-30",
+      "event_type": "loss",
+      "summary": "Loss occurred: bus mirror collision",
+      "source": [
+        "01_First_Notice_of_Loss",
+        "10_Recorded_Call_Summary"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-08",
+      "ao_event_label": "Loss occurred: bus mirror collision"
+    },
+    {
+      "event_date": "2026-06-01",
+      "event_type": "other",
+      "summary": "incident report filed",
+      "source": [
+        "02_Adjuster_Diary",
+        "13_Field_Note"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-08",
+      "ao_event_label": "incident report filed"
+    },
+    {
+      "event_date": "2026-06-04",
+      "event_type": "contact",
+      "summary": "third party contacted",
+      "source": [
+        "03_Insured_Email",
+        "07_Incident_Report"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-06",
+      "ao_event_label": "third party contacted"
+    },
+    {
+      "event_date": "2026-06-08",
+      "event_type": "inspection",
+      "summary": "assessment completed",
+      "source": [
+        "04_Vendor_Work_Order",
+        "11_Repair_Update",
+        "12_Third_Party_Letter",
+        "13_Field_Note"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-09",
+      "ao_event_label": "assessment completed"
+    },
+    {
+      "event_date": "2026-06-13",
+      "event_type": "decision",
+      "summary": "review concluded",
+      "source": [
+        "05_Inspection_Report",
+        "08_Contractor_Letter"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-16",
+      "ao_event_label": "review concluded"
+    },
+    {
+      "event_date": "2026-06-20",
+      "event_type": "payment",
+      "summary": "settlement paid",
+      "source": [
+        "06_Payment_Advice",
+        "09_Service_Invoice"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-25",
+      "ao_event_label": "settlement paid"
+    }
+  ]
+}

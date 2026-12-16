@@ -1,0 +1,83 @@
+{
+  "case": "L3_packet_19",
+  "claim_id": "SYN-L3-019-2026",
+  "level": 3,
+  "line": "Personal Auto",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 19 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-05-17",
+      "event_type": "loss",
+      "summary": "parked vehicle struck",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-13",
+      "ao_event_label": "parked vehicle struck"
+    },
+    {
+      "event_date": "2026-05-17",
+      "event_type": "other",
+      "summary": "security report",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-05-09",
+      "ao_event_label": "security report"
+    },
+    {
+      "event_date": "2026-05-17",
+      "event_type": "other",
+      "summary": "police filing",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-17",
+      "ao_event_label": "police filing",
+      "date_text": "one week ago"
+    },
+    {
+      "event_date": "2026-05-17",
+      "event_type": "contact",
+      "summary": "witness contacted",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-17",
+      "ao_event_label": "witness contacted"
+    },
+    {
+      "event_date": "2026-05-17",
+      "event_type": "estimate",
+      "summary": "damage appraisal",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-21",
+      "ao_event_label": "damage appraisal",
+      "date_text": "one week ago"
+    },
+    {
+      "event_date": "2026-05-17",
+      "event_type": "other",
+      "summary": "other driver identified",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-05-17",
+      "ao_event_label": "other driver identified"
+    }
+  ]
+}

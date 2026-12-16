@@ -1,0 +1,81 @@
+{
+  "case": "L2_packet_30",
+  "claim_id": "SYN-L2-030",
+  "level": 2,
+  "line": "Commercial Property / TPP",
+  "note": "Converted from Auto-Owners' 'Level 2 Claim Packet 30 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-08-01",
+      "event_type": "loss",
+      "summary": "Loss occurred: storage facility vandalism",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-08-03",
+      "ao_event_label": "Loss occurred: storage facility vandalism"
+    },
+    {
+      "event_date": "2026-08-03",
+      "event_type": "other",
+      "summary": "incident report filed",
+      "source": [
+        "02_Adjuster_Diary"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-08-11",
+      "ao_event_label": "incident report filed"
+    },
+    {
+      "event_date": "2026-08-06",
+      "event_type": "contact",
+      "summary": "third party contacted",
+      "source": [
+        "03_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-08-08",
+      "ao_event_label": "third party contacted"
+    },
+    {
+      "event_date": "2026-08-10",
+      "event_type": "inspection",
+      "summary": "assessment completed",
+      "source": [
+        "04_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-08-18",
+      "ao_event_label": "assessment completed"
+    },
+    {
+      "event_date": "2026-08-15",
+      "event_type": "decision",
+      "summary": "review concluded",
+      "source": [
+        "05_Inspection_Report"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-08-26",
+      "ao_event_label": "review concluded"
+    },
+    {
+      "event_date": "2026-08-22",
+      "event_type": "payment",
+      "summary": "settlement paid",
+      "source": [
+        "06_Payment_Advice"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-09-01",
+      "ao_event_label": "settlement paid"
+    }
+  ]
+}

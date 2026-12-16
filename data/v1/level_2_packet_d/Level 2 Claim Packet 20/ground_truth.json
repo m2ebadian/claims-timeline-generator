@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-c9885fb55f625a9bbc97916786eef2ee",
+  "level": 2,
+  "line_of_business": "Homeowners",
+  "claim_id": "SYN-L2-020",
+  "origin": "reference/test_data/level_2/Packet D/Ground Truth/Level 2 Claim Packet 20 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-05-23",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Loss occurred: lightning electronics damage",
+      "source": "art-400df8b529e5599a9d06869ba814db18",
+      "artifact_date": "2026-05-26",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-400df8b529e5599a9d06869ba814db18",
+          "artifact_date": "2026-05-26",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-05-25",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "emergency service completed",
+      "source": "art-84aa8f7b358c5986874014a2c0e092ed",
+      "artifact_date": "2026-06-01",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-84aa8f7b358c5986874014a2c0e092ed",
+          "artifact_date": "2026-06-01",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-05-28",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "adjuster inspected",
+      "source": "art-715a01be96b053e7a2a0252e56874627",
+      "artifact_date": "2026-05-29",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-715a01be96b053e7a2a0252e56874627",
+          "artifact_date": "2026-05-29",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-06-01",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "estimate received",
+      "source": "art-e0388793942e5a45a4ccd3e6211aac66",
+      "artifact_date": "2026-06-12",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-e0388793942e5a45a4ccd3e6211aac66",
+          "artifact_date": "2026-06-12",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-06-06",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "restoration completed",
+      "source": "art-6049210145ba5354ad25fc1c551e2397",
+      "artifact_date": "2026-06-13",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-6049210145ba5354ad25fc1c551e2397",
+          "artifact_date": "2026-06-13",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-06-13",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": "art-7aa5abe19afc52bdb2a8ad3997ca9301",
+      "artifact_date": "2026-06-24",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-7aa5abe19afc52bdb2a8ad3997ca9301",
+          "artifact_date": "2026-06-24",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Claim: SYN-L4-023
+Policy line: CGL
+Loss description: restaurant patron injury
+Record date: July 16, 2026
+
+On July 16, 2026, adjuster reviewed coverage and vendor documentation.

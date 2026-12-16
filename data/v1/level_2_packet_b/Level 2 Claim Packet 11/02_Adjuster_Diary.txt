@@ -1,0 +1,7 @@
+Adjuster Diary
+
+Claim: SYN-L2-011
+Policy line: CGL
+Loss category: contractor damaged customer flooring
+Document date: March 29, 2026
+Event referenced: Emergency service completed on March 23, 2026. 

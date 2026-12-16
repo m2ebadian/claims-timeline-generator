@@ -1,0 +1,6 @@
+Claim: SYN-L4-018
+Policy line: BOP
+Loss description: office break-in
+Record date: June 6, 2026
+
+On June 6, 2026, adjuster reviewed coverage and vendor documentation.

@@ -1,0 +1,109 @@
+{
+  "case": "L3_packet_30",
+  "claim_id": "SYN-L3-030-2026",
+  "level": 3,
+  "line": "Commercial Property / TPP",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 30 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-07-30",
+      "event_type": "loss",
+      "summary": "electrical surge",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-14",
+      "ao_event_label": "electrical surge"
+    },
+    {
+      "event_date": "2026-07-30",
+      "event_type": "other",
+      "summary": "electrician dispatched",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-07-17",
+      "ao_event_label": "electrician dispatched",
+      "date_text": "three days ago"
+    },
+    {
+      "event_date": "2026-07-30",
+      "event_type": "other",
+      "summary": "equipment shutdown",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-07-22",
+      "ao_event_label": "equipment shutdown",
+      "date_text": "one week ago"
+    },
+    {
+      "event_date": "2026-07-30",
+      "event_type": "inspection",
+      "summary": "diagnostic report",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-18",
+      "ao_event_label": "diagnostic report"
+    },
+    {
+      "event_date": "2026-07-30",
+      "event_type": "inspection",
+      "summary": "adjuster inspection",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-07-24",
+      "ao_event_label": "adjuster inspection",
+      "date_text": "five days ago"
+    },
+    {
+      "event_date": "2026-07-30",
+      "event_type": "estimate",
+      "summary": "replacement quote",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-07-22",
+      "ao_event_label": "replacement quote"
+    },
+    {
+      "event_date": "2026-07-30",
+      "event_type": "repair",
+      "summary": "equipment installed",
+      "source": [
+        "07_Contractor_Status"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-08-04",
+      "ao_event_label": "equipment installed",
+      "date_text": "ten days ago"
+    },
+    {
+      "event_date": "2026-07-30",
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": [
+        "08_Claim_Review"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-07-30",
+      "ao_event_label": "payment issued"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Inspection Report
+
+Claim: SYN-L2-026
+Policy line: Homeowners
+Loss category: chimney fire
+Document date: July 24, 2026
+Event referenced: Restoration completed on July 18, 2026. 

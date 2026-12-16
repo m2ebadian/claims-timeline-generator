@@ -1,0 +1,8 @@
+Claim: SYN-L4-004
+Policy line: Personal Auto
+Loss description: hail damage to vehicle
+Record date: February 15, 2026
+
+RE: WO-004-B
+Work for WO-004-B was completed 2 calendar days after the start date recorded on the work order.
+The completion message does not separately list the completion date.

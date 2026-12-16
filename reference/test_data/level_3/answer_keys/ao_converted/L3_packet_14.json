@@ -1,0 +1,84 @@
+{
+  "case": "L3_packet_14",
+  "claim_id": "SYN-L3-014-2026",
+  "level": 3,
+  "line": "Homeowners",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 14 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-04-17",
+      "event_type": "loss",
+      "summary": "stove fire",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-04-13",
+      "ao_event_label": "stove fire"
+    },
+    {
+      "event_date": "2026-04-17",
+      "event_type": "other",
+      "summary": "fire crew arrival",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-04-12",
+      "ao_event_label": "fire crew arrival",
+      "date_text": "three days ago"
+    },
+    {
+      "event_date": "2026-04-17",
+      "event_type": "other",
+      "summary": "temporary lodging check-in",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-04-14",
+      "ao_event_label": "temporary lodging check-in",
+      "date_text": "four days ago"
+    },
+    {
+      "event_date": "2026-04-17",
+      "event_type": "inspection",
+      "summary": "adjuster inspection",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-04-15",
+      "ao_event_label": "adjuster inspection"
+    },
+    {
+      "event_date": "2026-04-17",
+      "event_type": "estimate",
+      "summary": "cleaning estimate",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-04-16",
+      "ao_event_label": "cleaning estimate",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-04-17",
+      "event_type": "repair",
+      "summary": "contractor mobilization",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-04-17",
+      "ao_event_label": "contractor mobilization"
+    }
+  ]
+}

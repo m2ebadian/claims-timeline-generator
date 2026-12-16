@@ -1,0 +1,109 @@
+{
+  "case": "L3_packet_16",
+  "claim_id": "SYN-L3-016-2026",
+  "level": 3,
+  "line": "BOP",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 16 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-05-07",
+      "event_type": "loss",
+      "summary": "freezer failure",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-04-25",
+      "ao_event_label": "freezer failure"
+    },
+    {
+      "event_date": "2026-05-07",
+      "event_type": "other",
+      "summary": "food inventory discarded",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-04-23",
+      "ao_event_label": "food inventory discarded",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-05-07",
+      "event_type": "inspection",
+      "summary": "service technician visit",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-02",
+      "ao_event_label": "service technician visit",
+      "date_text": "ten days ago"
+    },
+    {
+      "event_date": "2026-05-07",
+      "event_type": "contact",
+      "summary": "insured report",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-04-29",
+      "ao_event_label": "insured report"
+    },
+    {
+      "event_date": "2026-05-07",
+      "event_type": "decision",
+      "summary": "adjuster review",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-03",
+      "ao_event_label": "adjuster review",
+      "date_text": "one week ago"
+    },
+    {
+      "event_date": "2026-05-07",
+      "event_type": "repair",
+      "summary": "replacement installed",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-04-29",
+      "ao_event_label": "replacement installed"
+    },
+    {
+      "event_date": "2026-05-07",
+      "event_type": "other",
+      "summary": "income worksheet received",
+      "source": [
+        "07_Contractor_Status"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-12",
+      "ao_event_label": "income worksheet received",
+      "date_text": "ten days ago"
+    },
+    {
+      "event_date": "2026-05-07",
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": [
+        "08_Claim_Review"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-05-07",
+      "ao_event_label": "payment issued"
+    }
+  ]
+}

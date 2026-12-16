@@ -1,0 +1,7 @@
+Vendor Work Order
+
+Claim: SYN-L2-023
+Policy line: CGL
+Loss category: visitor trip hazard
+Document date: June 28, 2026
+Event referenced: Estimate received on June 22, 2026. 

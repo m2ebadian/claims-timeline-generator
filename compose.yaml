@@ -1,0 +1,59 @@
+x-app: &app
+  build: .
+  image: claims-timeline-generator:local
+  env_file: .env
+
+services:
+  api:
+    <<: *app
+    command: ["uvicorn", "backend.api:app", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      CASES_DIR: /app/storage
+      # uploads are read when they arrive, so OCR has to be on in the API (CLAIMS_OCR=0 turns it off)
+      TIMELINE_OCR: ${CLAIMS_OCR:-1}
+      # the keys the reviewer types in the UI land here; the frontend writes the same file
+      TIMELINE_SECRETS_FILE: /app/secrets/secrets.toml
+    ports:
+      - "127.0.0.1:${CLAIMS_API_PORT:-8001}:8000"
+    volumes:
+      - cases:/app/storage
+      - secrets:/app/secrets
+      # share the local model and OCR caches: documents already read cost nothing again
+      - ./.cache/extraction:/app/.cache/extraction
+      - ./.cache/ocr:/app/.cache/ocr
+      - ./.cache/embeddings:/app/.cache/embeddings
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health', timeout=3).close()"]
+      interval: 3s
+      timeout: 5s
+      retries: 15
+
+  frontend:
+    <<: *app
+    command: ["streamlit", "run", "frontend/frontend.py", "--server.address=0.0.0.0", "--server.port=8501", "--server.headless=true"]
+    environment:
+      API_URL: http://api:8000
+      TIMELINE_SECRETS_FILE: /app/secrets/secrets.toml
+      # the look: pass a theme file on top of .env (docker compose --env-file .env --env-file .env.autoowners up -d)
+      UI_THEME: ${UI_THEME:-}
+      STREAMLIT_THEME_BASE: ${STREAMLIT_THEME_BASE:-}
+      STREAMLIT_THEME_PRIMARY_COLOR: ${STREAMLIT_THEME_PRIMARY_COLOR:-}
+      STREAMLIT_THEME_BACKGROUND_COLOR: ${STREAMLIT_THEME_BACKGROUND_COLOR:-}
+      STREAMLIT_THEME_SECONDARY_BACKGROUND_COLOR: ${STREAMLIT_THEME_SECONDARY_BACKGROUND_COLOR:-}
+      STREAMLIT_THEME_TEXT_COLOR: ${STREAMLIT_THEME_TEXT_COLOR:-}
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${CLAIMS_UI_PORT:-8502}:8501"
+    volumes:
+      - secrets:/app/secrets
+      # saved CLI runs offered under "Open saved run" (one folder per case)
+      - ${CLAIMS_DEMO_RUNS:-./runs/output/level_1/ocr_on}:/demo-runs:ro
+      - ./.cache/extraction:/app/.cache/extraction
+      - ./.cache/ocr:/app/.cache/ocr
+      - ./reference/test_data/level_1:/demo-cases:ro
+volumes:
+  cases:
+  # one file both containers read: the API and UI each have their own /app
+  secrets:

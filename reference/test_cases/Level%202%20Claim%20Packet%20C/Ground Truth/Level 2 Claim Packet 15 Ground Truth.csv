@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-015,2026-04-18,Loss occurred: fleet vehicle passenger injury,Referenced,01_First_Notice_of_Loss.txt,2026-04-26,Commercial Auto
+SYN-L2-015,2026-04-20,incident report filed,Referenced,02_Adjuster_Diary.pdf; 07_Incident_Report.docx; 08_Contractor_Letter.csv; 09_Service_Invoice.jpg; 10_Recorded_Call_Summary.pdf; 11_Repair_Update.jpg,2026-04-26; 2026-05-18; 2026-04-30; 2026-04-29; 2026-05-10; 2026-04-28,Commercial Auto
+SYN-L2-015,2026-04-23,third party contacted,Referenced,03_Insured_Email.jpg,2026-05-04,Commercial Auto
+SYN-L2-015,2026-04-27,assessment completed,Referenced,04_Vendor_Work_Order.jpg,2026-04-29,Commercial Auto
+SYN-L2-015,2026-05-02,review concluded,Referenced,05_Inspection_Report.txt,2026-05-09,Commercial Auto
+SYN-L2-015,2026-05-09,settlement paid,Referenced,06_Payment_Advice.txt; 07_Incident_Report.docx; 10_Recorded_Call_Summary.pdf,2026-05-18; 2026-05-18; 2026-05-10,Commercial Auto

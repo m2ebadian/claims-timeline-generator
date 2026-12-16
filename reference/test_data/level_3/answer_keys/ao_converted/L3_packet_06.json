@@ -1,0 +1,109 @@
+{
+  "case": "L3_packet_06",
+  "claim_id": "SYN-L3-006-2026",
+  "level": 3,
+  "line": "Commercial Property / TPP",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 6 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-03-08",
+      "event_type": "loss",
+      "summary": "roof leak discovered",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-02-24",
+      "ao_event_label": "roof leak discovered"
+    },
+    {
+      "event_date": "2026-03-08",
+      "event_type": "other",
+      "summary": "inventory moved",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-02-22",
+      "ao_event_label": "inventory moved",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-03-08",
+      "event_type": "repair",
+      "summary": "temporary roof tarp",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-02-28",
+      "ao_event_label": "temporary roof tarp",
+      "date_text": "one week ago"
+    },
+    {
+      "event_date": "2026-03-08",
+      "event_type": "inspection",
+      "summary": "adjuster visit",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-02-28",
+      "ao_event_label": "adjuster visit"
+    },
+    {
+      "event_date": "2026-03-08",
+      "event_type": "inspection",
+      "summary": "moisture inspection",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-03-01",
+      "ao_event_label": "moisture inspection",
+      "date_text": "four days ago"
+    },
+    {
+      "event_date": "2026-03-08",
+      "event_type": "estimate",
+      "summary": "roof bid",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-02-28",
+      "ao_event_label": "roof bid"
+    },
+    {
+      "event_date": "2026-03-08",
+      "event_type": "repair",
+      "summary": "repair completion",
+      "source": [
+        "07_Contractor_Status"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-03-05",
+      "ao_event_label": "repair completion",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-03-08",
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": [
+        "08_Claim_Review"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-03-08",
+      "ao_event_label": "payment issued"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-030,2026-08-01,Loss occurred: storage facility vandalism,Referenced,01_First_Notice_of_Loss.csv,2026-08-03,Commercial Property / TPP
+SYN-L2-030,2026-08-03,incident report filed,Referenced,02_Adjuster_Diary.csv,2026-08-11,Commercial Property / TPP
+SYN-L2-030,2026-08-06,third party contacted,Referenced,03_Insured_Email.pdf,2026-08-08,Commercial Property / TPP
+SYN-L2-030,2026-08-10,assessment completed,Referenced,04_Vendor_Work_Order.docx,2026-08-18,Commercial Property / TPP
+SYN-L2-030,2026-08-15,review concluded,Referenced,05_Inspection_Report.docx,2026-08-26,Commercial Property / TPP
+SYN-L2-030,2026-08-22,settlement paid,Referenced,06_Payment_Advice.docx,2026-09-01,Commercial Property / TPP

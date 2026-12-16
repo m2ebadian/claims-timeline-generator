@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "artifact_id": "art-d0de636fc6d053b59ac83ba76f0fa8ca",
+  "case_id": "case-a5eec634d9c75c58b204f4039d700b05",
+  "filename": "09_Tow_Receipt.jpg",
+  "source_key": "09_Tow_Receipt.jpg",
+  "mime_type": "image/jpeg",
+  "text": "",
+  "pages": [
+    {
+      "page_number": 1,
+      "char_start": 0,
+      "char_end": 0
+    }
+  ],
+  "needs_ocr": true,
+  "loader": "image-v1",
+  "metadata": {},
+  "text_coverage": "empty"
+}

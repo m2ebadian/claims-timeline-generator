@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-b7b92f1b015a52a39b70877c32b7e51c",
+  "level": 3,
+  "line_of_business": "Homeowners",
+  "claim_id": "SYN-L3-026-2026",
+  "origin": "reference/test_data/level_3/Packets 20-29/Ground Truth/Level 3 Claim Packet 26 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-07-06",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "tree fell",
+      "source": "art-456a4fe9849354c187838490c3f37995",
+      "artifact_date": "2026-06-24",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-456a4fe9849354c187838490c3f37995",
+          "artifact_date": "2026-06-24",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-07-06",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "two days ago",
+      "event_type": "repair",
+      "summary": "emergency tree removal",
+      "source": "art-8a1c2f5a91e85132b06a9495a0d10250",
+      "artifact_date": "2026-06-22",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-8a1c2f5a91e85132b06a9495a0d10250",
+          "artifact_date": "2026-06-22",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "two days ago (anchor 2026-06-22)"
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-07-06",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "one week ago",
+      "event_type": "contact",
+      "summary": "claim reported",
+      "source": "art-b49736f95bf05c139ee3c386bd0db690",
+      "artifact_date": "2026-06-28",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-b49736f95bf05c139ee3c386bd0db690",
+          "artifact_date": "2026-06-28",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "one week ago (anchor 2026-06-28)"
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-07-06",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "structural inspection",
+      "source": "art-7bc55ef811e852beb96ed09d57478fca",
+      "artifact_date": "2026-06-24",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-7bc55ef811e852beb96ed09d57478fca",
+          "artifact_date": "2026-06-24",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-07-06",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "three days ago",
+      "event_type": "estimate",
+      "summary": "garage estimate",
+      "source": "art-70382c75b36c544b9ff1df0dfc64cb13",
+      "artifact_date": "2026-06-28",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-70382c75b36c544b9ff1df0dfc64cb13",
+          "artifact_date": "2026-06-28",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "three days ago (anchor 2026-06-28)"
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-07-06",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "repair work started",
+      "source": "art-2291fdca930659fdac249a5ef3d522ed",
+      "artifact_date": "2026-06-28",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-2291fdca930659fdac249a5ef3d522ed",
+          "artifact_date": "2026-06-28",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_007",
+      "event_date": "2026-07-06",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "two days ago",
+      "event_type": "repair",
+      "summary": "repairs completed",
+      "source": "art-44d1729ecbd5558ebc0b60dc39f877f8",
+      "artifact_date": "2026-07-03",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-44d1729ecbd5558ebc0b60dc39f877f8",
+          "artifact_date": "2026-07-03",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "two days ago (anchor 2026-07-03)"
+    },
+    {
+      "event_id": "gt_008",
+      "event_date": "2026-07-06",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": "art-c8e2d31e43e15b0aaceb49095991f19a",
+      "artifact_date": "2026-07-06",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-c8e2d31e43e15b0aaceb49095991f19a",
+          "artifact_date": "2026-07-06",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

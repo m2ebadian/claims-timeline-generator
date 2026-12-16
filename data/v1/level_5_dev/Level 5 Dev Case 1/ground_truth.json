@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-93288713910054058bc2d1ef3b223b3b",
+  "level": 5,
+  "line_of_business": "Personal Auto",
+  "claim_id": "DEV-L5-001",
+  "origin": "generated: data/generated/build_level5_6.py (developer-made, not AO data)",
+  "events": [
+    {
+      "event_id": "dev-l5-001-01",
+      "event_date": "2026-09-09",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "Reported: September 9, 2026",
+      "event_type": "contact",
+      "summary": "Insured reported the claim",
+      "source": "art-6be79bafc2e25aed9e47fc77f20489cc",
+      "artifact_date": "2026-09-09",
+      "source_excerpt": "Claim: DEV-L5-001 | Reported: September 9, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-6be79bafc2e25aed9e47fc77f20489cc",
+          "artifact_date": "2026-09-09",
+          "excerpt": "Claim: DEV-L5-001 | Reported: September 9, 2026"
+        }
+      ],
+      "amounts": [],
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l5-001-02",
+      "event_date": "2026-09-08",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "September 8, 2026",
+      "event_type": "loss",
+      "summary": "Insured vehicle was rear-ended while stopped",
+      "source": "art-6be79bafc2e25aed9e47fc77f20489cc",
+      "artifact_date": "2026-09-09",
+      "source_excerpt": "The insured reports that the vehicle was rear-ended on September 8, 2026 while stopped at a light.",
+      "evidence": [
+        {
+          "artifact_id": "art-6be79bafc2e25aed9e47fc77f20489cc",
+          "artifact_date": "2026-09-09",
+          "excerpt": "The insured reports that the vehicle was rear-ended on September 8, 2026 while stopped at a light."
+        },
+        {
+          "artifact_id": "art-184e89d3ca75582e9fa34bd87d3680c3",
+          "artifact_date": "2026-09-10",
+          "excerpt": "Collision occurred on September 7, 2026 at Grand River Ave and Abbot Rd."
+        }
+      ],
+      "amounts": [],
+      "flags": [
+        "contradiction"
+      ],
+      "conflicts": [
+        {
+          "attribute": "event_date",
+          "values": [
+            "2026-09-07",
+            "2026-09-08"
+          ],
+          "artifact_ids": [
+            "art-184e89d3ca75582e9fa34bd87d3680c3",
+            "art-6be79bafc2e25aed9e47fc77f20489cc"
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "dev-l5-001-03",
+      "event_date": "2026-09-08",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "September 8, 2026",
+      "event_type": "other",
+      "summary": "Vehicle was towed by Northside Towing",
+      "source": "art-6be79bafc2e25aed9e47fc77f20489cc",
+      "artifact_date": "2026-09-09",
+      "source_excerpt": "The vehicle was towed by Northside Towing on September 8, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-6be79bafc2e25aed9e47fc77f20489cc",
+          "artifact_date": "2026-09-09",
+          "excerpt": "The vehicle was towed by Northside Towing on September 8, 2026."
+        },
+        {
+          "artifact_id": "art-184e89d3ca75582e9fa34bd87d3680c3",
+          "artifact_date": "2026-09-10",
+          "excerpt": "Northside Towing removed Vehicle 1 from the scene."
+        }
+      ],
+      "amounts": [],
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l5-001-04",
+      "event_date": "2026-09-12",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "September 12, 2026",
+      "event_type": "estimate",
+      "summary": "Repair estimate written by East Lansing Body Works",
+      "source": "art-3c32e4e9111754cd929f34faea2e0377",
+      "artifact_date": "2026-09-12",
+      "source_excerpt": "Estimate written on September 12, 2026 for rear bumper and trunk lid repair. Total: $2,400.00",
+      "evidence": [
+        {
+          "artifact_id": "art-3c32e4e9111754cd929f34faea2e0377",
+          "artifact_date": "2026-09-12",
+          "excerpt": "Estimate written on September 12, 2026 for rear bumper and trunk lid repair. Total: $2,400.00"
+        },
+        {
+          "artifact_id": "art-2d1d4340ca0d548a99728969dbbc4b82",
+          "artifact_date": null,
+          "excerpt": "Reviewed the shop estimate of $2,650.00 dated September 12 2026."
+        }
+      ],
+      "amounts": [
+        "$2,400.00"
+      ],
+      "flags": [
+        "contradiction"
+      ],
+      "conflicts": [
+        {
+          "attribute": "amounts",
+          "values": [
+            "$2,400.00",
+            "$2,650.00"
+          ],
+          "artifact_ids": [
+            "art-3c32e4e9111754cd929f34faea2e0377",
+            "art-2d1d4340ca0d548a99728969dbbc4b82"
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "dev-l5-001-05",
+      "event_date": "2026-09-15",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "2026-09-15",
+      "event_type": "payment",
+      "summary": "Payment issued to the body shop after the deductible",
+      "source": "art-2d1d4340ca0d548a99728969dbbc4b82",
+      "artifact_date": null,
+      "source_excerpt": "Payment of $2,150.00 issued to East Lansing Body Works after the $500.00 deductible.",
+      "evidence": [
+        {
+          "artifact_id": "art-2d1d4340ca0d548a99728969dbbc4b82",
+          "artifact_date": null,
+          "excerpt": "Payment of $2,150.00 issued to East Lansing Body Works after the $500.00 deductible."
+        }
+      ],
+      "amounts": [
+        "$2,150.00",
+        "$500.00"
+      ],
+      "flags": [],
+      "conflicts": []
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Vendor Work Order
+Claim: SYN-L3-024-2026 | Policy: Commercial Property / TPP | Record date: June 12, 2026
+
+Loss type: Forklift impact to racking. Reference: SYN-L3-024-2026. This is a synthetic claim record for evaluation.
+
+Case update: Safety inspection occurred three days ago. The responsible team confirmed the activity was completed.
+
+Follow-up routed to the claim file.

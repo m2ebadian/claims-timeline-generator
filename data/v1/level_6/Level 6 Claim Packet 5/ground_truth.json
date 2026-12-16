@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-2be0757c30b25eff8915ad7850e85cd2",
+  "level": 6,
+  "line_of_business": null,
+  "claim_id": null,
+  "origin": "reference/test_data/level_6/ground_truth_ao/Level 6 Claim Packet 5 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-03-04",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Loss first reported by insured",
+      "source": "art-00bd6e60a75b5857b55f469c14dd1077",
+      "artifact_date": null,
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-00bd6e60a75b5857b55f469c14dd1077",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "FNOL expressly states loss date | Include in timeline"
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": null,
+      "date_precision": "unknown",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Repair work started",
+      "source": "art-1453b31d7ccf556289c4966cd34abf2b",
+      "artifact_date": null,
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-1453b31d7ccf556289c4966cd34abf2b",
+          "artifact_date": null,
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-8a2e35ed0d0754f79adf1ed52f7c6a6f",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [
+        "gap"
+      ],
+      "conflicts": [],
+      "dependency_chain": "Assignment and follow-up exist, but neither confirms the event occurred or supplies an event date. | Do not invent date or assert completion; mark pending verification"
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-03-10",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "Repair estimate completed",
+      "source": "art-844c42791bd952008422026974dc3d7e",
+      "artifact_date": null,
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-844c42791bd952008422026974dc3d7e",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Activity log explicitly references earlier estimate completion date. | Include in timeline"
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-03-19",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Insured contacted adjuster",
+      "source": "art-4f48d6f0269d5c1585745f081879cce7",
+      "artifact_date": null,
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-4f48d6f0269d5c1585745f081879cce7",
+          "artifact_date": null,
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-844c42791bd952008422026974dc3d7e",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Status message references prior contact date, corroborated by activity log. | Include once; deduplicate sources"
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-03-17",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "Initial claim payment issued",
+      "source": "art-6d74c1d90613515f9b08c4785aa175ad",
+      "artifact_date": null,
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-6d74c1d90613515f9b08c4785aa175ad",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Payment advice explicitly identifies issuance date. | Include in timeline"
+    }
+  ]
+}

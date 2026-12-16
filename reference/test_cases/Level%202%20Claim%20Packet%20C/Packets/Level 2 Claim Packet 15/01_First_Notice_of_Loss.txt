@@ -1,0 +1,7 @@
+First Notice of Loss
+
+Claim: SYN-L2-015
+Policy line: Commercial Auto
+Loss category: fleet vehicle passenger injury
+Document date: April 26, 2026
+Event referenced: Loss occurred: fleet vehicle passenger injury on April 18, 2026. 

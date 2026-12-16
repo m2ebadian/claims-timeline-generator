@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "artifact_id": "art-a007c8098b4d5217b2376e0e5d28e189",
+  "case_id": "case-a5eec634d9c75c58b204f4039d700b05",
+  "filename": "04_Insured_Email.docx",
+  "source_key": "04_Insured_Email.docx",
+  "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  "text": "EMAIL MESSAGE\nFrom: Jordan Ellis <jordan.ellis@example.test>\nTo: A. Rivera <claims@example.test>\nSent: September 9, 2026 at 8:14 AM\nSubject: Claim SYN-AUTO-2026-0017 - Tow and rental update\nAlex,\nI am confirming that Capital City Towing delivered my 2022 Honda CR-V to Lansing Collision Center on September 8, 2026. I spoke with the collision center on September 9, 2026 at 7:50 AM, and they confirmed the vehicle was checked in and waiting for the insurance inspection.\nI also picked up a rental vehicle from Mid-Michigan Rental on September 9, 2026 at 9:30 AM. The rental agreement shows September 9, 2026 as the rental start date.\nThank you,\nJordan Ellis\nSYNTHETIC TEST DOCUMENT - no real person, policy, or claim.",
+  "pages": [
+    {
+      "page_number": 1,
+      "char_start": 0,
+      "char_end": 717
+    }
+  ],
+  "needs_ocr": false,
+  "loader": "docx-v1",
+  "metadata": {},
+  "text_coverage": "complete"
+}

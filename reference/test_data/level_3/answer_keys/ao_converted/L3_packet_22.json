@@ -1,0 +1,97 @@
+{
+  "case": "L3_packet_22",
+  "claim_id": "SYN-L3-022-2026",
+  "level": 3,
+  "line": "BOP",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 22 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-06-07",
+      "event_type": "loss",
+      "summary": "smoke detected",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-27",
+      "ao_event_label": "smoke detected"
+    },
+    {
+      "event_date": "2026-06-07",
+      "event_type": "other",
+      "summary": "fire crew cleared building",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-29",
+      "ao_event_label": "fire crew cleared building",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-06-07",
+      "event_type": "other",
+      "summary": "HVAC shutdown",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-30",
+      "ao_event_label": "HVAC shutdown",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-06-07",
+      "event_type": "inspection",
+      "summary": "restoration inspection",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-31",
+      "ao_event_label": "restoration inspection"
+    },
+    {
+      "event_date": "2026-06-07",
+      "event_type": "estimate",
+      "summary": "cleaning proposal",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-06-05",
+      "ao_event_label": "cleaning proposal",
+      "date_text": "four days ago"
+    },
+    {
+      "event_date": "2026-06-07",
+      "event_type": "decision",
+      "summary": "business interruption review",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-06-06",
+      "ao_event_label": "business interruption review",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-06-07",
+      "event_type": "other",
+      "summary": "office reopened",
+      "source": [
+        "07_Contractor_Status"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-12",
+      "ao_event_label": "office reopened"
+    }
+  ]
+}

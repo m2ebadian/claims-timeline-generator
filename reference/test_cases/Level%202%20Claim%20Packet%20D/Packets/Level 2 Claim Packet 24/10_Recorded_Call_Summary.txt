@@ -1,0 +1,8 @@
+Recorded Call Summary
+
+Claim: SYN-L2-024
+Policy line: Commercial Property / TPP
+Loss category: apartment complex pipe burst
+Document date: July 15, 2026
+Event referenced: Settlement paid on July 11, 2026. 
+Additional file history: incident report filed on June 22, 2026.

@@ -1,0 +1,108 @@
+{
+  "case": "L3_packet_13",
+  "claim_id": "SYN-L3-013-2026",
+  "level": 3,
+  "line": "Personal Auto",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 13 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-04-19",
+      "event_type": "loss",
+      "summary": "intersection crash",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-04-07",
+      "ao_event_label": "intersection crash"
+    },
+    {
+      "event_date": "2026-04-19",
+      "event_type": "other",
+      "summary": "EMS evaluation",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-04-03",
+      "ao_event_label": "EMS evaluation"
+    },
+    {
+      "event_date": "2026-04-19",
+      "event_type": "contact",
+      "summary": "claim reported",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-04-11",
+      "ao_event_label": "claim reported",
+      "date_text": "one week ago"
+    },
+    {
+      "event_date": "2026-04-19",
+      "event_type": "other",
+      "summary": "vehicle tow",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-04-09",
+      "ao_event_label": "vehicle tow"
+    },
+    {
+      "event_date": "2026-04-19",
+      "event_type": "other",
+      "summary": "medical follow-up",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-04-11",
+      "ao_event_label": "medical follow-up",
+      "date_text": "three days ago"
+    },
+    {
+      "event_date": "2026-04-19",
+      "event_type": "decision",
+      "summary": "adjuster review",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-04-11",
+      "ao_event_label": "adjuster review"
+    },
+    {
+      "event_date": "2026-04-19",
+      "event_type": "repair",
+      "summary": "repair completion",
+      "source": [
+        "07_Contractor_Status"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-04-16",
+      "ao_event_label": "repair completion",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-04-19",
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": [
+        "08_Claim_Review"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-04-19",
+      "ao_event_label": "payment issued"
+    }
+  ]
+}

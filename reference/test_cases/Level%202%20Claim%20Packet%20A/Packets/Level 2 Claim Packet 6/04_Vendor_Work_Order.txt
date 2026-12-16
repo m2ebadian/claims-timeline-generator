@@ -1,0 +1,7 @@
+Vendor Work Order
+
+Claim: SYN-L2-006
+Policy line: Commercial Property / TPP
+Loss category: warehouse roof wind damage
+Document date: February 24, 2026
+Event referenced: Assessment completed on February 23, 2026. 

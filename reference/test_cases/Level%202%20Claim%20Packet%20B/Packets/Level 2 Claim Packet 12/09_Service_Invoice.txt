@@ -1,0 +1,7 @@
+Service Invoice
+
+Claim: SYN-L2-012
+Policy line: Commercial Property / TPP
+Loss category: boiler equipment breakdown
+Document date: March 31, 2026
+Event referenced: Loss occurred: boiler equipment breakdown on March 28, 2026. 

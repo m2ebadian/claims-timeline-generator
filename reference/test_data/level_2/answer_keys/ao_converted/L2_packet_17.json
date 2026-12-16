@@ -1,0 +1,93 @@
+{
+  "case": "L2_packet_17",
+  "claim_id": "SYN-L2-017",
+  "level": 2,
+  "line": "CGL",
+  "note": "Converted from Auto-Owners' 'Level 2 Claim Packet 17 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-05-02",
+      "event_type": "loss",
+      "summary": "Loss occurred: restaurant scald injury",
+      "source": [
+        "01_First_Notice_of_Loss",
+        "07_Incident_Report",
+        "10_Recorded_Call_Summary",
+        "13_Field_Note"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-05",
+      "ao_event_label": "Loss occurred: restaurant scald injury"
+    },
+    {
+      "event_date": "2026-05-04",
+      "event_type": "repair",
+      "summary": "emergency service completed",
+      "source": [
+        "02_Adjuster_Diary",
+        "15_Followup_Message"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-11",
+      "ao_event_label": "emergency service completed"
+    },
+    {
+      "event_date": "2026-05-07",
+      "event_type": "inspection",
+      "summary": "adjuster inspected",
+      "source": [
+        "03_Insured_Email",
+        "07_Incident_Report",
+        "08_Contractor_Letter",
+        "10_Recorded_Call_Summary",
+        "11_Repair_Update"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-17",
+      "ao_event_label": "adjuster inspected"
+    },
+    {
+      "event_date": "2026-05-11",
+      "event_type": "estimate",
+      "summary": "estimate received",
+      "source": [
+        "04_Vendor_Work_Order",
+        "12_Third_Party_Letter",
+        "14_Claim_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-18",
+      "ao_event_label": "estimate received"
+    },
+    {
+      "event_date": "2026-05-16",
+      "event_type": "repair",
+      "summary": "restoration completed",
+      "source": [
+        "05_Inspection_Report",
+        "09_Service_Invoice",
+        "13_Field_Note"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-19",
+      "ao_event_label": "restoration completed"
+    },
+    {
+      "event_date": "2026-05-23",
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": [
+        "06_Payment_Advice"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-27",
+      "ao_event_label": "payment issued"
+    }
+  ]
+}

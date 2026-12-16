@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-5435205014a85169a9f12cdfe40317d3",
+  "level": 3,
+  "line_of_business": "BOP",
+  "claim_id": "SYN-L3-028-2026",
+  "origin": "reference/test_data/level_3/Packets 20-29/Ground Truth/Level 3 Claim Packet 28 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-07-13",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "dishwasher supply break",
+      "source": "art-baabc0422bc85118b793777bfd52f405",
+      "artifact_date": "2026-07-04",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-baabc0422bc85118b793777bfd52f405",
+          "artifact_date": "2026-07-04",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-07-13",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "five days ago",
+      "event_type": "repair",
+      "summary": "water isolated",
+      "source": "art-9613a2a1abbe5f46a0bc589423581773",
+      "artifact_date": "2026-07-07",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-9613a2a1abbe5f46a0bc589423581773",
+          "artifact_date": "2026-07-07",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "five days ago (anchor 2026-07-07)"
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-07-13",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "ten days ago",
+      "event_type": "repair",
+      "summary": "mitigation dispatch",
+      "source": "art-4ef6cb8a16e7598dbd3de8b7e5855d67",
+      "artifact_date": "2026-07-13",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-4ef6cb8a16e7598dbd3de8b7e5855d67",
+          "artifact_date": "2026-07-13",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "ten days ago (anchor 2026-07-13)"
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-07-13",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "adjuster inspection",
+      "source": "art-5832fffd500355eea4caf2525b1de1ea",
+      "artifact_date": "2026-07-08",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-5832fffd500355eea4caf2525b1de1ea",
+          "artifact_date": "2026-07-08",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-07-13",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "three days ago",
+      "event_type": "inspection",
+      "summary": "kitchen equipment assessment",
+      "source": "art-dea265bd42a85241b5d8f283c587d0e6",
+      "artifact_date": "2026-07-10",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-dea265bd42a85241b5d8f283c587d0e6",
+          "artifact_date": "2026-07-10",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "three days ago (anchor 2026-07-10)"
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-07-13",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "five days ago",
+      "event_type": "estimate",
+      "summary": "repair proposal",
+      "source": "art-e80f27e8e64759128a4f5291a9f22dce",
+      "artifact_date": "2026-07-15",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-e80f27e8e64759128a4f5291a9f22dce",
+          "artifact_date": "2026-07-15",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "five days ago (anchor 2026-07-15)"
+    },
+    {
+      "event_id": "gt_007",
+      "event_date": "2026-07-13",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "restaurant reopened",
+      "source": "art-38645005a6855b81b0581d0aa60c7c92",
+      "artifact_date": "2026-07-16",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-38645005a6855b81b0581d0aa60c7c92",
+          "artifact_date": "2026-07-16",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "case": "L4_packet_05",
+  "claim_id": "SYN-L4-005",
+  "level": 4,
+  "line": "",
+  "note": "Converted from Auto-Owners' 'Level 4 Claim Packet 5 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-02-14",
+      "event_type": "loss",
+      "summary": "Loss occurred",
+      "source": [
+        "01_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-02-15",
+      "ao_event_label": "Loss occurred",
+      "ao_dependency_chain": "Loss date stated in notice"
+    },
+    {
+      "event_date": "2026-02-16",
+      "event_type": "other",
+      "summary": "Incident report filed",
+      "source": [
+        "08_Police_or_Incident_Report"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-02-16",
+      "ao_event_label": "Incident report filed",
+      "ao_dependency_chain": "Event date in same document"
+    },
+    {
+      "event_date": "2026-02-16",
+      "event_type": "contact",
+      "summary": "Insured requested status",
+      "source": [
+        "07_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-02-16",
+      "ao_event_label": "Insured requested status",
+      "ao_dependency_chain": "Event date in same document"
+    },
+    {
+      "event_date": "2026-02-17",
+      "event_type": "inspection",
+      "summary": "Inspection performed",
+      "source": [
+        "02_Inspection_Register"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-02-18",
+      "ao_event_label": "Inspection performed",
+      "ao_dependency_chain": "Register states inspection date"
+    },
+    {
+      "event_date": "2026-02-17",
+      "event_type": "repair",
+      "summary": "Temporary protective measures installed",
+      "source": [
+        "03_Adjuster_Review",
+        "02_Inspection_Register"
+      ],
+      "source_excerpt": "",
+      "date_basis": "cross_artifact",
+      "artifact_date": "2026-02-20",
+      "ao_event_label": "Temporary protective measures installed",
+      "ao_dependency_chain": "Event occurred on same day as INSP-005-A; inspection register dates INSP-005-A"
+    },
+    {
+      "event_date": "2026-02-19",
+      "event_type": "other",
+      "summary": "Photos cataloged",
+      "source": [
+        "09_Contractor_Photo_Sheet"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-02-19",
+      "ao_event_label": "Photos cataloged",
+      "ao_dependency_chain": "Event date in same document"
+    },
+    {
+      "event_date": "2026-02-19",
+      "event_type": "repair",
+      "summary": "Vendor work started",
+      "source": [
+        "04_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-02-20",
+      "ao_event_label": "Vendor work started",
+      "ao_dependency_chain": "Work order states start date"
+    },
+    {
+      "event_date": "2026-02-21",
+      "event_type": "contact",
+      "summary": "Claimant or insured contacted",
+      "source": [
+        "10_Claimant_Contact_Log"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-02-21",
+      "ao_event_label": "Claimant or insured contacted",
+      "ao_dependency_chain": "Event date in same document"
+    },
+    {
+      "event_date": "2026-02-22",
+      "event_type": "decision",
+      "summary": "Coverage and documents reviewed",
+      "source": [
+        "12_Adjuster_Diary"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-02-22",
+      "ao_event_label": "Coverage and documents reviewed",
+      "ao_dependency_chain": "Event date in same document"
+    },
+    {
+      "event_date": "2026-02-22",
+      "event_type": "repair",
+      "summary": "Vendor work completed",
+      "source": [
+        "05_Vendor_Completion_Message",
+        "04_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "cross_artifact",
+      "artifact_date": "2026-02-24",
+      "ao_event_label": "Vendor work completed",
+      "ao_dependency_chain": "Work order WO-005-B started 2026-02-19; add 3 calendar days"
+    },
+    {
+      "event_date": "2026-02-24",
+      "event_type": "estimate",
+      "summary": "Estimate prepared",
+      "source": [
+        "13_Estimate"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-02-24",
+      "ao_event_label": "Estimate prepared",
+      "ao_dependency_chain": "Event date in same document"
+    },
+    {
+      "event_date": "2026-02-25",
+      "event_type": "decision",
+      "summary": "Approval recorded",
+      "source": [
+        "14_Approval_Register"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-02-25",
+      "ao_event_label": "Approval recorded",
+      "ao_dependency_chain": "Event date in same document"
+    },
+    {
+      "event_date": "2026-02-25",
+      "event_type": "other",
+      "summary": "Vendor invoice issued",
+      "source": [
+        "11_Invoice"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-02-25",
+      "ao_event_label": "Vendor invoice issued",
+      "ao_dependency_chain": "Event date in same document"
+    },
+    {
+      "event_date": "2026-02-27",
+      "event_type": "payment",
+      "summary": "Claim payment issued",
+      "source": [
+        "06_Payment_Advice"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-02-27",
+      "ao_event_label": "Claim payment issued",
+      "ao_dependency_chain": "Payment date directly stated"
+    }
+  ]
+}

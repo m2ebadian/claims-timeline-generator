@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-66e57a939d835394b7b415f0f749adcc",
+  "level": 2,
+  "line_of_business": "Commercial Property / TPP",
+  "claim_id": "SYN-L2-030",
+  "origin": "reference/test_data/level_2/Packet E/Ground Truth/Level 2 Claim Packet 30 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-08-01",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Loss occurred: storage facility vandalism",
+      "source": "art-d29584fb671a56a9aec158844bda3a46",
+      "artifact_date": "2026-08-03",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-d29584fb671a56a9aec158844bda3a46",
+          "artifact_date": "2026-08-03",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-08-03",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "incident report filed",
+      "source": "art-93bf3d98be20574d88fd518a0ebdad3a",
+      "artifact_date": "2026-08-11",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-93bf3d98be20574d88fd518a0ebdad3a",
+          "artifact_date": "2026-08-11",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-08-06",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "third party contacted",
+      "source": "art-91ad0281a12c515898ca50113412fe17",
+      "artifact_date": "2026-08-08",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-91ad0281a12c515898ca50113412fe17",
+          "artifact_date": "2026-08-08",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-08-10",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "assessment completed",
+      "source": "art-0b7f9beeed705a589c29999400052a02",
+      "artifact_date": "2026-08-18",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-0b7f9beeed705a589c29999400052a02",
+          "artifact_date": "2026-08-18",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-08-15",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "review concluded",
+      "source": "art-a19eea17ba875e708efbc1f8e6cfa125",
+      "artifact_date": "2026-08-26",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-a19eea17ba875e708efbc1f8e6cfa125",
+          "artifact_date": "2026-08-26",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-08-22",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "settlement paid",
+      "source": "art-cc15404fe5405b7b93ccb02296567614",
+      "artifact_date": "2026-09-01",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-cc15404fe5405b7b93ccb02296567614",
+          "artifact_date": "2026-09-01",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

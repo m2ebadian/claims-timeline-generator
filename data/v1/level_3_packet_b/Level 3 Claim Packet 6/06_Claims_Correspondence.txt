@@ -1,0 +1,8 @@
+Claims Correspondence
+Claim: SYN-L3-006-2026 | Policy: Commercial Property / TPP | Record date: February 28, 2026
+
+Loss type: Warehouse roof leak. Reference: SYN-L3-006-2026. This is a synthetic claim record for evaluation.
+
+Activity record: Roof bid occurred on February 28, 2026. The event was recorded at the time of occurrence.
+
+Follow-up routed to the claim file.

@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-542c7739680a58179fa4709f2a87e662",
+  "level": 3,
+  "line_of_business": "Commercial Property / TPP",
+  "claim_id": "SYN-L3-012-2026",
+  "origin": "reference/test_data/level_3/Packet C/Ground Truth/Level 3 Claim Packet 12 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-04-05",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "sprinkler release",
+      "source": "art-8990aa36aadb53418319544ef2c2b061",
+      "artifact_date": "2026-03-30",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-8990aa36aadb53418319544ef2c2b061",
+          "artifact_date": "2026-03-30",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-04-05",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "ten days ago",
+      "event_type": "other",
+      "summary": "facility shutdown",
+      "source": "art-2f11992bd2b75210b7e12a3d15cd2653",
+      "artifact_date": "2026-04-07",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-2f11992bd2b75210b7e12a3d15cd2653",
+          "artifact_date": "2026-04-07",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "ten days ago (anchor 2026-04-07)"
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-04-05",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "three days ago",
+      "event_type": "repair",
+      "summary": "water extraction",
+      "source": "art-4c6d3f9ba5a7587bb8710a538a6119eb",
+      "artifact_date": "2026-04-01",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-4c6d3f9ba5a7587bb8710a538a6119eb",
+          "artifact_date": "2026-04-01",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "three days ago (anchor 2026-04-01)"
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-04-05",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "equipment assessment",
+      "source": "art-72ef5599eac85633b08e7615ee80aa81",
+      "artifact_date": "2026-04-03",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-72ef5599eac85633b08e7615ee80aa81",
+          "artifact_date": "2026-04-03",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-04-05",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "three days ago",
+      "event_type": "inspection",
+      "summary": "adjuster inspection",
+      "source": "art-000a020dbe44524fa577a4c224ba1a22",
+      "artifact_date": "2026-04-05",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-000a020dbe44524fa577a4c224ba1a22",
+          "artifact_date": "2026-04-05",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "three days ago (anchor 2026-04-05)"
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-04-05",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "inventory reconciliation",
+      "source": "art-dc11116be43954cc872e1843066051da",
+      "artifact_date": "2026-04-05",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-dc11116be43954cc872e1843066051da",
+          "artifact_date": "2026-04-05",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

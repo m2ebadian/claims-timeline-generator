@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-011,2026-03-21,Loss occurred: contractor damaged customer flooring,Referenced,01_First_Notice_of_Loss.jpg; 07_Incident_Report.txt; 08_Contractor_Letter.jpg; 10_Recorded_Call_Summary.docx; 13_Field_Note.docx,2026-03-26; 2026-04-16; 2026-03-30; 2026-04-08; 2026-04-12,CGL
+SYN-L2-011,2026-03-23,emergency service completed,Referenced,02_Adjuster_Diary.txt,2026-03-29,CGL
+SYN-L2-011,2026-03-26,adjuster inspected,Referenced,03_Insured_Email.jpg,2026-04-07,CGL
+SYN-L2-011,2026-03-30,estimate received,Referenced,04_Vendor_Work_Order.txt; 11_Repair_Update.txt,2026-04-02; 2026-04-04,CGL
+SYN-L2-011,2026-04-04,restoration completed,Referenced,05_Inspection_Report.pdf; 07_Incident_Report.txt; 09_Service_Invoice.docx; 10_Recorded_Call_Summary.docx; 13_Field_Note.docx,2026-04-12; 2026-04-16; 2026-04-09; 2026-04-08; 2026-04-12,CGL
+SYN-L2-011,2026-04-11,payment issued,Referenced,06_Payment_Advice.docx; 12_Third_Party_Letter.pdf,2026-04-13; 2026-04-18,CGL

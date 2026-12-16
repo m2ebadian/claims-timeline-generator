@@ -1,0 +1,7 @@
+Inspection Report
+
+Claim: SYN-L2-022
+Policy line: BOP
+Loss category: bakery refrigeration loss
+Document date: June 30, 2026
+Event referenced: Repairs authorized on June 20, 2026. 

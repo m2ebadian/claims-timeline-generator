@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-006,2026-02-14,Loss occurred: warehouse roof wind damage,Referenced,01_First_Notice_of_Loss.jpg,2026-02-24,Commercial Property / TPP
+SYN-L2-006,2026-02-16,incident report filed,Referenced,02_Adjuster_Diary.docx; 07_Incident_Report.jpg,2026-02-22; 2026-03-08,Commercial Property / TPP
+SYN-L2-006,2026-02-19,third party contacted,Referenced,03_Insured_Email.csv,2026-02-24,Commercial Property / TPP
+SYN-L2-006,2026-02-23,assessment completed,Referenced,04_Vendor_Work_Order.txt,2026-02-24,Commercial Property / TPP
+SYN-L2-006,2026-02-28,review concluded,Referenced,05_Inspection_Report.docx; 08_Contractor_Letter.txt,2026-03-11; 2026-03-09,Commercial Property / TPP
+SYN-L2-006,2026-03-07,settlement paid,Referenced,06_Payment_Advice.txt; 07_Incident_Report.jpg,2026-03-19; 2026-03-08,Commercial Property / TPP

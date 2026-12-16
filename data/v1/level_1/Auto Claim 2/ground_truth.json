@@ -1,0 +1,444 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-473248fd56a354998b38d7991330045b",
+  "level": 1,
+  "line_of_business": "Personal Auto",
+  "claim_id": "SYN-AUTO-L1-002",
+  "origin": "reference/test_data/level_1/answer_keys/auto_claims/auto_claim_02.json (hand-written by Mint Menakanit; converted by eval/import_mint_keys.py)",
+  "events": [
+    {
+      "event_id": "auto_claim_2-01",
+      "event_date": "2026-09-12",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Ford Escape hit passenger side of insured's CR-V in intersection",
+      "source": "art-4ee84954362459b9870449b225e5467c",
+      "artifact_date": null,
+      "source_excerpt": "Date of Loss September 12, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-4ee84954362459b9870449b225e5467c",
+          "artifact_date": null,
+          "excerpt": "Date of Loss September 12, 2026"
+        },
+        {
+          "artifact_id": "art-db19bc0fa0395216b33828e8dad44291",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_2-02",
+      "event_date": "2026-09-12",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Police arrived at scene",
+      "source": "art-db19bc0fa0395216b33828e8dad44291",
+      "artifact_date": null,
+      "source_excerpt": "Officer Arrival: September 12, 2026 at 4:43 PM",
+      "evidence": [
+        {
+          "artifact_id": "art-db19bc0fa0395216b33828e8dad44291",
+          "artifact_date": null,
+          "excerpt": "Officer Arrival: September 12, 2026 at 4:43 PM"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_2-03",
+      "event_date": "2026-09-12",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "EMS took insured to Fairview Regional Hospital",
+      "source": "art-ffe3ff1c24775a7e8cd005d6a7cbb660",
+      "artifact_date": null,
+      "source_excerpt": "Patient was transported to Fairview Regional Hospital on September 12, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-ffe3ff1c24775a7e8cd005d6a7cbb660",
+          "artifact_date": null,
+          "excerpt": "Patient was transported to Fairview Regional Hospital on September 12, 2026."
+        },
+        {
+          "artifact_id": "art-4ee84954362459b9870449b225e5467c",
+          "artifact_date": null,
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-db19bc0fa0395216b33828e8dad44291",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_2-04",
+      "event_date": "2026-09-12",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "ER visit: cervical strain and shoulder contusion, discharged home",
+      "source": "art-666784dd3a3f50fd8bb31806bdc42971",
+      "artifact_date": null,
+      "source_excerpt": "Discharged home on September 12, 2026 at 8:42 PM.",
+      "evidence": [
+        {
+          "artifact_id": "art-666784dd3a3f50fd8bb31806bdc42971",
+          "artifact_date": null,
+          "excerpt": "Discharged home on September 12, 2026 at 8:42 PM."
+        },
+        {
+          "artifact_id": "art-b5974e08b09a5bb49236df65e1a98958",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_2-05",
+      "event_date": "2026-09-12",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Vehicle towed to Northside Towing storage",
+      "source": "art-a880aff414db5a529ce1665ff5bcf228",
+      "artifact_date": null,
+      "source_excerpt": "Tow Date September 12, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-a880aff414db5a529ce1665ff5bcf228",
+          "artifact_date": null,
+          "excerpt": "Tow Date September 12, 2026"
+        },
+        {
+          "artifact_id": "art-4ee84954362459b9870449b225e5467c",
+          "artifact_date": null,
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-db19bc0fa0395216b33828e8dad44291",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_2-06",
+      "event_date": "2026-09-12",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Claim reported",
+      "source": "art-4ee84954362459b9870449b225e5467c",
+      "artifact_date": null,
+      "source_excerpt": "Date Reported September 12, 2026 at 7:10 PM",
+      "evidence": [
+        {
+          "artifact_id": "art-4ee84954362459b9870449b225e5467c",
+          "artifact_date": null,
+          "excerpt": "Date Reported September 12, 2026 at 7:10 PM"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_2-07",
+      "event_date": "2026-09-13",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Adjuster spoke with insured",
+      "source": "art-967aa409912f53fe87e0b6cf6dd0b426",
+      "artifact_date": null,
+      "source_excerpt": "Spoke with insured Elena Marquez on September 13, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-967aa409912f53fe87e0b6cf6dd0b426",
+          "artifact_date": null,
+          "excerpt": "Spoke with insured Elena Marquez on September 13, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_2-08",
+      "event_date": "2026-09-14",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "Vehicle inspected",
+      "source": "art-967aa409912f53fe87e0b6cf6dd0b426",
+      "artifact_date": null,
+      "source_excerpt": "Vehicle inspection completed on September 14, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-967aa409912f53fe87e0b6cf6dd0b426",
+          "artifact_date": null,
+          "excerpt": "Vehicle inspection completed on September 14, 2026."
+        },
+        {
+          "artifact_id": "art-06643d1534a358f38aac3c1399f2e8b0",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_2-09",
+      "event_date": "2026-09-14",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Vehicle moved from storage to Lakeshore Collision Center",
+      "source": "art-967aa409912f53fe87e0b6cf6dd0b426",
+      "artifact_date": null,
+      "source_excerpt": "Vehicle moved to Lakeshore Collision Center on September 14, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-967aa409912f53fe87e0b6cf6dd0b426",
+          "artifact_date": null,
+          "excerpt": "Vehicle moved to Lakeshore Collision Center on September 14, 2026."
+        },
+        {
+          "artifact_id": "art-a880aff414db5a529ce1665ff5bcf228",
+          "artifact_date": null,
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-4e3621d8e5d45e3b919bc568b14f544e",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_2-10",
+      "event_date": "2026-09-15",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "Repair estimate of $7,846.22 prepared",
+      "source": "art-06643d1534a358f38aac3c1399f2e8b0",
+      "artifact_date": null,
+      "source_excerpt": "Estimate Prepared September 15, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-06643d1534a358f38aac3c1399f2e8b0",
+          "artifact_date": null,
+          "excerpt": "Estimate Prepared September 15, 2026"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_2-11",
+      "event_date": "2026-09-15",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Repairs authorized",
+      "source": "art-06643d1534a358f38aac3c1399f2e8b0",
+      "artifact_date": null,
+      "source_excerpt": "Repair Authorization September 15, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-06643d1534a358f38aac3c1399f2e8b0",
+          "artifact_date": null,
+          "excerpt": "Repair Authorization September 15, 2026"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_2-12",
+      "event_date": "2026-09-16",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Repair work began",
+      "source": "art-7ba346a8def15f58b9b2aa2de0e94f1b",
+      "artifact_date": null,
+      "source_excerpt": "Repair Work Began September 16, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-7ba346a8def15f58b9b2aa2de0e94f1b",
+          "artifact_date": null,
+          "excerpt": "Repair Work Began September 16, 2026"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_2-13",
+      "event_date": "2026-09-16",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Primary care follow-up; neck improving",
+      "source": "art-2b5b06b4eaa2592e9c2491b25da2ea34",
+      "artifact_date": null,
+      "source_excerpt": "Visit Date September 16, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-2b5b06b4eaa2592e9c2491b25da2ea34",
+          "artifact_date": null,
+          "excerpt": "Visit Date September 16, 2026"
+        },
+        {
+          "artifact_id": "art-153214d7ba4d571a8bb4a376465a333a",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_2-14",
+      "event_date": "2026-09-22",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Repair work completed",
+      "source": "art-7ba346a8def15f58b9b2aa2de0e94f1b",
+      "artifact_date": null,
+      "source_excerpt": "Repair Work Completed September 22, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-7ba346a8def15f58b9b2aa2de0e94f1b",
+          "artifact_date": null,
+          "excerpt": "Repair Work Completed September 22, 2026"
+        },
+        {
+          "artifact_id": "art-967aa409912f53fe87e0b6cf6dd0b426",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_2-15",
+      "event_date": "2026-09-22",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Vehicle released to insured",
+      "source": "art-7ba346a8def15f58b9b2aa2de0e94f1b",
+      "artifact_date": null,
+      "source_excerpt": "Vehicle Released to Insured September 22, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-7ba346a8def15f58b9b2aa2de0e94f1b",
+          "artifact_date": null,
+          "excerpt": "Vehicle Released to Insured September 22, 2026"
+        },
+        {
+          "artifact_id": "art-967aa409912f53fe87e0b6cf6dd0b426",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_2-16",
+      "event_date": "2026-09-23",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Adjuster confirmed pickup with insured",
+      "source": "art-967aa409912f53fe87e0b6cf6dd0b426",
+      "artifact_date": null,
+      "source_excerpt": "Confirmed with insured on September 23, 2026 that vehicle was picked up on September 22, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-967aa409912f53fe87e0b6cf6dd0b426",
+          "artifact_date": null,
+          "excerpt": "Confirmed with insured on September 23, 2026 that vehicle was picked up on September 22, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_2-17",
+      "event_date": "2026-09-23",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "Payment of $7,846.22 issued to Lakeshore Collision Center",
+      "source": "art-7ba346a8def15f58b9b2aa2de0e94f1b",
+      "artifact_date": null,
+      "source_excerpt": "Payment Issued to Lakeshore Collision Center September 23, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-7ba346a8def15f58b9b2aa2de0e94f1b",
+          "artifact_date": null,
+          "excerpt": "Payment Issued to Lakeshore Collision Center September 23, 2026"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    }
+  ]
+}

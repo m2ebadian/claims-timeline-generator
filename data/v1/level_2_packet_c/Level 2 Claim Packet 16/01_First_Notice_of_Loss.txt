@@ -1,0 +1,7 @@
+First Notice of Loss
+
+Claim: SYN-L2-016
+Policy line: BOP
+Loss category: salon burglary
+Document date: April 27, 2026
+Event referenced: Loss occurred: salon burglary on April 25, 2026. 

@@ -1,0 +1,8 @@
+Vendor Work Order
+Claim: SYN-L3-009-2026 | Policy: Commercial Auto | Record date: March 15, 2026
+
+Loss type: Box truck sideswipe. Reference: SYN-L3-009-2026. This is a synthetic claim record for evaluation.
+
+Case update: Fleet dispatch review occurred four days ago. The responsible team confirmed the activity was completed.
+
+Follow-up routed to the claim file.

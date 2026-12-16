@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-012,2026-03-28,Loss occurred: boiler equipment breakdown,Referenced,01_First_Notice_of_Loss.docx; 08_Contractor_Letter.csv; 09_Service_Invoice.txt,2026-04-07; 2026-04-06; 2026-03-31,Commercial Property / TPP
+SYN-L2-012,2026-03-30,incident report filed,Referenced,02_Adjuster_Diary.csv,2026-04-09,Commercial Property / TPP
+SYN-L2-012,2026-04-02,third party contacted,Referenced,03_Insured_Email.txt; 07_Incident_Report.csv,2026-04-04; 2026-04-13,Commercial Property / TPP
+SYN-L2-012,2026-04-06,assessment completed,Referenced,04_Vendor_Work_Order.jpg; 10_Recorded_Call_Summary.jpg,2026-04-18; 2026-04-17,Commercial Property / TPP
+SYN-L2-012,2026-04-11,review concluded,Referenced,05_Inspection_Report.csv; 07_Incident_Report.csv,2026-04-20; 2026-04-13,Commercial Property / TPP
+SYN-L2-012,2026-04-18,settlement paid,Referenced,06_Payment_Advice.pdf,2026-04-24,Commercial Property / TPP

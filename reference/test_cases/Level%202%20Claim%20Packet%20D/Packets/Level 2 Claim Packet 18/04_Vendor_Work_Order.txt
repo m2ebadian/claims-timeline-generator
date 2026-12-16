@@ -1,0 +1,7 @@
+Vendor Work Order
+
+Claim: SYN-L2-018
+Policy line: Commercial Property / TPP
+Loss category: office hail damage
+Document date: May 28, 2026
+Event referenced: Assessment completed on May 18, 2026. 

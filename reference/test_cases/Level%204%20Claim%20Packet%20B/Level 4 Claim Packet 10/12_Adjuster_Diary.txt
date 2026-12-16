@@ -1,0 +1,6 @@
+Claim: SYN-L4-010
+Policy line: Homeowners
+Loss description: sewer backup and mitigation
+Record date: April 3, 2026
+
+On April 3, 2026, adjuster reviewed coverage and vendor documentation.

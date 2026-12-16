@@ -1,0 +1,96 @@
+{
+  "case": "L3_packet_29",
+  "claim_id": "SYN-L3-029-2026",
+  "level": 3,
+  "line": "CGL",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 29 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-07-19",
+      "event_type": "contact",
+      "summary": "appliance leak reported",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-10",
+      "ao_event_label": "appliance leak reported"
+    },
+    {
+      "event_date": "2026-07-19",
+      "event_type": "contact",
+      "summary": "retailer complaint",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-07-08",
+      "ao_event_label": "retailer complaint"
+    },
+    {
+      "event_date": "2026-07-19",
+      "event_type": "other",
+      "summary": "product retrieved",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-07-14",
+      "ao_event_label": "product retrieved",
+      "date_text": "five days ago"
+    },
+    {
+      "event_date": "2026-07-19",
+      "event_type": "decision",
+      "summary": "engineering review",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-12",
+      "ao_event_label": "engineering review"
+    },
+    {
+      "event_date": "2026-07-19",
+      "event_type": "estimate",
+      "summary": "customer estimate",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-07-23",
+      "ao_event_label": "customer estimate",
+      "date_text": "ten days ago"
+    },
+    {
+      "event_date": "2026-07-19",
+      "event_type": "decision",
+      "summary": "liability review",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-07-18",
+      "ao_event_label": "liability review",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-07-19",
+      "event_type": "decision",
+      "summary": "settlement agreement",
+      "source": [
+        "07_Contractor_Status"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-20",
+      "ao_event_label": "settlement agreement"
+    }
+  ]
+}

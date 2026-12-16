@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-004,2026-01-31,Loss occurred: retail sprinkler discharge,Referenced,01_First_Notice_of_Loss.txt; 07_Incident_Report.docx; 09_Service_Invoice.csv; 10_Recorded_Call_Summary.csv; 13_Field_Note.pdf,2026-02-05; 2026-02-08; 2026-02-03; 2026-02-17; 2026-02-17,BOP
+SYN-L2-004,2026-02-02,claim reported,Referenced,02_Adjuster_Diary.pdf,2026-02-13,BOP
+SYN-L2-004,2026-02-05,inspection completed,Referenced,03_Insured_Email.jpg; 07_Incident_Report.docx; 08_Contractor_Letter.docx; 12_Third_Party_Letter.pdf; 14_Claim_Activity.txt,2026-02-13; 2026-02-08; 2026-02-11; 2026-02-13; 2026-02-08,BOP
+SYN-L2-004,2026-02-09,estimate prepared,Referenced,04_Vendor_Work_Order.docx,2026-02-11,BOP
+SYN-L2-004,2026-02-14,repairs authorized,Referenced,05_Inspection_Report.txt; 10_Recorded_Call_Summary.csv; 13_Field_Note.pdf,2026-02-25; 2026-02-17; 2026-02-17,BOP
+SYN-L2-004,2026-02-21,payment issued,Referenced,06_Payment_Advice.pdf; 11_Repair_Update.txt,2026-02-26; 2026-02-25,BOP

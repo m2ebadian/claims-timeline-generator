@@ -1,0 +1,8 @@
+Vendor Work Order
+Claim: SYN-L3-026-2026 | Policy: Homeowners | Record date: June 28, 2026
+
+Loss type: Tree impact to garage. Reference: SYN-L3-026-2026. This is a synthetic claim record for evaluation.
+
+Case update: Claim reported occurred one week ago. The responsible team confirmed the activity was completed.
+
+Follow-up routed to the claim file.

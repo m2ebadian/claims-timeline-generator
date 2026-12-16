@@ -1,0 +1,8 @@
+Claim: SYN-L4-012
+Policy line: Commercial Auto
+Loss description: delivery van sideswipe
+Record date: April 20, 2026
+
+RE: WO-012-B
+Work for WO-012-B was completed 2 calendar days after the start date recorded on the work order.
+The completion message does not separately list the completion date.

@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-50d7d0dac98c5aac9aa274965bb5d4e9",
+  "level": 2,
+  "line_of_business": "Commercial Auto",
+  "claim_id": "SYN-L2-003",
+  "origin": "reference/test_data/level_2/Packet A/Ground Truth/Level 2 Claim Packet 3 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-01-24",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Loss occurred: delivery van struck loading dock",
+      "source": "art-818889939dda53d58d0fb3b47904a9c5",
+      "artifact_date": "2026-02-05",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-818889939dda53d58d0fb3b47904a9c5",
+          "artifact_date": "2026-02-05",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-01-26",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "incident report filed",
+      "source": "art-6bce46e073165dbdbebb76293144c4ae",
+      "artifact_date": "2026-02-07",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-6bce46e073165dbdbebb76293144c4ae",
+          "artifact_date": "2026-02-07",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-01-29",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "third party contacted",
+      "source": "art-3490161ededa5dd69987be80a8596206",
+      "artifact_date": "2026-02-07",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-3490161ededa5dd69987be80a8596206",
+          "artifact_date": "2026-02-07",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-02-02",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "assessment completed",
+      "source": "art-41a037b5eda45f05ab3d6870d60b9da3",
+      "artifact_date": "2026-02-12",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-41a037b5eda45f05ab3d6870d60b9da3",
+          "artifact_date": "2026-02-12",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-178c558f0f335a56919f8dd9b6a9bd64",
+          "artifact_date": "2026-02-05",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-02-07",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "review concluded",
+      "source": "art-213bed49ac12551f9f0ea4815b0c9d33",
+      "artifact_date": "2026-02-12",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-213bed49ac12551f9f0ea4815b0c9d33",
+          "artifact_date": "2026-02-12",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-02-14",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "settlement paid",
+      "source": "art-6345738ed29c5bd8b0ab8bc530fa9058",
+      "artifact_date": "2026-02-26",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-6345738ed29c5bd8b0ab8bc530fa9058",
+          "artifact_date": "2026-02-26",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

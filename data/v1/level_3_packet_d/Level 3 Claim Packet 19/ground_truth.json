@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-84da2c94129c54e29b72ec80a20ecef2",
+  "level": 3,
+  "line_of_business": "Personal Auto",
+  "claim_id": "SYN-L3-019-2026",
+  "origin": "reference/test_data/level_3/Packet D/Ground Truth/Level 3 Claim Packet 19 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-05-17",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "parked vehicle struck",
+      "source": "art-81addc72717d5453a40726fa575cb45a",
+      "artifact_date": "2026-05-13",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-81addc72717d5453a40726fa575cb45a",
+          "artifact_date": "2026-05-13",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-05-17",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "security report",
+      "source": "art-accc395243a7526882c3e90e0415a128",
+      "artifact_date": "2026-05-09",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-accc395243a7526882c3e90e0415a128",
+          "artifact_date": "2026-05-09",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-05-17",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "one week ago",
+      "event_type": "contact",
+      "summary": "police filing",
+      "source": "art-f25fcbe5d8015cdc8634ebf75b86ce5b",
+      "artifact_date": "2026-05-17",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-f25fcbe5d8015cdc8634ebf75b86ce5b",
+          "artifact_date": "2026-05-17",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "one week ago (anchor 2026-05-17)"
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-05-17",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "witness contacted",
+      "source": "art-f5ffbcd56d2c527bb3dca9703703a246",
+      "artifact_date": "2026-05-17",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-f5ffbcd56d2c527bb3dca9703703a246",
+          "artifact_date": "2026-05-17",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-05-17",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "one week ago",
+      "event_type": "inspection",
+      "summary": "damage appraisal",
+      "source": "art-7a95520477ba5d79befff91829bea267",
+      "artifact_date": "2026-05-21",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-7a95520477ba5d79befff91829bea267",
+          "artifact_date": "2026-05-21",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "one week ago (anchor 2026-05-21)"
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-05-17",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "other driver identified",
+      "source": "art-841718b85318548585acc04860527933",
+      "artifact_date": "2026-05-17",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-841718b85318548585acc04860527933",
+          "artifact_date": "2026-05-17",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

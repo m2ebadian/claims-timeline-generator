@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-0afa4ae4660d5b63940afa093f66fc00",
+  "level": 3,
+  "line_of_business": "Commercial Auto",
+  "claim_id": "SYN-L3-015-2026",
+  "origin": "reference/test_data/level_3/Packet D/Ground Truth/Level 3 Claim Packet 15 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-05-01",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "truck theft discovered",
+      "source": "art-34d13fa143995159aa0166b13a5c7ecb",
+      "artifact_date": "2026-04-15",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-34d13fa143995159aa0166b13a5c7ecb",
+          "artifact_date": "2026-04-15",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-05-01",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "police notified",
+      "source": "art-11a7a1ad159359bdbd41d6b53f962f52",
+      "artifact_date": "2026-04-15",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-11a7a1ad159359bdbd41d6b53f962f52",
+          "artifact_date": "2026-04-15",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-05-01",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "two days ago",
+      "event_type": "contact",
+      "summary": "fleet report",
+      "source": "art-7547f0ce82835631976c4b8a2a95a847",
+      "artifact_date": "2026-04-18",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-7547f0ce82835631976c4b8a2a95a847",
+          "artifact_date": "2026-04-18",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "two days ago (anchor 2026-04-18)"
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-05-01",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "vehicle recovered",
+      "source": "art-c0a12b05a7bf53a5a96b675f121932b3",
+      "artifact_date": "2026-04-21",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-c0a12b05a7bf53a5a96b675f121932b3",
+          "artifact_date": "2026-04-21",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-05-01",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "two days ago",
+      "event_type": "repair",
+      "summary": "recovery tow",
+      "source": "art-34b3fa5bbc595230bd761df7e7f49b41",
+      "artifact_date": "2026-04-22",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-34b3fa5bbc595230bd761df7e7f49b41",
+          "artifact_date": "2026-04-22",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "two days ago (anchor 2026-04-22)"
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-05-01",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "damage appraisal",
+      "source": "art-6f149b9f17cc5e07803ad90b767e7277",
+      "artifact_date": "2026-04-23",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-6f149b9f17cc5e07803ad90b767e7277",
+          "artifact_date": "2026-04-23",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_007",
+      "event_date": "2026-05-01",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "ten days ago",
+      "event_type": "repair",
+      "summary": "repair completion",
+      "source": "art-22d543daaf6e5bf9ad4c06e3dae9564b",
+      "artifact_date": "2026-05-06",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-22d543daaf6e5bf9ad4c06e3dae9564b",
+          "artifact_date": "2026-05-06",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "ten days ago (anchor 2026-05-06)"
+    },
+    {
+      "event_id": "gt_008",
+      "event_date": "2026-05-01",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": "art-1e6f79184ed15df58d45501828b85879",
+      "artifact_date": "2026-05-01",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-1e6f79184ed15df58d45501828b85879",
+          "artifact_date": "2026-05-01",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

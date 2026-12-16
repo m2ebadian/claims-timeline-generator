@@ -1,0 +1,7 @@
+Service Invoice
+
+Claim: SYN-L2-005
+Policy line: CGL
+Loss category: customer slip and fall
+Document date: February 11, 2026
+Event referenced: Loss occurred: customer slip and fall on February 07, 2026. 

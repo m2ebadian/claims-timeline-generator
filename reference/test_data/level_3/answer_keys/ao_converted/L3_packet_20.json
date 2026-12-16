@@ -1,0 +1,109 @@
+{
+  "case": "L3_packet_20",
+  "claim_id": "SYN-L3-020-2026",
+  "level": 3,
+  "line": "Homeowners",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 20 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-05-31",
+      "event_type": "loss",
+      "summary": "backup discovered",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-15",
+      "ao_event_label": "backup discovered"
+    },
+    {
+      "event_date": "2026-05-31",
+      "event_type": "other",
+      "summary": "plumber callout",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-19",
+      "ao_event_label": "plumber callout",
+      "date_text": "four days ago"
+    },
+    {
+      "event_date": "2026-05-31",
+      "event_type": "repair",
+      "summary": "mitigation extraction",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-23",
+      "ao_event_label": "mitigation extraction",
+      "date_text": "one week ago"
+    },
+    {
+      "event_date": "2026-05-31",
+      "event_type": "other",
+      "summary": "contents inventory",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-21",
+      "ao_event_label": "contents inventory"
+    },
+    {
+      "event_date": "2026-05-31",
+      "event_type": "decision",
+      "summary": "adjuster review",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-25",
+      "ao_event_label": "adjuster review",
+      "date_text": "five days ago"
+    },
+    {
+      "event_date": "2026-05-31",
+      "event_type": "estimate",
+      "summary": "restoration bid",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-05-23",
+      "ao_event_label": "restoration bid"
+    },
+    {
+      "event_date": "2026-05-31",
+      "event_type": "repair",
+      "summary": "repairs completed",
+      "source": [
+        "07_Contractor_Status"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-31",
+      "ao_event_label": "repairs completed",
+      "date_text": "five days ago"
+    },
+    {
+      "event_date": "2026-05-31",
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": [
+        "08_Claim_Review"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-05-31",
+      "ao_event_label": "payment issued"
+    }
+  ]
+}

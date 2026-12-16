@@ -1,0 +1,8 @@
+Adjuster Activity
+Claim: SYN-L3-015-2026 | Policy: Commercial Auto | Record date: April 15, 2026
+
+Loss type: Fleet vehicle theft. Reference: SYN-L3-015-2026. This is a synthetic claim record for evaluation.
+
+Activity record: Police notified occurred on April 15, 2026. The event was recorded at the time of occurrence.
+
+Supporting information was received from the relevant party.

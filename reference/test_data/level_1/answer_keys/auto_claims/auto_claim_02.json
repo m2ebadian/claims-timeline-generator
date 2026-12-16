@@ -1,0 +1,172 @@
+{
+  "case": "Auto Claim 2",
+  "claim_number": "SYN-AUTO-L1-002",
+  "level": 1,
+  "events": [
+    {
+      "event_date": "2026-09-12",
+      "event_type": "loss",
+      "summary": "Ford Escape hit passenger side of insured's CR-V in intersection",
+      "source": [
+        "01_First_Notice_of_Loss",
+        "02_Police_Accident_Report"
+      ],
+      "source_excerpt": "Date of Loss September 12, 2026"
+    },
+    {
+      "event_date": "2026-09-12",
+      "event_type": "other",
+      "summary": "Police arrived at scene",
+      "source": [
+        "02_Police_Accident_Report"
+      ],
+      "source_excerpt": "Officer Arrival: September 12, 2026 at 4:43 PM"
+    },
+    {
+      "event_date": "2026-09-12",
+      "event_type": "other",
+      "summary": "EMS took insured to Fairview Regional Hospital",
+      "source": [
+        "03_EMS_Patient_Care_Report",
+        "01_First_Notice_of_Loss",
+        "02_Police_Accident_Report"
+      ],
+      "source_excerpt": "Patient was transported to Fairview Regional Hospital on September 12, 2026."
+    },
+    {
+      "event_date": "2026-09-12",
+      "event_type": "other",
+      "summary": "ER visit: cervical strain and shoulder contusion, discharged home",
+      "source": [
+        "04_Emergency_Department_Discharge",
+        "05_Insured_Email_to_Adjuster"
+      ],
+      "source_excerpt": "Discharged home on September 12, 2026 at 8:42 PM."
+    },
+    {
+      "event_date": "2026-09-12",
+      "event_type": "other",
+      "summary": "Vehicle towed to Northside Towing storage",
+      "source": [
+        "07_Towing_and_Storage_Invoice",
+        "01_First_Notice_of_Loss",
+        "02_Police_Accident_Report"
+      ],
+      "source_excerpt": "Tow Date September 12, 2026"
+    },
+    {
+      "event_date": "2026-09-12",
+      "event_type": "contact",
+      "summary": "Claim reported",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "Date Reported September 12, 2026 at 7:10 PM"
+    },
+    {
+      "event_date": "2026-09-13",
+      "event_type": "contact",
+      "summary": "Adjuster spoke with insured",
+      "source": [
+        "06_Adjuster_Notes"
+      ],
+      "source_excerpt": "Spoke with insured Elena Marquez on September 13, 2026."
+    },
+    {
+      "event_date": "2026-09-14",
+      "event_type": "inspection",
+      "summary": "Vehicle inspected",
+      "source": [
+        "06_Adjuster_Notes",
+        "09_Repair_Estimate"
+      ],
+      "source_excerpt": "Vehicle inspection completed on September 14, 2026."
+    },
+    {
+      "event_date": "2026-09-14",
+      "event_type": "other",
+      "summary": "Vehicle moved from storage to Lakeshore Collision Center",
+      "source": [
+        "06_Adjuster_Notes",
+        "07_Towing_and_Storage_Invoice",
+        "08_Vehicle_Damage_Photo_Sheet"
+      ],
+      "source_excerpt": "Vehicle moved to Lakeshore Collision Center on September 14, 2026."
+    },
+    {
+      "event_date": "2026-09-15",
+      "event_type": "estimate",
+      "summary": "Repair estimate of $7,846.22 prepared",
+      "source": [
+        "09_Repair_Estimate"
+      ],
+      "source_excerpt": "Estimate Prepared September 15, 2026"
+    },
+    {
+      "event_date": "2026-09-15",
+      "event_type": "decision",
+      "summary": "Repairs authorized",
+      "source": [
+        "09_Repair_Estimate"
+      ],
+      "source_excerpt": "Repair Authorization September 15, 2026"
+    },
+    {
+      "event_date": "2026-09-16",
+      "event_type": "repair",
+      "summary": "Repair work began",
+      "source": [
+        "12_Repair_Completion_and_Payment"
+      ],
+      "source_excerpt": "Repair Work Began September 16, 2026"
+    },
+    {
+      "event_date": "2026-09-16",
+      "event_type": "other",
+      "summary": "Primary care follow-up; neck improving",
+      "source": [
+        "11_Primary_Care_Visit_Summary",
+        "10_Claimant_Followup_Message"
+      ],
+      "source_excerpt": "Visit Date September 16, 2026"
+    },
+    {
+      "event_date": "2026-09-22",
+      "event_type": "repair",
+      "summary": "Repair work completed",
+      "source": [
+        "12_Repair_Completion_and_Payment",
+        "06_Adjuster_Notes"
+      ],
+      "source_excerpt": "Repair Work Completed September 22, 2026"
+    },
+    {
+      "event_date": "2026-09-22",
+      "event_type": "other",
+      "summary": "Vehicle released to insured",
+      "source": [
+        "12_Repair_Completion_and_Payment",
+        "06_Adjuster_Notes"
+      ],
+      "source_excerpt": "Vehicle Released to Insured September 22, 2026"
+    },
+    {
+      "event_date": "2026-09-23",
+      "event_type": "contact",
+      "summary": "Adjuster confirmed pickup with insured",
+      "source": [
+        "06_Adjuster_Notes"
+      ],
+      "source_excerpt": "Confirmed with insured on September 23, 2026 that vehicle was picked up on September 22, 2026."
+    },
+    {
+      "event_date": "2026-09-23",
+      "event_type": "payment",
+      "summary": "Payment of $7,846.22 issued to Lakeshore Collision Center",
+      "source": [
+        "12_Repair_Completion_and_Payment"
+      ],
+      "source_excerpt": "Payment Issued to Lakeshore Collision Center September 23, 2026"
+    }
+  ]
+}

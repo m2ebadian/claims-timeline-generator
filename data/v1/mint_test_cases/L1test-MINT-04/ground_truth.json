@@ -1,0 +1,252 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-7d39bea9191f53879a4dba901e886a5b",
+  "level": 3,
+  "line_of_business": "Homeowners",
+  "claim_id": null,
+  "origin": "reference/test_data/level_1/answer_keys/auto_claim_test_cases/L1test-MINT-04.json (hand-written by Mint Menakanit; converted by eval/import_mint_keys.py)",
+  "events": [
+    {
+      "event_id": "l1test-mint-04-01",
+      "event_date": "2026-07-11",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Basement flooded after sump pump failure",
+      "source": "art-f780d2ccbda1575d8a5549a76609ec9e",
+      "artifact_date": null,
+      "source_excerpt": "Insured reports the basement flooded early this past Saturday after the sump pump failed during heavy rain.",
+      "evidence": [
+        {
+          "artifact_id": "art-f780d2ccbda1575d8a5549a76609ec9e",
+          "artifact_date": null,
+          "excerpt": "Insured reports the basement flooded early this past Saturday after the sump pump failed during heavy rain."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-04-02",
+      "event_date": "2026-07-13",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Claim called in",
+      "source": "art-f780d2ccbda1575d8a5549a76609ec9e",
+      "artifact_date": null,
+      "source_excerpt": "Claim called in today at 9:10 AM.",
+      "evidence": [
+        {
+          "artifact_id": "art-f780d2ccbda1575d8a5549a76609ec9e",
+          "artifact_date": null,
+          "excerpt": "Claim called in today at 9:10 AM."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-04-03",
+      "event_date": "2026-07-13",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Mitigation crew began water extraction",
+      "source": "art-9187bc193651571a9f8f41d7b0922f02",
+      "artifact_date": null,
+      "source_excerpt": "Our crew arrived three days ago and began water extraction.",
+      "evidence": [
+        {
+          "artifact_id": "art-9187bc193651571a9f8f41d7b0922f02",
+          "artifact_date": null,
+          "excerpt": "Our crew arrived three days ago and began water extraction."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-04-04",
+      "event_date": "2026-07-14",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Adjuster spoke with insured",
+      "source": "art-b76a6d2d510b52ada3df0a417abfc9c6",
+      "artifact_date": null,
+      "source_excerpt": "Spoke with Ruth Okafor.",
+      "evidence": [
+        {
+          "artifact_id": "art-b76a6d2d510b52ada3df0a417abfc9c6",
+          "artifact_date": null,
+          "excerpt": "Spoke with Ruth Okafor."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-04-05",
+      "event_date": "2026-07-16",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Drying equipment removed",
+      "source": "art-9187bc193651571a9f8f41d7b0922f02",
+      "artifact_date": null,
+      "source_excerpt": "Drying equipment was removed today after final moisture readings.",
+      "evidence": [
+        {
+          "artifact_id": "art-9187bc193651571a9f8f41d7b0922f02",
+          "artifact_date": null,
+          "excerpt": "Drying equipment was removed today after final moisture readings."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-04-06",
+      "event_date": "2026-07-17",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "Basement inspected (one day later than planned)",
+      "source": "art-b76a6d2d510b52ada3df0a417abfc9c6",
+      "artifact_date": null,
+      "source_excerpt": "Inspection completed this morning, one day later than planned.",
+      "evidence": [
+        {
+          "artifact_id": "art-b76a6d2d510b52ada3df0a417abfc9c6",
+          "artifact_date": null,
+          "excerpt": "Inspection completed this morning, one day later than planned."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-04-07",
+      "event_date": "2026-07-21",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "Restoration estimate of $8,090 prepared",
+      "source": "art-4e30e3c2ab715519bf5188dc1bff1e49",
+      "artifact_date": null,
+      "source_excerpt": "Prepared: 07/21/26",
+      "evidence": [
+        {
+          "artifact_id": "art-4e30e3c2ab715519bf5188dc1bff1e49",
+          "artifact_date": null,
+          "excerpt": "Prepared: 07/21/26"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-04-08",
+      "event_date": "2026-07-22",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Adjuster discussed coverage by phone",
+      "source": "art-a868f6bb35065bd48922a323f639a40b",
+      "artifact_date": null,
+      "source_excerpt": "As we discussed by phone yesterday, we have completed our review.",
+      "evidence": [
+        {
+          "artifact_id": "art-a868f6bb35065bd48922a323f639a40b",
+          "artifact_date": null,
+          "excerpt": "As we discussed by phone yesterday, we have completed our review."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-04-09",
+      "event_date": "2026-07-23",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Water damage covered; sump pump not covered",
+      "source": "art-a868f6bb35065bd48922a323f639a40b",
+      "artifact_date": null,
+      "source_excerpt": "the resulting water damage to the finished basement is covered",
+      "evidence": [
+        {
+          "artifact_id": "art-a868f6bb35065bd48922a323f639a40b",
+          "artifact_date": null,
+          "excerpt": "the resulting water damage to the finished basement is covered"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-04-10",
+      "event_date": "2026-07-28",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "Payment of $7,590 issued",
+      "source": "art-ca347e18b1bb5e4e9614fadb3d1ec29c",
+      "artifact_date": null,
+      "source_excerpt": "Payment for covered repairs was issued today.",
+      "evidence": [
+        {
+          "artifact_id": "art-ca347e18b1bb5e4e9614fadb3d1ec29c",
+          "artifact_date": null,
+          "excerpt": "Payment for covered repairs was issued today."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-04-11",
+      "event_date": "2026-07-31",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Insured received payment check",
+      "source": "art-c7ad7acd153852b7b5f2ec5b89e5fe6d",
+      "artifact_date": null,
+      "source_excerpt": "The check came in the mail last Friday.",
+      "evidence": [
+        {
+          "artifact_id": "art-c7ad7acd153852b7b5f2ec5b89e5fe6d",
+          "artifact_date": null,
+          "excerpt": "The check came in the mail last Friday."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Claim: SYN-L4-027
+Policy line: Commercial Property / TPP
+Loss description: tenant equipment water damage
+Record date: August 21, 2026
+
+RE: WO-027-B
+Work for WO-027-B was completed 5 calendar days after the start date recorded on the work order.
+The completion message does not separately list the completion date.

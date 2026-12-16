@@ -1,0 +1,163 @@
+{
+  "note": "Developer-reviewed candidates from one live run of Level 4 Claim Packet 1. This is NOT official AO ground truth.",
+  "candidates": [
+    {
+      "index": 0,
+      "artifact": "01_Notice_of_Loss.pdf",
+      "event_type": "loss",
+      "summary": "Loss occurred: rear-end collision with rental.",
+      "excerpt": "Loss occurred on January 13, 2026. The reported circumstances involve rear-end collision with rental.",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "Loss occurred on January 13, 2026.",
+      "relative": null,
+      "resolved_date": "2026-01-13"
+    },
+    {
+      "index": 1,
+      "artifact": "01_Notice_of_Loss.pdf",
+      "event_type": "contact",
+      "summary": "Insured reported the incident and requested a claim review.",
+      "excerpt": "Insured reported the incident and requested a claim review.",
+      "date_precision": "unknown",
+      "date_basis": "unknown",
+      "date_text": null,
+      "relative": null,
+      "resolved_date": null
+    },
+    {
+      "index": 2,
+      "artifact": "02_Inspection_Register.csv",
+      "event_type": "inspection",
+      "summary": "Inspection reference INSP-001-A was performed on January 16, 2026, concerning a rear-end collision with rental.",
+      "excerpt": "Inspection reference INSP-001-A was performed on January 16, 2026.",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "January 16, 2026",
+      "relative": null,
+      "resolved_date": "2026-01-16"
+    },
+    {
+      "index": 3,
+      "artifact": "03_Adjuster_Review.docx",
+      "event_type": "loss",
+      "summary": "A rear-end collision with a rental is recorded as the loss for the claim.",
+      "excerpt": "Loss description: rear-end collision with rental",
+      "date_precision": "unknown",
+      "date_basis": "unknown",
+      "date_text": null,
+      "relative": null,
+      "resolved_date": null
+    },
+    {
+      "index": 4,
+      "artifact": "03_Adjuster_Review.docx",
+      "event_type": "inspection",
+      "summary": "Inspection INSP-001-A took place, as referenced by its field documentation.",
+      "excerpt": "Field documentation for INSP-001-A confirms that temporary protective measures were installed on the same day as that inspection.",
+      "date_precision": "unknown",
+      "date_basis": "unknown",
+      "date_text": null,
+      "relative": null,
+      "resolved_date": null
+    },
+    {
+      "index": 5,
+      "artifact": "03_Adjuster_Review.docx",
+      "event_type": "repair",
+      "summary": "Temporary protective measures were installed on the same day as inspection INSP-001-A.",
+      "excerpt": "Field documentation for INSP-001-A confirms that temporary protective measures were installed on the same day as that inspection.",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "on the same day as that inspection",
+      "relative": {
+        "offset_days": 0,
+        "anchor": "inspection INSP-001-A"
+      },
+      "resolved_date": null
+    },
+    {
+      "index": 6,
+      "artifact": "04_Vendor_Work_Order.pdf",
+      "event_type": "repair",
+      "summary": "Work order WO-001-B started, with a vendor assigned to address the rear-end collision with rental.",
+      "excerpt": "Work order WO-001-B started on January 18, 2026. Vendor assigned to address rear-end collision with rental.",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "started on January 18, 2026",
+      "relative": null,
+      "resolved_date": "2026-01-18"
+    },
+    {
+      "index": 7,
+      "artifact": "04_Vendor_Work_Order.pdf",
+      "event_type": "contact",
+      "summary": "Site contact verified work commencement.",
+      "excerpt": "Site contact verified work commencement.",
+      "date_precision": "unknown",
+      "date_basis": "unknown",
+      "date_text": null,
+      "relative": null,
+      "resolved_date": null
+    },
+    {
+      "index": 8,
+      "artifact": "05_Vendor_Completion_Message.txt",
+      "event_type": "repair",
+      "summary": "Work for work order WO-001-B was completed 3 calendar days after the start date recorded on the work order.",
+      "excerpt": "Work for WO-001-B was completed 3 calendar days after the start date recorded on the work order.",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "3 calendar days after the start date recorded on the work order",
+      "relative": {
+        "offset_days": 3,
+        "anchor": "start date recorded on work order WO-001-B"
+      },
+      "resolved_date": null
+    },
+    {
+      "index": 9,
+      "artifact": "05_Vendor_Completion_Message.txt",
+      "event_type": "loss",
+      "summary": "The loss was a rear-end collision with a rental.",
+      "excerpt": "Loss description: rear-end collision with rental",
+      "date_precision": "unknown",
+      "date_basis": "unknown",
+      "date_text": null,
+      "relative": null,
+      "resolved_date": null
+    },
+    {
+      "index": 10,
+      "artifact": "06_Payment_Advice.pdf",
+      "event_type": "payment",
+      "summary": "Claim payment was issued for documented loss and approved work, payment reference PAY-0001.",
+      "excerpt": "Claim payment issued on January 26, 2026 for documented loss and approved work.",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "January 26, 2026",
+      "relative": null,
+      "resolved_date": "2026-01-26"
+    }
+  ],
+  "dependencies": [
+    {
+      "dependent": 5,
+      "anchor": 2,
+      "reference": "INSP-001-A",
+      "reviewed_date": "2026-01-16",
+      "status": "single_match_with_exclusions",
+      "excluded": [
+        4
+      ]
+    },
+    {
+      "dependent": 8,
+      "anchor": 6,
+      "reference": "WO-001-B",
+      "reviewed_date": "2026-01-21",
+      "status": "single_match",
+      "excluded": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Incident Report
+
+Claim: SYN-L2-018
+Policy line: Commercial Property / TPP
+Loss category: office hail damage
+Document date: May 21, 2026
+Event referenced: Third party contacted on May 14, 2026. 

@@ -1,0 +1,9 @@
+Claim ID,Event Date,Event,Primary Source,Source Document Date,Extraction Type,Required Source Documents,Dependency Chain
+SYN-L4-006,2026-02-22,Loss occurred,01_Notice_of_Loss.pdf,2026-02-23,Explicit,,Loss date stated in notice
+SYN-L4-006,2026-02-24,Incident report filed,08_Police_or_Incident_Report.pdf,2026-02-24,Explicit,,Event date in same document
+SYN-L4-006,2026-02-24,Insured requested status,07_Insured_Email.docx,2026-02-24,Explicit,,Event date in same document
+SYN-L4-006,2026-02-25,Inspection performed,02_Inspection_Register.csv,2026-02-26,Referenced,,Register states inspection date
+SYN-L4-006,2026-02-25,Temporary protective measures installed,03_Adjuster_Review.docx,2026-02-28,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-006-A; inspection register dates INSP-006-A
+SYN-L4-006,2026-02-27,Vendor work started,04_Vendor_Work_Order.pdf,2026-02-28,Referenced,,Work order states start date
+SYN-L4-006,2026-03-03,Vendor work completed,05_Vendor_Completion_Message.txt,2026-03-05,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-006-B started 2026-02-27; add 4 calendar days
+SYN-L4-006,2026-03-07,Claim payment issued,06_Payment_Advice.pdf,2026-03-07,Explicit,,Payment date directly stated

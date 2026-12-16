@@ -1,0 +1,7 @@
+Adjuster Diary
+
+Claim: SYN-L2-020
+Policy line: Homeowners
+Loss category: lightning electronics damage
+Document date: June 01, 2026
+Event referenced: Emergency service completed on May 25, 2026. 

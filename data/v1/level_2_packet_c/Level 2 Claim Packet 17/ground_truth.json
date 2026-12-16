@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-bac02a10f59d58379340c8f505912b38",
+  "level": 2,
+  "line_of_business": "CGL",
+  "claim_id": "SYN-L2-017",
+  "origin": "reference/test_data/level_2/Packet C/Ground Truth/Level 2 Claim Packet 17 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-05-02",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Loss occurred: restaurant scald injury",
+      "source": "art-7b8097ebde8956fb89914a5eee25bd0b",
+      "artifact_date": "2026-05-05",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-7b8097ebde8956fb89914a5eee25bd0b",
+          "artifact_date": "2026-05-05",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-10a0ae01def85441811ba262add043f4",
+          "artifact_date": "2026-05-14",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-8dac2e8925cd58ce8becad4eb9511908",
+          "artifact_date": "2026-05-07",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-667427de76a059d0b5d60ac8e0ebe1b0",
+          "artifact_date": "2026-05-26",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-05-04",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "emergency service completed",
+      "source": "art-f3929e787f9b5014b3f34b5ffc695d42",
+      "artifact_date": "2026-05-11",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-f3929e787f9b5014b3f34b5ffc695d42",
+          "artifact_date": "2026-05-11",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-5a8032d394a1500aa7de711db01f5474",
+          "artifact_date": "2026-05-16",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-05-07",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "adjuster inspected",
+      "source": "art-5cefcf6ae7155bdbab4d694766c3f30c",
+      "artifact_date": "2026-05-17",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-5cefcf6ae7155bdbab4d694766c3f30c",
+          "artifact_date": "2026-05-17",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-10a0ae01def85441811ba262add043f4",
+          "artifact_date": "2026-05-14",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-a13bebdef9e650c2acfd17893433b3da",
+          "artifact_date": "2026-05-19",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-8dac2e8925cd58ce8becad4eb9511908",
+          "artifact_date": "2026-05-07",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-80a1cfd612b45b39a80816c778a4a943",
+          "artifact_date": "2026-05-13",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-05-11",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "estimate received",
+      "source": "art-c0e15e762c63535e8565e99edd213a64",
+      "artifact_date": "2026-05-18",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-c0e15e762c63535e8565e99edd213a64",
+          "artifact_date": "2026-05-18",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-a9a0eb6055f8531884259b951d413fbb",
+          "artifact_date": "2026-05-17",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-92b8994c1133570f812066d0afad71a6",
+          "artifact_date": "2026-05-13",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-05-16",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "restoration completed",
+      "source": "art-f01a30576a5451a3a57a8e4ee0cb22d3",
+      "artifact_date": "2026-05-19",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-f01a30576a5451a3a57a8e4ee0cb22d3",
+          "artifact_date": "2026-05-19",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-35e6d66498d75cb1b4f9424b2b519ffd",
+          "artifact_date": "2026-05-18",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-667427de76a059d0b5d60ac8e0ebe1b0",
+          "artifact_date": "2026-05-26",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-05-23",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": "art-623c8fe2859952de8ac89e153947367a",
+      "artifact_date": "2026-05-27",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-623c8fe2859952de8ac89e153947367a",
+          "artifact_date": "2026-05-27",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

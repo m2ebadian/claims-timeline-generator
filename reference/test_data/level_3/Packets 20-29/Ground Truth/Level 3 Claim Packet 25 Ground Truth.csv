@@ -1,0 +1,9 @@
+Packet,Claim ID,Policy Type,Scenario,Event,Event Date,Source Document,Source Document Date,Extraction Type,Relative Expression,Anchor Date,Relative Unit,Status
+25,SYN-L3-025-2026,Personal Auto,Hail and windshield,hail impact,"June 30, 2026",01_First_Notice_of_Loss.csv,"June 16, 2026",Referenced,,,,Completed
+25,SYN-L3-025-2026,Personal Auto,Hail and windshield,glass vendor contacted,"June 30, 2026",02_Adjuster_Activity.pdf,"June 14, 2026",Explicit,,,,Completed
+25,SYN-L3-025-2026,Personal Auto,Hail and windshield,claim filed,"June 30, 2026",03_Vendor_Work_Order.txt,"June 20, 2026",Relative,five days ago,"June 20, 2026",day,Completed
+25,SYN-L3-025-2026,Personal Auto,Hail and windshield,photo review,"June 30, 2026",04_Insured_Email.jpg,"June 20, 2026",Referenced,,,,Completed
+25,SYN-L3-025-2026,Personal Auto,Hail and windshield,glass service,"June 30, 2026",05_Field_Inspection.docx,"June 22, 2026",Relative,three days ago,"June 22, 2026",day,Completed
+25,SYN-L3-025-2026,Personal Auto,Hail and windshield,dent estimate,"June 30, 2026",06_Claims_Correspondence.csv,"June 22, 2026",Explicit,,,,Completed
+25,SYN-L3-025-2026,Personal Auto,Hail and windshield,dent repair,"June 30, 2026",07_Contractor_Status.pdf,"July 5, 2026",Relative,ten days ago,"July 5, 2026",day,Completed
+25,SYN-L3-025-2026,Personal Auto,Hail and windshield,payment issued,"June 30, 2026",08_Claim_Review.txt,"June 30, 2026",Explicit,,,,Issued

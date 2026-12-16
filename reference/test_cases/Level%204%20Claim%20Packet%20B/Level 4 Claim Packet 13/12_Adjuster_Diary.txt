@@ -1,0 +1,6 @@
+Claim: SYN-L4-013
+Policy line: Commercial Auto
+Loss description: fleet vehicle windshield damage
+Record date: April 27, 2026
+
+On April 27, 2026, adjuster reviewed coverage and vendor documentation.

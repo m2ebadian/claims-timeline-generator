@@ -1,0 +1,8 @@
+Claim: SYN-L4-017
+Policy line: BOP
+Loss description: restaurant hood fire
+Record date: May 31, 2026
+
+RE: WO-017-B
+Work for WO-017-B was completed 3 calendar days after the start date recorded on the work order.
+The completion message does not separately list the completion date.

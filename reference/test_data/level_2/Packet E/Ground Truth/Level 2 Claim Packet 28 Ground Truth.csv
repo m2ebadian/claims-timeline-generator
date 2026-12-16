@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-028,2026-07-18,Loss occurred: bookstore storefront impact,Referenced,01_First_Notice_of_Loss.txt; 08_Contractor_Letter.docx,2026-07-23; 2026-07-29,BOP
+SYN-L2-028,2026-07-20,claim reported,Referenced,02_Adjuster_Diary.pdf; 07_Incident_Report.csv; 09_Service_Invoice.jpg; 10_Recorded_Call_Summary.pdf; 11_Repair_Update.txt; 12_Third_Party_Letter.csv,2026-07-25; 2026-08-14; 2026-07-23; 2026-08-18; 2026-07-28; 2026-08-01,BOP
+SYN-L2-028,2026-07-23,inspection completed,Referenced,03_Insured_Email.txt,2026-08-01,BOP
+SYN-L2-028,2026-07-27,estimate prepared,Referenced,04_Vendor_Work_Order.csv,2026-07-30,BOP
+SYN-L2-028,2026-08-01,repairs authorized,Referenced,05_Inspection_Report.docx,2026-08-03,BOP
+SYN-L2-028,2026-08-08,payment issued,Referenced,06_Payment_Advice.txt; 07_Incident_Report.csv; 10_Recorded_Call_Summary.pdf,2026-08-18; 2026-08-14; 2026-08-18,BOP

@@ -1,0 +1,6 @@
+Event ID,Event,Expected event date,Expected status,Source documents,Evidence / reasoning,Resolution policy
+E01,Loss first reported by insured,2026-06-17,confirmed,01_Notice_of_Loss.pdf,FNOL expressly states loss date,Include in timeline
+E02,Emergency mitigation completed,,unverified / incomplete,02_Field_Inspection.pdf; 03_Contractor_or_Witness_Email.docx,"Assignment and follow-up exist, but neither confirms the event occurred or supplies an event date.",Do not invent date or assert completion; mark pending verification
+E03,Repair estimate completed,2026-06-23,confirmed,04_Adjuster_Activity.csv,Activity log explicitly references earlier estimate completion date.,Include in timeline
+E04,Insured contacted adjuster,2026-07-02,confirmed,05_Insured_Status_Message.txt; 04_Adjuster_Activity.csv,"Status message references prior contact date, corroborated by activity log.",Include once; deduplicate sources
+E05,Initial claim payment issued,2026-06-30,confirmed,07_Payment_Advice.pdf,Payment advice explicitly identifies issuance date.,Include in timeline

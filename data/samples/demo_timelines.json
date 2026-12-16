@@ -1,0 +1,239 @@
+{
+  "timelines": [
+    {
+      "created": "2026-09-24",
+      "events": [
+        {
+          "artifact_date": "2026-09-08",
+          "confidence": 0.99,
+          "date_basis": "explicit",
+          "event_date": "2026-09-08",
+          "event_type": "loss",
+          "flags": [],
+          "source": "02_Police_Report_Narrative.txt",
+          "source_excerpt": "On September 8, 2026 at 7:42 AM, Vehicle 1, a 2022 Honda CR-V operated by Jordan Ellis, was stopped at a red traffic signal at Cedar Street and West Avenue in Lansing, Michigan. Vehicle 2, a 2019 Ford F-150, failed to stop and contacted the rear of Vehicle 1.",
+          "summary": "Rear-end collision at Cedar St and West Ave, Lansing \u2014 Vehicle 2 failed to stop and struck the rear of the insured 2022 Honda CR-V."
+        },
+        {
+          "artifact_date": "2026-09-08",
+          "confidence": 0.97,
+          "date_basis": "explicit",
+          "event_date": "2026-09-08",
+          "event_type": "other",
+          "flags": [],
+          "source": "02_Police_Report_Narrative.txt",
+          "source_excerpt": "Capital City Towing arrived on September 8, 2026 at 8:22 AM and removed the Honda CR-V at 8:35 AM.",
+          "summary": "Capital City Towing removed the Honda CR-V at 8:35 AM."
+        },
+        {
+          "artifact_date": "2026-09-08",
+          "confidence": 0.98,
+          "date_basis": "explicit",
+          "event_date": "2026-09-08",
+          "event_type": "contact",
+          "flags": [],
+          "source": "03_Adjuster_Activity_Log.csv",
+          "source_excerpt": "Spoke with Jordan Ellis on September 8, 2026 at 11:05 AM. Insured confirmed vehicle was at Lansing Collision Center. Inspection scheduled for September 10, 2026.",
+          "summary": "Initial contact with Jordan Ellis \u2014 vehicle at Lansing Collision Center, inspection scheduled for September 10."
+        },
+        {
+          "artifact_date": "2026-09-10",
+          "confidence": 0.98,
+          "date_basis": "explicit",
+          "event_date": "2026-09-10",
+          "event_type": "inspection",
+          "flags": [],
+          "source": "03_Adjuster_Activity_Log.csv",
+          "source_excerpt": "Vehicle inspection was completed on September 10, 2026 at 2:15 PM at Lansing Collision Center. Rear bumper cover, reinforcement, liftgate, and rear body panel showed collision damage.",
+          "summary": "Vehicle inspection completed at Lansing Collision Center \u2014 rear bumper, liftgate, and body panel damage confirmed."
+        },
+        {
+          "artifact_date": "2026-09-11",
+          "confidence": 0.96,
+          "date_basis": "explicit",
+          "event_date": "2026-09-10",
+          "event_type": "estimate",
+          "flags": [],
+          "source": "03_Adjuster_Activity_Log.csv",
+          "source_excerpt": "Initial repair estimate dated September 10, 2026 was reviewed and approved on September 11, 2026. Approved initial repair amount: $6,842.17.",
+          "summary": "Initial repair estimate of $6,842.17 received from Lansing Collision Center."
+        },
+        {
+          "artifact_date": "2026-09-11",
+          "confidence": 0.97,
+          "date_basis": "explicit",
+          "event_date": "2026-09-11",
+          "event_type": "decision",
+          "flags": [],
+          "source": "03_Adjuster_Activity_Log.csv",
+          "source_excerpt": "Initial repair estimate dated September 10, 2026 was reviewed and approved on September 11, 2026. Approved initial repair amount: $6,842.17.",
+          "summary": "Initial repair estimate approved \u2014 $6,842.17."
+        },
+        {
+          "artifact_date": "2026-09-14",
+          "confidence": 0.95,
+          "date_basis": "explicit",
+          "event_date": "2026-09-14",
+          "event_type": "estimate",
+          "flags": [],
+          "source": "03_Adjuster_Activity_Log.csv",
+          "source_excerpt": "Lansing Collision Center submitted a supplemental estimate on September 14, 2026 after teardown identified damage to the left rear impact sensor and additional rear body panel deformation.",
+          "summary": "Supplemental estimate submitted after teardown found sensor and panel damage."
+        },
+        {
+          "artifact_date": "2026-09-15",
+          "confidence": 0.97,
+          "date_basis": "explicit",
+          "event_date": "2026-09-15",
+          "event_type": "decision",
+          "flags": [],
+          "source": "03_Adjuster_Activity_Log.csv",
+          "source_excerpt": "Supplemental estimate was reviewed and approved on September 15, 2026. Supplemental amount: $1,126.44.",
+          "summary": "Supplemental estimate approved \u2014 $1,126.44."
+        },
+        {
+          "artifact_date": "2026-09-22",
+          "confidence": 0.98,
+          "date_basis": "explicit",
+          "event_date": "2026-09-22",
+          "event_type": "repair",
+          "flags": [],
+          "source": "03_Adjuster_Activity_Log.csv",
+          "source_excerpt": "Lansing Collision Center confirmed on September 22, 2026 that repairs were completed. Insured was notified on September 22, 2026 that the vehicle was ready for pickup.",
+          "summary": "Repairs completed; insured notified vehicle is ready for pickup."
+        },
+        {
+          "artifact_date": "2026-09-23",
+          "confidence": 0.96,
+          "date_basis": "explicit",
+          "event_date": "2026-09-23",
+          "event_type": "other",
+          "flags": [],
+          "source": "03_Adjuster_Activity_Log.csv",
+          "source_excerpt": "Jordan Ellis confirmed on September 23, 2026 that the repaired vehicle was picked up from Lansing Collision Center at 12:40 PM.",
+          "summary": "Insured picked up the repaired vehicle at 12:40 PM."
+        },
+        {
+          "artifact_date": "2026-09-24",
+          "confidence": 0.99,
+          "date_basis": "explicit",
+          "event_date": "2026-09-24",
+          "event_type": "payment",
+          "flags": [],
+          "source": "03_Adjuster_Activity_Log.csv",
+          "source_excerpt": "Final repair payment of $7,468.61 was issued on September 24, 2026 after application of the $500.00 collision deductible.",
+          "summary": "Final repair payment of $7,468.61 issued after $500 collision deductible."
+        }
+      ],
+      "icon": "\ud83d\ude97",
+      "id": "tl-auto-0017",
+      "sources": [
+        {
+          "added_at": "2026-09-24",
+          "id": "src-0017-police",
+          "included": true,
+          "name": "02_Police_Report_Narrative.txt",
+          "text": "LANSING POLICE DEPARTMENT - SYNTHETIC TRAINING EXTRACT\nReport: LPD-26-091874 | Claim: SYN-AUTO-2026-0017\nIncident Date: September 8, 2026, 7:42 AM \u2014 rear-end collision, Cedar Street and West Avenue, Lansing MI. Capital City Towing removed the Honda CR-V at 8:35 AM."
+        },
+        {
+          "added_at": "2026-09-24",
+          "id": "src-0017-adjuster",
+          "included": true,
+          "name": "03_Adjuster_Activity_Log.csv",
+          "text": "Adjuster A. Rivera activity log, Sep 8\u201324 2026: initial contact, Sep 10 inspection, $6,842.17 estimate approved Sep 11, $1,126.44 supplement approved Sep 15, repairs completed Sep 22, pickup Sep 23, final payment $7,468.61 issued Sep 24."
+        }
+      ],
+      "title": "Auto Claim \u2014 SYN-AUTO-2026-0017"
+    },
+    {
+      "created": "2026-05-15",
+      "events": [
+        {
+          "artifact_date": "2026-05-07",
+          "confidence": 0.97,
+          "date_basis": "explicit",
+          "event_date": "2026-05-07",
+          "event_type": "loss",
+          "flags": [],
+          "source": "03_Insured_Text_Transcript.txt",
+          "source_excerpt": "May 7, 2026 9:04 AM - Morgan Ellis: I uploaded pictures of the windshield and roof damage today, May 7, 2026. The car is still drivable.",
+          "summary": "Windshield and roof damage reported; vehicle still drivable."
+        },
+        {
+          "artifact_date": "2026-05-07",
+          "confidence": 0.95,
+          "date_basis": "explicit",
+          "event_date": "2026-05-07",
+          "event_type": "contact",
+          "flags": [],
+          "source": "03_Insured_Text_Transcript.txt",
+          "source_excerpt": "May 7, 2026 9:18 AM - Claims Representative: Thank you. A mobile glass appointment has been scheduled for May 8, 2026.",
+          "summary": "Mobile glass appointment scheduled for May 8."
+        },
+        {
+          "artifact_date": "2026-05-07",
+          "confidence": 0.94,
+          "date_basis": "explicit",
+          "event_date": "2026-05-07",
+          "event_type": "decision",
+          "flags": [],
+          "source": "06_Adjuster_Notes.csv",
+          "source_excerpt": "\"May 7, 2026\",Coverage verified and weather report requested.",
+          "summary": "Coverage verified; weather report requested."
+        },
+        {
+          "artifact_date": "2026-05-12",
+          "confidence": 0.96,
+          "date_basis": "explicit",
+          "event_date": "2026-05-12",
+          "event_type": "estimate",
+          "flags": [],
+          "source": "06_Adjuster_Notes.csv",
+          "source_excerpt": "\"May 12, 2026\",\"PDR estimate reviewed and approved on May 12, 2026.\"",
+          "summary": "PDR estimate reviewed and approved."
+        },
+        {
+          "artifact_date": "2026-05-15",
+          "confidence": 0.96,
+          "date_basis": "explicit",
+          "event_date": "2026-05-14",
+          "event_type": "repair",
+          "flags": [],
+          "source": "06_Adjuster_Notes.csv",
+          "source_excerpt": "\"May 15, 2026\",\"Confirmed repairs were completed on May 14, 2026 and payment was issued May 15, 2026.\"",
+          "summary": "Repairs completed on May 14."
+        },
+        {
+          "artifact_date": "2026-05-15",
+          "confidence": 0.98,
+          "date_basis": "explicit",
+          "event_date": "2026-05-15",
+          "event_type": "payment",
+          "flags": [],
+          "source": "06_Adjuster_Notes.csv",
+          "source_excerpt": "\"May 15, 2026\",\"Confirmed repairs were completed on May 14, 2026 and payment was issued May 15, 2026.\"",
+          "summary": "Repair payment issued."
+        }
+      ],
+      "icon": "\ud83c\udf28\ufe0f",
+      "id": "tl-auto-0006",
+      "sources": [
+        {
+          "added_at": "2026-05-15",
+          "id": "src-0006-texts",
+          "included": true,
+          "name": "03_Insured_Text_Transcript.txt",
+          "text": "CLAIM MESSAGE TRANSCRIPT - SYN-AUTO-006\nMay 7, 2026 \u2014 Morgan Ellis reported windshield and roof damage with photos; car drivable. Claims rep scheduled a mobile glass appointment for May 8, 2026."
+        },
+        {
+          "added_at": "2026-05-15",
+          "id": "src-0006-adjuster",
+          "included": true,
+          "name": "06_Adjuster_Notes.csv",
+          "text": "Adjuster notes, May 7\u201315 2026: coverage verified May 7, PDR estimate approved May 12, repairs completed May 14, payment issued May 15."
+        }
+      ],
+      "title": "Auto Claim \u2014 SYN-AUTO-006 (hail)"
+    }
+  ]
+}

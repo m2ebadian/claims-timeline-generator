@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presentation diagrams</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: a clear engineering handout for teammates, calm and exact.
+   IDEA: the project's own pipeline diagram sheet, extended to eight figures.
+   PICTURE: each figure draws the mechanism with real data from saved runs.
+   COLOUR and TYPE: the existing diagram style, grey ground, indigo boxes, one orange accent; Noto Sans.
+   LAYOUT: one band per figure: title states the point, figure, then two notes side by side. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f4f5f7,#11141a);--card:light-dark(#ffffff,#191d25);--ink:light-dark(#111827,#e9ebef);
+ --mute:light-dark(#5b6472,#a0a8b6);--line:light-dark(#d5d9e0,#363d4a);--box:light-dark(#eef0fb,#222a3e);
+ --boxl:light-dark(#7c8ad8,#8794e0);--acc:light-dark(#c2410c,#f28a4c);--accs:light-dark(#fdebe2,#3b2418);
+ --dim:light-dark(#9aa3b2,#5f6878)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans",system-ui,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;margin:0 0 14px;text-wrap:balance;font-weight:700}
+h2{font-size:clamp(22px,2.6vw,30px);line-height:1.15;margin:0 0 6px;text-wrap:balance;font-weight:700}
+.lede{max-width:70ch;color:var(--mute);margin:0}
+.num{color:var(--acc);font-weight:700;margin-right:8px}
+.sub{color:var(--mute);margin:0 0 18px;max-width:75ch}
+nav.scroll{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;padding:4px 0 2px;margin-top:22px}
+nav.scroll a{flex:none;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;font-size:14px;min-height:40px;display:inline-flex;align-items:center}
+nav.scroll a:hover,nav.scroll a:focus-visible{border-color:var(--acc);outline:none}
+section{border-top:1px solid var(--line)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(14px,2.4vw,28px)}
+figure{margin:0}
+figure svg{display:block;width:100%;height:auto}
+.notes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.note.for{background:var(--accs);border-color:transparent}
+.note h3{font-size:16px;margin:0 0 6px}
+.note p,.note ul{margin:0 0 8px;font-size:15.5px}.note ul{padding-left:20px}.note p:last-child,.note ul:last-child{margin-bottom:0}
+code{font-size:.9em;overflow-wrap:anywhere}
+html{scroll-padding-top:20px}
+/* svg theming */
+.t{fill:var(--ink)}.m{fill:var(--mute)}.a{fill:var(--acc)}
+.bx{fill:var(--box);stroke:var(--boxl);stroke-width:1.5}
+.bxa{fill:var(--accs);stroke:var(--acc);stroke-width:2}
+.cd{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.ln{stroke:var(--line);stroke-width:2;fill:none}
+.ar{stroke:var(--mute);stroke-width:2;fill:none}
+.arh{fill:var(--mute)}
+.dotA{fill:var(--acc)}.dotD{fill:var(--dim)}
+.chip{fill:var(--box);stroke:var(--boxl);stroke-width:1}
+svg text{font-family:"Noto Sans",system-ui,sans-serif}
+.b{font-weight:700}.s{font-weight:600}
+/* levels staircase */
+.ladder{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;align-items:end}
+.lv{display:flex;flex-direction:column;gap:8px}
+.ex{font-size:13.5px;line-height:1.4;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;min-height:118px}
+.ex q{font-style:italic}.ex small{display:block;color:var(--mute);font-size:13px;margin-top:4px}
+.step{border-radius:10px 10px 4px 4px;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;color:var(--ink);
+ background:color-mix(in srgb,var(--boxl) var(--p),var(--card));height:var(--h)}
+.step .k{font-size:13px;color:var(--ink);opacity:.85}.step .n{font-weight:700;font-size:15px;line-height:1.2}
+.step .f{font-size:clamp(24px,2.6vw,32px);font-weight:700;line-height:1.1;margin-top:6px}
+.step .c{font-size:13px}
+.lv.warn .f{color:var(--acc)}
+/* dumbbells */
+.db{display:grid;grid-template-columns:88px minmax(0,1fr) 130px 130px 110px;gap:8px 16px;align-items:center}
+.db .h{font-size:13px;color:var(--mute);font-weight:600}
+.db .lab{font-weight:600}
+.trk{position:relative;height:30px}
+.trk::before{content:"";position:absolute;left:0;right:0;top:14px;height:2px;background:var(--line)}
+.trk .seg{position:absolute;top:12px;height:6px;border-radius:3px;background:var(--acc);opacity:.35}
+.trk .d{position:absolute;top:7px;width:16px;height:16px;border-radius:50%;transform:translateX(-50%)}
+.trk .d.o{background:var(--dim)}.trk .d.n{background:var(--acc)}
+.db .v{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.db .v b{color:var(--acc)}
+.db .all{border-top:1px solid var(--line);padding-top:8px}
+.key{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-top:14px}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.key .o::before{background:var(--dim)}.key .n::before{background:var(--acc)}
+/* step line chart */
+.s1{color:light-dark(#c2410c,#f28a4c)}.s2{color:light-dark(#0068B3,#6fb3e0)}.s3{color:light-dark(#7a4fa3,#b39ae0)}
+.s4{color:light-dark(#1f7a5c,#5fbf9b)}.s5{color:light-dark(#a15c00,#e0a94a)}.s6{color:light-dark(#6b7385,#aab2c0)}
+.sall{color:var(--ink);opacity:.45}
+.st{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linejoin:round}
+.sall .st{stroke-width:3.6;stroke-dasharray:7 6}
+.dot{fill:currentColor;stroke:none}
+.lab{fill:currentColor;font-size:14px;font-weight:600}
+.gd{stroke:var(--line);stroke-width:1.5;fill:none}
+/* tables and stats */
+table{border-collapse:collapse;width:100%;font-size:15px;margin-top:16px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.r,th.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.stat{background:var(--box);border-radius:10px;padding:12px 14px}
+.stat b{display:block;font-size:clamp(22px,2.4vw,28px);line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{font-size:14px;color:var(--mute)}
+/* team */
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.pc h3{margin:0;font-size:17px}.pc .role{color:var(--mute);font-size:14px;margin:0 0 8px}
+.pc ul{margin:0;padding-left:18px;font-size:14.5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{font-size:12.5px;border-radius:999px;padding:3px 10px;background:var(--box);white-space:nowrap}
+.foot{color:var(--mute);font-size:14px}
+@media(max-width:900px){.ladder{grid-template-columns:repeat(3,minmax(0,1fr))}.step{height:auto;min-height:120px}.team{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.notes{grid-template-columns:minmax(0,1fr)}
+ .db{grid-template-columns:72px minmax(0,1fr)}.db .h.x,.db .v{grid-column:2;text-align:left}.db .h.x{display:none}.db .v::before{content:attr(data-l) " ";color:var(--mute);font-size:13px}}
+@media(max-width:600px){.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}.team,.stats{grid-template-columns:minmax(0,1fr)}
+ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.trk .d.n{animation:pop .5s ease-out both}@keyframes pop{from{transform:translateX(-50%) scale(.2)}to{transform:translateX(-50%) scale(1)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band">
+<h1>Claims Timeline Generator: eight diagrams for the final presentation</h1>
+<p class="lede">Each diagram uses real data from our saved runs. Under each one, "What this shows" explains the picture, and "For Srikar" says what you need to know before you present it. Example case: Auto Claim 7 (Level 1). Scores: run <code>today</code> (2026-11-29) and replay <code>replay_cc1a744</code> (2026-12-06), both on all 106 cases with GPT-6.1 Sol and prompt <code>extract_v3</code>.</p>
+<nav class="scroll" aria-label="Diagrams">
+<a href="#before-after">1 Before and after</a><a href="#one-event">2 One event, traced</a><a href="#levels">3 Difficulty levels</a><a href="#progress">4 Score progress</a><a href="#merging">5 Duplicate merging</a><a href="#level-3">6 Level 3 keys</a><a href="#team">7 Team</a><a href="#accuracy">8 Accuracy over time</a>
+</nav>
+</header>
+
+<!-- 1 -->
+<section id="before-after"><div class="band">
+<h2><span class="num">1</span>Twelve mixed documents become one dated timeline</h2>
+<p class="sub">Auto Claim 7: a parked car hit at a market. Real run output.</p>
+<figure class="panel">
+<svg viewBox="0 0 1000 440" role="img" aria-label="Twelve claim documents in five file types go through Generate timeline and come out as a timeline of 26 dated events, each with quotes from its source documents.">
+<defs><marker id="ah1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" class="arh"/></marker></defs>
+<text x="20" y="40" class="t b" font-size="17">Auto Claim 7: 12 documents</text>
+<text x="20" y="62" class="m" font-size="13">PDF, Word, text, CSV and an image</text>
+<g font-size="12.5">
+<rect x="20" y="80" width="100" height="74" rx="6" class="bx"/><text x="30" y="101" class="a b" font-size="11.5">PDF</text><text x="30" y="123" class="t">FNOL claim</text><text x="30" y="140" class="t">report</text>
+<rect x="128" y="80" width="100" height="74" rx="6" class="bx"/><text x="138" y="101" class="a b" font-size="11.5">PDF</text><text x="138" y="123" class="t">Police</text><text x="138" y="140" class="t">report</text>
+<rect x="236" y="80" width="100" height="74" rx="6" class="bx"/><text x="246" y="101" class="a b" font-size="11.5">TXT</text><text x="246" y="123" class="t">Insured</text><text x="246" y="140" class="t">text messages</text>
+<rect x="20" y="162" width="100" height="74" rx="6" class="bx"/><text x="30" y="183" class="a b" font-size="11.5">DOCX</text><text x="30" y="205" class="t">Witness</text><text x="30" y="222" class="t">statement</text>
+<rect x="128" y="162" width="100" height="74" rx="6" class="bx"/><text x="138" y="183" class="a b" font-size="11.5">JPG</text><text x="138" y="205" class="t">Surveillance</text><text x="138" y="222" class="t">still</text>
+<rect x="236" y="162" width="100" height="74" rx="6" class="bx"/><text x="246" y="183" class="a b" font-size="11.5">CSV</text><text x="246" y="205" class="t">Adjuster</text><text x="246" y="222" class="t">activity log</text>
+<rect x="20" y="244" width="100" height="74" rx="6" class="bx"/><text x="30" y="265" class="a b" font-size="11.5">PDF</text><text x="30" y="287" class="t">Police</text><text x="30" y="304" class="t">follow-up</text>
+<rect x="128" y="244" width="100" height="74" rx="6" class="bx"/><text x="138" y="265" class="a b" font-size="11.5">PDF</text><text x="138" y="287" class="t">Repair</text><text x="138" y="304" class="t">estimate</text>
+<rect x="236" y="244" width="100" height="74" rx="6" class="bx"/><text x="246" y="265" class="a b" font-size="11.5">PDF</text><text x="246" y="287" class="t">Other carrier</text><text x="246" y="304" class="t">letter</text>
+<rect x="20" y="326" width="100" height="74" rx="6" class="bx"/><text x="30" y="347" class="a b" font-size="11.5">PDF</text><text x="30" y="369" class="t">Subrogation</text><text x="30" y="386" class="t">referral</text>
+<rect x="128" y="326" width="100" height="74" rx="6" class="bx"/><text x="138" y="347" class="a b" font-size="11.5">DOCX</text><text x="138" y="369" class="t">Repair</text><text x="138" y="386" class="t">completion</text>
+<rect x="236" y="326" width="100" height="74" rx="6" class="bx"/><text x="246" y="347" class="a b" font-size="11.5">PDF</text><text x="246" y="369" class="t">Payment</text><text x="246" y="386" class="t">summary</text>
+</g>
+<line x1="352" y1="240" x2="474" y2="240" class="ar" marker-end="url(#ah1)"/>
+<text x="412" y="222" text-anchor="middle" class="t b" font-size="13.5">Generate timeline</text>
+<text x="412" y="264" text-anchor="middle" class="m" font-size="12.5">12 model calls</text>
+<text x="412" y="282" text-anchor="middle" class="m" font-size="12.5">93 s, $0.06</text>
+<text x="500" y="40" class="t b" font-size="17">Timeline: 26 events</text>
+<text x="500" y="62" class="m" font-size="13">6 of the 26 shown; every event keeps its quotes</text>
+<line x1="600" y1="84" x2="600" y2="412" class="ln"/>
+<g font-size="13">
+<text x="586" y="105" text-anchor="end" class="t b">Jun 3</text><circle cx="600" cy="100" r="6" class="dotA"/><rect x="614" y="88" width="88" height="24" rx="12" class="chip"/><text x="658" y="104" text-anchor="middle" class="t" font-size="12">loss</text><text x="714" y="99" class="t">Parked Subaru struck at Lakeside Market</text><text x="714" y="117" class="m" font-size="11.5">quotes from 2 documents</text>
+<text x="586" y="163" text-anchor="end" class="t b">Jun 8</text><circle cx="600" cy="158" r="6" class="dotA"/><rect x="614" y="146" width="88" height="24" rx="12" class="chip"/><text x="658" y="162" text-anchor="middle" class="t" font-size="12">inspection</text><text x="714" y="157" class="t">Vehicle inspection completed</text><text x="714" y="175" class="m" font-size="11.5">quotes from 3 documents</text>
+<text x="586" y="221" text-anchor="end" class="t b">Jun 8</text><circle cx="600" cy="216" r="6" class="dotA"/><rect x="614" y="204" width="88" height="24" rx="12" class="chip"/><text x="658" y="220" text-anchor="middle" class="t" font-size="12">estimate</text><text x="714" y="215" class="t">Repair estimate of $4,286.70</text><text x="714" y="233" class="m" font-size="11.5">quote from the repair estimate</text>
+<text x="586" y="279" text-anchor="end" class="t b">Jun 11</text><circle cx="600" cy="274" r="6" class="dotA"/><rect x="614" y="262" width="88" height="24" rx="12" class="chip"/><text x="658" y="278" text-anchor="middle" class="t" font-size="12">decision</text><text x="714" y="273" class="t">Repairs authorized to begin</text><text x="714" y="291" class="m" font-size="11.5">quote from the repair estimate</text>
+<text x="586" y="337" text-anchor="end" class="t b">Jun 18</text><circle cx="600" cy="332" r="6" class="dotA"/><rect x="614" y="320" width="88" height="24" rx="12" class="chip"/><text x="658" y="336" text-anchor="middle" class="t" font-size="12">repair</text><text x="714" y="331" class="t">Repairs completed</text><text x="714" y="349" class="m" font-size="11.5">quotes from 2 documents</text>
+<text x="586" y="395" text-anchor="end" class="t b">Jun 20</text><circle cx="600" cy="390" r="6" class="dotA"/><rect x="614" y="378" width="88" height="24" rx="12" class="chip"/><text x="658" y="394" text-anchor="middle" class="t" font-size="12">payment</text><text x="714" y="389" class="t">$3,786.70 paid to Northside Collision</text><text x="714" y="407" class="m" font-size="11.5">quotes from 2 documents</text>
+</g>
+</svg>
+</figure>
+<div class="notes">
+<div class="note"><h3>What this shows</h3><p>The left side is the input: the 12 documents in one claim packet. They are in five file types, and one of them is a photo. The right side is the output: one timeline in date order. Each event has a date, a type, a short summary, and the exact quotes from the documents it came from.</p><p>The first paid run of this case made 12 model calls (one for each document), took 93 seconds and cost $0.06.</p></div>
+<div class="note for"><h3>For Srikar</h3><ul><li>Use this as the opening slide. It explains the project before any technical detail.</li><li>All six events come from the 2026-12-06 replay of Auto Claim 7. The answer key for this case lists every one of them, so the example is safe to show.</li><li>The $0.06 and 93 s come from the first paid run of this case, with OCR on. Later replays reuse the saved answers and cost $0.</li></ul></div>
+</div>
+</div></section>
+
+<!-- 2 -->
+<section id="one-event"><div class="band">
+<h2><span class="num">2</span>Every event can be traced back to the exact words in a document</h2>
+<p class="sub">The June 20 payment in Auto Claim 7, step by step.</p>
+<figure class="panel">
+<svg viewBox="0 0 1020 420" role="img" aria-label="The payment event is followed through five steps: the document, its text, the model's event, the check and merge with a second source, and the final timeline card with two quoted sources.">
+<defs><marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" class="arh"/></marker></defs>
+<g font-size="12.5">
+<rect x="10" y="40" width="165" height="240" rx="10" class="bx"/>
+<circle cx="32" cy="66" r="12" class="dotA"/><text x="32" y="71" text-anchor="middle" fill="#fff" class="b" font-size="13">1</text><text x="52" y="71" class="t b" font-size="14.5">The document</text>
+<text x="22" y="104" class="a s" font-size="11.5">12_Payment_Summary.pdf</text>
+<text x="22" y="132" class="t">“Repair payment:</text><text x="22" y="150" class="t">$3,786.70</text><text x="22" y="168" class="t">Deductible: $500.00</text><text x="22" y="186" class="t">Payment was issued to</text><text x="22" y="204" class="t">Northside Collision on</text><text x="22" y="222" class="t">June 20, 2026.”</text>
+<rect x="218" y="40" width="165" height="240" rx="10" class="bx"/>
+<circle cx="240" cy="66" r="12" class="dotA"/><text x="240" y="71" text-anchor="middle" fill="#fff" class="b" font-size="13">2</text><text x="260" y="71" class="t b" font-size="14.5">Read the text</text>
+<text x="230" y="104" class="m">Python, no AI</text>
+<text x="230" y="132" class="t">The PDF becomes</text><text x="230" y="150" class="t">plain text, page by</text><text x="230" y="168" class="t">page. The quote sits</text><text x="230" y="186" class="t">at characters</text><text x="230" y="204" class="t s">72 to 177 of page 1.</text>
+<rect x="426" y="40" width="165" height="240" rx="10" class="bx"/>
+<circle cx="448" cy="66" r="12" class="dotA"/><text x="448" y="71" text-anchor="middle" fill="#fff" class="b" font-size="13">3</text><text x="468" y="71" class="t b" font-size="14.5">Find the event</text>
+<text x="438" y="104" class="m">AI model (GPT-6.1 Sol)</text>
+<text x="438" y="132" class="t">type: payment</text><text x="438" y="150" class="t">date: 2026-06-20</text><text x="438" y="168" class="t">date: written out</text><text x="438" y="186" class="t">amounts: $3,786.70</text><text x="438" y="204" class="t">and $500.00</text><text x="438" y="222" class="t">plus its exact quote</text>
+<rect x="634" y="40" width="165" height="240" rx="10" class="bx"/>
+<circle cx="656" cy="66" r="12" class="dotA"/><text x="656" y="71" text-anchor="middle" fill="#fff" class="b" font-size="13">4</text><text x="676" y="71" class="t b" font-size="14.5">Check, merge</text>
+<text x="646" y="104" class="m">Python, no AI</text>
+<text x="646" y="132" class="t">Quote found word for</text><text x="646" y="150" class="t">word at 72 to 177.</text><text x="646" y="178" class="t">Same type and day as</text><text x="646" y="196" class="t">a line in another file,</text><text x="646" y="214" class="t">so the two become</text><text x="646" y="232" class="t">one event.</text>
+<rect x="842" y="40" width="168" height="240" rx="10" class="bxa"/>
+<circle cx="864" cy="66" r="12" class="dotA"/><text x="864" y="71" text-anchor="middle" fill="#fff" class="b" font-size="13">5</text><text x="884" y="71" class="t b" font-size="14.5">Timeline card</text>
+<text x="854" y="104" class="a s">Jun 20 · payment</text>
+<text x="854" y="132" class="t">$3,786.70 paid to</text><text x="854" y="150" class="t">Northside Collision,</text><text x="854" y="168" class="t">$500.00 deductible</text><text x="854" y="196" class="t">2 sources, each with</text><text x="854" y="214" class="t">its exact quote</text><text x="854" y="242" class="m">confidence 0.75</text>
+</g>
+<line x1="177" y1="160" x2="215" y2="160" class="ar" marker-end="url(#ah2)"/>
+<line x1="385" y1="160" x2="423" y2="160" class="ar" marker-end="url(#ah2)"/>
+<line x1="593" y1="160" x2="631" y2="160" class="ar" marker-end="url(#ah2)"/>
+<line x1="801" y1="160" x2="839" y2="160" class="ar" marker-end="url(#ah2)"/>
+<rect x="634" y="326" width="376" height="74" rx="10" class="cd"/>
+<text x="648" y="352" class="a s" font-size="12.5">06_Adjuster_Activity.csv</text>
+<text x="648" y="376" class="t" font-size="12.5">“Date: 06/20/2026 | Activity: Payment issued June 20, 2026.”</text>
+<line x1="716" y1="324" x2="716" y2="284" class="ar" marker-end="url(#ah2)"/>
+<text x="726" y="308" class="m" font-size="12">second source, same event</text>
+<text x="10" y="352" class="m" font-size="12.5">Only step 3 uses AI.</text>
+<text x="10" y="372" class="m" font-size="12.5">Every other step is plain Python,</text>
+<text x="10" y="392" class="m" font-size="12.5">so its result can be checked and repeated.</text>
+</svg>
+</figure>
+<div class="notes">
+<div class="note"><h3>What this shows</h3><p>One event is followed from the document to the timeline card. The AI model finds the event and copies its quote. The code then checks that the quote is in the document, word for word, at the stated position. If the model invents a quote, the check finds it and the event is flagged.</p><p>A second file (the adjuster's activity log) also records the same payment. The two are merged, so the card shows one event with two sources.</p></div>
+<div class="note for"><h3>For Srikar</h3><ul><li>Evidence you can check is the main thing AO asked for. Put this slide right after the opening one.</li><li>In the app, this is the Evidence tab. Clicking the event opens the payment summary with the quote highlighted. It makes a good live demo moment.</li><li>The second source shows why merging matters: without it, the timeline would show this payment twice.</li></ul></div>
+</div>
+</div></section>
+
+<!-- 3 -->
+<section id="levels"><div class="band">
+<h2><span class="num">3</span>Six difficulty levels, from dates written out to dates that are missing</h2>
+<p class="sub">Each card is a real line from that level's test data. F1 is from the 2026-12-06 replay.</p>
+<div class="panel">
+<div class="ladder">
+<div class="lv"><div class="ex"><q>Vehicle inspected: June 8, 2026</q><small>The date is written next to the event.</small></div><div class="step" style="--h:140px;--p:14%"><span class="k">Level 1</span><span class="n">Explicit</span><span class="f">77%</span><span class="c">F1 · 10 cases</span></div></div>
+<div class="lv"><div class="ex"><q>Inspection completed on January 15, 2026.</q><small>From an "Event referenced" line in the packet's CSV.</small></div><div class="step" style="--h:170px;--p:22%"><span class="k">Level 2</span><span class="n">Referenced</span><span class="f">98%</span><span class="c">F1 · 32 cases</span></div></div>
+<div class="lv warn"><div class="ex">Estimate written <q>two days ago</q><small>Count back from the document's date: Mar 24.</small></div><div class="step" style="--h:200px;--p:30%"><span class="k">Level 3</span><span class="n">Relative</span><span class="f">23%</span><span class="c">F1 · 27 cases<br>87% on repaired keys</span></div></div>
+<div class="lv"><div class="ex"><q>WO-001-B started 2026-01-18; add 3 calendar days</q><small>Link two documents: Jan 21.</small></div><div class="step" style="--h:230px;--p:38%"><span class="k">Level 4</span><span class="n">Cross-document</span><span class="f">88%</span><span class="c">F1 · 31 cases</span></div></div>
+<div class="lv"><div class="ex">Loss on Sep 7 in one document, Sep 8 in another<small>Keep both values and flag the conflict.</small></div><div class="step" style="--h:260px;--p:46%"><span class="k">Level 5</span><span class="n">Conflicting</span><span class="f">84%</span><span class="c">F1 · 3 cases</span></div></div>
+<div class="lv"><div class="ex"><q>Repairs to the car were completed.</q><small>No date anywhere: mark it undated.</small></div><div class="step" style="--h:290px;--p:54%"><span class="k">Level 6</span><span class="n">Incomplete</span><span class="f">80%</span><span class="c">F1 · 3 cases</span></div></div>
+</div>
+</div>
+<div class="notes">
+<div class="note"><h3>What this shows</h3><p>AO's test plan has six levels. Each step is harder for the model. At Level 1 the date is written next to the event. At Level 6 there is no date, and the correct answer is to say so. The cards are real lines from the test data: Auto Claim 7, Level 2 packet 1 (batch A), Level 3 packet 10, Level 4 packet 1, and our own Level 5 and 6 cases.</p><p>F1 combines two numbers: how many of the answer key's events we found (recall) and how many of our events are in the key (precision).</p></div>
+<div class="note for"><h3>For Srikar</h3><ul><li>Level 3's 23% is a problem with AO's answer key, not with the pipeline. Diagram 6 explains why. Say this before anyone asks.</li><li>We made the Level 5 and 6 cases ourselves (3 each) because AO hasn't sent its own. Present those scores as a first check only.</li><li>Level 1 scores lower than Level 2 because Mint's Level 1 keys leave out small events (tow, EMS, calls) that we list. Recall on Level 1 is 100%. The data team has to decide on this (#21).</li></ul></div>
+</div>
+</div></section>
+
+<!-- 4 -->
+<section id="progress"><div class="band">
+<h2><span class="num">4</span>Precision went up on five levels in a week, and recall did not drop</h2>
+<p class="sub">The same 106 cases, scored on 2026-11-29 (run <code>today</code>) and on 2026-12-06 (replay <code>replay_cc1a744</code>). The model and the prompt did not change; only our code did.</p>
+<div class="panel">
+<div class="db" id="db"></div>
+<div class="key"><span class="o">2026-11-29</span><span class="n">2026-12-06</span><span>Track: precision from 0% to 100%</span></div>
+</div>
+<div class="notes">
+<div class="note"><h3>What this shows</h3><p>Each row is one level. The grey dot is precision on 2026-11-29. The orange dot is precision on 2026-12-06. Precision is the share of our events that the answer key also lists, so a higher value means fewer extra or duplicate events.</p><p>Recall stayed the same or went up on every level, so the merges did not lose real events. The second run replayed the saved model answers. The improvement therefore comes only from the assembly code, and the replay cost $0.</p></div>
+<div class="note for"><h3>For Srikar</h3><ul><li>The improvements came from the merge rules in diagram 5 and the Level 5 contradiction check.</li><li>Be honest about one result. On Mint's 5 Level 1 claims, a single prompt with every document scored F1 89% (GPT-6.1 Sol) and 94% (Claude Opus 5.5). The pipeline scored 74% on 2026-11-29. Both found every key event. The pipeline loses only on extra events. Its advantages are checked quotes, a lower cost for each document, and cases too large for one prompt.</li><li>Prompt v4 is not in these numbers. On Level 4 it lowered F1 from 89% to 84%, because it drops "Photos cataloged" events that AO's keys list (#7, #22).</li></ul></div>
+</div>
+</div></section>
+
+<!-- 5 -->
+<section id="merging"><div class="band">
+<h2><span class="num">5</span>Three documents describe one inspection, and the timeline shows it once</h2>
+<p class="sub">Auto Claim 7, June 8: the model finds 32 events in the 12 documents. After merging, 26 are left.</p>
+<figure class="panel">
+<svg viewBox="0 0 1000 360" role="img" aria-label="Three documents each give an inspection event on June 8. They pass the merge checks and become one event with three sources.">
+<defs><marker id="ah5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" class="arh"/></marker></defs>
+<g font-size="12.5">
+<rect x="10" y="20" width="290" height="84" rx="10" class="cd"/><text x="24" y="46" class="a s">08_Repair_Estimate.pdf</text><text x="24" y="72" class="t">“Vehicle inspected: June 8, 2026”</text>
+<rect x="10" y="138" width="290" height="84" rx="10" class="cd"/><text x="24" y="164" class="a s">03_Insured_Text_Transcript.txt</text><text x="24" y="190" class="t">“The inspection was completed today,</text><text x="24" y="208" class="t">June 8, 2026.”</text>
+<rect x="10" y="256" width="290" height="84" rx="10" class="cd"/><text x="24" y="282" class="a s">06_Adjuster_Activity.csv</text><text x="24" y="308" class="t">“Vehicle inspection confirmed completed</text><text x="24" y="326" class="t">June 8, 2026.”</text>
+<rect x="340" y="40" width="172" height="44" rx="22" class="chip"/><text x="426" y="67" text-anchor="middle" class="t">inspection · Jun 8</text>
+<rect x="340" y="158" width="172" height="44" rx="22" class="chip"/><text x="426" y="185" text-anchor="middle" class="t">inspection · Jun 8</text>
+<rect x="340" y="276" width="172" height="44" rx="22" class="chip"/><text x="426" y="303" text-anchor="middle" class="t">inspection · Jun 8</text>
+<rect x="566" y="56" width="214" height="248" rx="10" class="bx"/>
+<text x="582" y="84" class="t b" font-size="14.5">Merge only if</text>
+<text x="582" y="114" class="t">✓ same event type</text><text x="582" y="140" class="t">✓ same day</text><text x="582" y="166" class="t">✓ different documents</text><text x="582" y="192" class="t">✓ amounts agree</text><text x="582" y="218" class="t">✓ no contradiction</text><text x="582" y="244" class="t">✓ a shared person,</text><text x="600" y="262" class="t">when both name one</text>
+<text x="582" y="290" class="m" font-size="12">If any check fails, keep both.</text>
+<rect x="822" y="112" width="170" height="136" rx="10" class="bxa"/>
+<text x="836" y="140" class="a b" font-size="14.5">1 event</text><text x="836" y="166" class="t">inspection · Jun 8</text><text x="836" y="190" class="t">3 sources, 3 quotes</text><text x="836" y="214" class="m" font-size="12">flag: merged duplicate</text>
+</g>
+<line x1="302" y1="62" x2="337" y2="62" class="ar" marker-end="url(#ah5)"/>
+<line x1="302" y1="180" x2="337" y2="180" class="ar" marker-end="url(#ah5)"/>
+<line x1="302" y1="298" x2="337" y2="298" class="ar" marker-end="url(#ah5)"/>
+<path d="M514 62 C540 62 540 120 563 120" class="ar" marker-end="url(#ah5)"/>
+<line x1="514" y1="180" x2="563" y2="180" class="ar" marker-end="url(#ah5)"/>
+<path d="M514 298 C540 298 540 240 563 240" class="ar" marker-end="url(#ah5)"/>
+<line x1="782" y1="180" x2="819" y2="180" class="ar" marker-end="url(#ah5)"/>
+<text x="426" y="22" text-anchor="middle" class="m" font-size="12">AI model, one call per document</text>
+<text x="673" y="40" text-anchor="middle" class="m" font-size="12">Python rules, no AI</text>
+</svg>
+</figure>
+<table class="stack">
+<thead><tr><th>Merge rule</th><th>What it joins</th><th class="r">Measured effect (precision)</th></tr></thead>
+<tbody>
+<tr><td>Reworded restatements</td><td>The same event in different words, from different documents</td><td class="r">Level 2: 66% → 86%</td></tr>
+<tr><td>Same-day loss</td><td>Loss events on the same day (a claim has one loss)</td><td class="r">Level 1: 53% → 57%</td></tr>
+<tr><td>Same-day milestones</td><td>Inspection, estimate, decision, repair or payment on the same day</td><td class="r">Level 1: 57% → 61%; Level 2: 86% → 96%</td></tr>
+<tr><td>Fold undated copies</td><td>An undated restatement joins its dated event</td><td class="r">Level 4: 77% → 83%</td></tr>
+<tr><td>Set aside filing notes</td><td>Template lines like "Documentation received and filed."</td><td class="r">Level 3 (repaired keys): 85% → 87%</td></tr>
+</tbody></table>
+<div class="notes">
+<div class="note"><h3>What this shows</h3><p>Claim packets repeat themselves. The estimate, the insured's texts and the adjuster's log all record the June 8 inspection. The model reads one document at a time, so it finds the inspection three times. Our rules join the three copies into one event and keep all three quotes, so nothing is lost.</p><p>The rules are strict. If the types, dates or amounts differ, or if a contradiction is flagged, the events stay separate.</p></div>
+<div class="note for"><h3>For Srikar</h3><ul><li>Recall stayed the same after every rule in the table, so no real event was lost. Each rule was measured on saved runs for $0 before it was kept.</li><li>Every merge is listed in <code>assembly_report.json</code>, so a reviewer can undo or check any of them.</li><li>Each row was measured when that rule was added, so you can't add the effects together.</li></ul></div>
+</div>
+</div></section>
+
+<!-- 6 -->
+<section id="level-3"><div class="band">
+<h2><span class="num">6</span>Level 3 scores low because AO's key puts every event on one date</h2>
+<p class="sub">Level 3 packet 10. Top: the dates in AO's answer key. Bottom: the dates rebuilt from AO's own "relative expression" and "anchor date" columns.</p>
+<figure class="panel">
+<svg viewBox="0 0 1000 310" role="img" aria-label="In AO's key, five events of Level 3 packet 10 all fall on March 27. Rebuilt from AO's own columns, they spread from March 15 to March 24.">
+<text x="20" y="60" class="t b" font-size="14">AO's key</text><text x="20" y="80" class="m" font-size="12.5">as delivered</text>
+<line x1="130" y1="120" x2="900" y2="120" class="ln"/>
+<g font-size="12.5">
+<circle cx="845" cy="106" r="7" class="dotD"/><text x="830" y="110" text-anchor="end" class="m">loss</text>
+<circle cx="845" cy="86" r="7" class="dotD"/><text x="830" y="90" text-anchor="end" class="m">other</text>
+<circle cx="845" cy="66" r="7" class="dotD"/><text x="830" y="70" text-anchor="end" class="m">repair</text>
+<circle cx="845" cy="46" r="7" class="dotD"/><text x="830" y="50" text-anchor="end" class="m">inspection</text>
+<circle cx="845" cy="26" r="7" class="dotD"/><text x="830" y="30" text-anchor="end" class="m">estimate</text>
+<text x="862" y="70" class="t s">all on Mar 27</text>
+</g>
+<g class="m" font-size="11.5" text-anchor="middle">
+<text x="130" y="140">Mar 14</text><text x="240" y="140">Mar 16</text><text x="350" y="140">Mar 18</text><text x="460" y="140">Mar 20</text><text x="570" y="140">Mar 22</text><text x="680" y="140">Mar 24</text><text x="790" y="140">Mar 26</text><text x="900" y="140">Mar 28</text>
+</g>
+<text x="20" y="216" class="t b" font-size="14">Repaired</text><text x="20" y="236" class="m" font-size="12.5">from AO's columns</text>
+<line x1="130" y1="250" x2="900" y2="250" class="ln"/>
+<g font-size="12.5" text-anchor="middle">
+<circle cx="185" cy="250" r="7" class="dotA"/><text x="185" y="230" class="t">loss</text>
+<circle cx="240" cy="250" r="7" class="dotA"/><text x="240" y="206" class="t">other</text><line x1="240" y1="212" x2="240" y2="240" class="ln" stroke-width="1"/>
+<circle cx="295" cy="250" r="7" class="dotA"/><text x="295" y="230" class="t">repair</text>
+<circle cx="515" cy="250" r="7" class="dotA"/><text x="515" y="230" class="t">inspection</text>
+<circle cx="680" cy="250" r="7" class="dotA"/><text x="680" y="230" class="t">estimate</text>
+</g>
+<g class="m" font-size="11.5" text-anchor="middle">
+<text x="130" y="272">Mar 14</text><text x="240" y="272">Mar 16</text><text x="350" y="272">Mar 18</text><text x="460" y="272">Mar 20</text><text x="570" y="272">Mar 22</text><text x="680" y="272">Mar 24</text><text x="790" y="272">Mar 26</text><text x="900" y="272">Mar 28</text>
+</g>
+</svg>
+</figure>
+<div class="stats">
+<div class="stat"><b>20% → 100%</b><span>recall, AO's keys → repaired keys</span></div>
+<div class="stat"><b>18% → 89%</b><span>precision (99% with filing notes set aside)</span></div>
+<div class="stat"><b>178 / 178</b><span>matched events with the exact date (repaired keys)</span></div>
+</div>
+<div class="notes">
+<div class="note"><h3>What this shows</h3><p>AO's Level 3 key gives every event in a packet the same date: the date of the last document. But AO's own columns in that key say "two days ago" or "one week ago" from a stated anchor date. When we use those columns, the five events in packet 10 spread out over ten days, as the story in the documents says.</p><p>Scored against the repaired keys, the pipeline finds all 178 Level 3 events with the correct date. The scores are pooled over the 25 AO Level 3 cases, run <code>today_b</code>, with OCR on (see <code>docs/LEVEL3_DATES.md</code>).</p></div>
+<div class="note for"><h3>For Srikar</h3><ul><li>We need AO to confirm that the relative columns are correct (#13). Until AO confirms, the repaired keys are our reading, not ground truth. <code>data/v1</code> still holds AO's original keys.</li><li>On the slide, show both numbers and say that the repair is waiting on AO. Don't present 100% as final.</li><li>When AO confirms, the repair is one $0 command, already written and tested.</li></ul></div>
+</div>
+</div></section>
+
+<!-- 7 -->
+<section id="team"><div class="band">
+<h2><span class="num">7</span>Who built what</h2>
+<p class="sub">Owners as listed in <code>docs/sub_goals.md</code> (v4.3) and the commit history.</p>
+<div class="team">
+<div class="pc"><h3>Srikar Chitturi</h3><p class="role">Team lead, frontend</p><ul><li>Streamlit UI (SG-8)</li><li>Reviews and merges pull requests into main</li><li>Contact with Auto-Owners</li></ul><div class="tags"><span class="tag">Frontend</span><span class="tag">Reporting</span></div></div>
+<div class="pc"><h3>Hitesh Tirumalasetti</h3><p class="role">Backend: timeline side</p><ul><li>Extraction, assembly and output (SG-2, SG-4, SG-6)</li><li>Evaluation and scoring (SG-7), case Q&amp;A (SG-14)</li><li>FastAPI backend, OCR, Docker, deployment script</li></ul><div class="tags"><span class="tag">Assembly &amp; verification</span><span class="tag">Evaluation</span><span class="tag">Platform</span></div></div>
+<div class="pc"><h3>Mehrshad Bagherebadian</h3><p class="role">Backend: retrieval side</p><ul><li>Ingestion (SG-1) and indexing (SG-3)</li><li>Verification (SG-5) and its review</li><li>Stack review</li></ul><div class="tags"><span class="tag">Assembly &amp; verification</span><span class="tag">Evaluation</span></div></div>
+<div class="pc"><h3>Mint Menakanit</h3><p class="role">Data and QA</p><ul><li>Hand-written answer keys: Level 1 and 5 test cases</li><li>Event-counting rules in prompt v4</li><li>Model comparison and Level 3 labels</li></ul><div class="tags"><span class="tag">Data &amp; QA</span><span class="tag">Case Q&amp;A key</span></div></div>
+<div class="pc"><h3>Yernar</h3><p class="role">Data and QA</p><ul><li>Synthetic data and ground truth (SG-9)</li><li>Testing and QA (SG-10)</li></ul><div class="tags"><span class="tag">Data &amp; QA</span><span class="tag">Case Q&amp;A key</span></div></div>
+<div class="pc"><h3>chocomatchaneedsyou</h3><p class="role">Extraction prompt</p><ul><li>Owns the extraction prompt</li></ul><div class="tags"><span class="tag">Data &amp; QA</span></div></div>
+</div>
+<div class="notes">
+<div class="note"><h3>What this shows</h3><p>The team split the work into a frontend, two backend halves and a data team. The two backend halves meet at one shared format, the document text defined in SG-0, so both could work in parallel from the first day. The data team wrote the answer keys that every score on this page is measured against.</p></div>
+<div class="note for"><h3>For Srikar</h3><ul><li>Please check the roles, especially Yernar's and the prompt owner's. I took them from <code>docs/sub_goals.md</code>. Put the prompt owner's real name in place of the GitHub handle.</li><li>Use it as the closing slide, or next to the thank-you slide.</li></ul></div>
+</div>
+</div></section>
+
+<footer class="band foot">Sources: <code>runs/output/level_1/replay_cc1a744/Auto Claim 7/</code>, <code>runs/eval/compare_today_vs_proto_mil.md</code>, <code>runs/eval/compare_replay_backend_vs_replay_cc1a744.md</code>, <code>docs/LEVEL3_DATES.md</code>, <code>docs/sub_goals.md</code>, <code>AGENTS.md</code>.</footer>
+
+<!-- 8 -->
+<section id="accuracy"><div class="band">
+<h2><span class="num">8</span>Accuracy, rule by rule, from 2026-11-29 to 2026-12-06</h2>
+<p class="sub">Precision on all 106 cases, drawn at the three moments a batch of rules landed. The model and the prompt never changed, so every step is our code. Recall is 100% on Levels 1-2 throughout and rises on Level 5 from 75% to 83%.</p>
+<div class="panel">
+<figure>
+<svg viewBox="0 0 900 470" role="img" aria-label="Precision by level at three dates: Level 1 57, 61, 63; Level 2 86, 96, 97; Level 3 20 to 23; Level 4 77 to 83; Level 5 75 to 86; Level 6 flat at 100; all cases 64 to 70.">
+<g class="gd"><line x1="90" y1="400" x2="706" y2="400"/><line x1="90" y1="310" x2="706" y2="310"/><line x1="90" y1="220" x2="706" y2="220"/><line x1="90" y1="130" x2="706" y2="130"/>
+<line x1="180" y1="40" x2="180" y2="400" stroke-dasharray="3 5"/><line x1="440" y1="40" x2="440" y2="400" stroke-dasharray="3 5"/><line x1="700" y1="40" x2="700" y2="400" stroke-dasharray="3 5"/></g>
+<g class="m" font-size="13" text-anchor="end"><text x="78" y="45">100%</text><text x="78" y="135">75%</text><text x="78" y="225">50%</text><text x="78" y="315">25%</text><text x="78" y="405">0%</text></g>
+<g class="m" font-size="12" text-anchor="start"><text x="450" y="191">61</text><text x="450" y="65">96</text></g>
+
+<g class="s1"><path class="st" d="M180 194.8H440V180.4H700V173.2"/><circle class="dot" cx="180" cy="194.8" r="4"/><circle class="dot" cx="440" cy="180.4" r="4"/><circle class="dot" cx="700" cy="173.2" r="4"/><text class="lab" x="714" y="173.2" dominant-baseline="middle">Level 1  57 → 63%</text></g>
+<g class="s2"><path class="st" d="M180 90.4H440V54.4H700V50.8"/><circle class="dot" cx="180" cy="90.4" r="4"/><circle class="dot" cx="440" cy="54.4" r="4"/><circle class="dot" cx="700" cy="50.8" r="4"/><text class="lab" x="714" y="59.8" dominant-baseline="middle">Level 2  86 → 97%</text></g>
+<g class="s3"><path class="st" d="M180 328H700V317.2"/><circle class="dot" cx="180" cy="328" r="4"/><circle class="dot" cx="700" cy="317.2" r="4"/><text class="lab" x="714" y="317.2" dominant-baseline="middle">Level 3  20 → 23%</text></g>
+<g class="s4"><path class="st" d="M180 122.8H700V101.2"/><circle class="dot" cx="180" cy="122.8" r="4"/><circle class="dot" cx="700" cy="101.2" r="4"/><text class="lab" x="714" y="112" dominant-baseline="middle">Level 4  77 → 83%</text></g>
+<g class="s5"><path class="st" d="M180 130H700V90.4"/><circle class="dot" cx="180" cy="130" r="4"/><circle class="dot" cx="700" cy="90.4" r="4"/><text class="lab" x="714" y="90.4" dominant-baseline="middle">Level 5  75 → 86%</text></g>
+<g class="s6"><path class="st" d="M180 40H700"/><circle class="dot" cx="180" cy="40" r="4"/><circle class="dot" cx="700" cy="40" r="4"/><text class="lab" x="714" y="31" dominant-baseline="middle">Level 6  100%</text></g>
+<g class="sall"><path class="st" d="M180 169.6L700 148"/><circle class="dot" cx="180" cy="169.6" r="4.5"/><circle class="dot" cx="700" cy="148" r="4.5"/><text class="lab" x="714" y="148" dominant-baseline="middle">All 106  64 → 70%</text></g>
+
+<g class="m" font-size="13" text-anchor="middle"><text x="180" y="425">2026-11-29</text><text x="180" y="443">before same-day merges</text>
+<text x="440" y="425">2026-11-29</text><text x="440" y="443">after them</text>
+<text x="700" y="425">2026-12-06</text><text x="700" y="443">after #60 #61 #65 #66</text></g>
+</svg>
+</figure>
+<table class="stack">
+<caption class="m" style="text-align:left;font-size:13px;padding-bottom:6px">Each row was measured when the rule landed; the rows for one level chain, rows across levels do not.</caption>
+<thead><tr><th>When</th><th>What changed</th><th>Level</th><th class="r">Precision</th><th class="r">Recall</th></tr></thead>
+<tbody>
+<tr><td>2026-11-29</td><td>Same-day loss events merged (<code>merge_same_day_losses</code>)</td><td>1</td><td class="r">53% → 57%</td><td class="r">100%</td></tr>
+<tr><td>2026-11-29</td><td>Same-day inspection / estimate / decision / repair / payment merged (<code>merge_same_day_milestones</code>)</td><td>1</td><td class="r">57% → 61%</td><td class="r">100%</td></tr>
+<tr><td>2026-11-29</td><td>the same rule</td><td>2</td><td class="r">86% → 96%</td><td class="r">100%</td></tr>
+<tr><td>2026-12-06</td><td>Restatements merged (<code>merge_same_day_restatements</code>, #60)</td><td>1</td><td class="r">61% → 63%</td><td class="r">100%</td></tr>
+<tr><td>2026-12-06</td><td>the same rule</td><td>2</td><td class="r">96% → 97%</td><td class="r">100%</td></tr>
+<tr><td>2026-12-06</td><td>Filing notes set aside (<code>boilerplate</code>, #61)</td><td>3</td><td class="r">21% → 23%</td><td class="r">24%</td></tr>
+<tr><td>2026-12-06</td><td>Undated restatements folded (<code>folding</code>, #66)</td><td>4</td><td class="r">77% → 83%</td><td class="r">95%</td></tr>
+<tr><td>2026-12-06</td><td>Loss words work as date anchors (#65)</td><td>5</td><td class="r">75% → 86%</td><td class="r">75% → 83%</td></tr>
+<tr><td>2026-12-08</td><td>Prompt v4, 18 cases, rejected: on Level 4 it lost recall 96% → 87%</td><td>1</td><td class="r">61% → 66%</td><td class="r">100%</td></tr>
+</tbody>
+</table>
+</div>
+<div class="notes">
+<div class="note"><h3>What this shows</h3><p>Each line is one level's precision, at the three moments the rules landed. A flat stretch means nothing was measured on that level at that moment; a step is a rule that was added there. Level 6 did not move.</p><p>The dashed line is the average over all 106 cases, measured only at the two ends (64% to 70%), so it is drawn straight. The 2026-12-06 figures come from a $0 replay of the saved model answers: no model call, no money, only our code changed.</p></div>
+<div class="note for"><h3>For Srikar</h3><ul><li>Do not add the steps together. Each row was measured on the run before it, so a level's steps chain, but Levels 3-5 were only re-measured on 12-06.</li><li>Level 3's 23% is AO's delivered key, not our pipeline (diagram 6). Against the repaired key Level 3 scores 100% recall and 99% precision. Say that before the question comes.</li><li>Prompt v4 is the row that went the wrong way on Level 4. It is why v4 is no longer the default.</li></ul></div>
+</div>
+</div></section>
+
+
+<script>
+{
+const rows=[
+ ["Level 1",57,63,"100%","100%",72,77],
+ ["Level 2",86,97,"100%","100%",92,98],
+ ["Level 3",20,23,"24%","24%",22,23],
+ ["Level 4",77,83,"95%","95%",85,88],
+ ["Level 5",75,86,"75%","83%",74,84],
+ ["Level 6",100,100,"71%","71%",80,80],
+ ["All 106",64,70,"78%","78%",69,73]
+];
+const head='<span class="h">Level</span><span class="h x">Precision</span><span class="h x v">Precision</span><span class="h x v">Recall</span><span class="h x v">F1</span>';
+const body=rows.map((r,i)=>{
+ const [l,p0,p1,r0,r1,f0,f1]=r, lo=Math.min(p0,p1), w=Math.abs(p1-p0), c=i===rows.length-1?' all':'';
+ return `<span class="lab${c}">${l}</span>`+
+ `<div class="trk${c}" role="img" aria-label="${l} precision ${p0}% then ${p1}%"><span class="seg" style="left:${lo}%;width:${w}%"></span><span class="d o" style="left:${p0}%"></span><span class="d n" style="left:${p1}%"></span></div>`+
+ `<span class="v${c}" data-l="Precision">${p0}% → <b>${p1}%</b></span><span class="v${c}" data-l="Recall">${r0} → ${r1}</span><span class="v${c}" data-l="F1">${f0}% → <b>${f1}%</b></span>`;
+}).join('');
+document.getElementById('db').innerHTML=head+body;
+}
+</script>
+</body>
+</html>

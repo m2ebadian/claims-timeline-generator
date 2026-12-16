@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-021,2026-05-30,Loss occurred: bus mirror collision,Referenced,01_First_Notice_of_Loss.pdf; 10_Recorded_Call_Summary.pdf,2026-06-08; 2026-06-02,Commercial Auto
+SYN-L2-021,2026-06-01,incident report filed,Referenced,02_Adjuster_Diary.jpg; 13_Field_Note.csv,2026-06-08; 2026-06-12,Commercial Auto
+SYN-L2-021,2026-06-04,third party contacted,Referenced,03_Insured_Email.docx; 07_Incident_Report.jpg,2026-06-06; 2026-06-09,Commercial Auto
+SYN-L2-021,2026-06-08,assessment completed,Referenced,04_Vendor_Work_Order.jpg; 11_Repair_Update.pdf; 12_Third_Party_Letter.txt; 13_Field_Note.csv,2026-06-09; 2026-06-12; 2026-06-18; 2026-06-12,Commercial Auto
+SYN-L2-021,2026-06-13,review concluded,Referenced,05_Inspection_Report.txt; 08_Contractor_Letter.docx,2026-06-16; 2026-06-19,Commercial Auto
+SYN-L2-021,2026-06-20,settlement paid,Referenced,06_Payment_Advice.csv; 09_Service_Invoice.csv,2026-06-25; 2026-06-30,Commercial Auto

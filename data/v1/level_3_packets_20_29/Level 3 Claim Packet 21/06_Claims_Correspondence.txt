@@ -1,0 +1,8 @@
+Claims Correspondence
+Claim: SYN-L3-021-2026 | Policy: Commercial Auto | Record date: May 29, 2026
+
+Loss type: Bus mirror strike. Reference: SYN-L3-021-2026. This is a synthetic claim record for evaluation.
+
+Activity record: Claim review occurred on May 29, 2026. The event was recorded at the time of occurrence.
+
+Follow-up routed to the claim file.

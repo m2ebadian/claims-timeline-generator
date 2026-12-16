@@ -1,0 +1,144 @@
+{
+  "case": "Auto Claim 5",
+  "claim_number": "SYN-AUTO-005",
+  "level": 1,
+  "events": [
+    {
+      "event_date": "2026-08-03",
+      "event_type": "loss",
+      "summary": "Insured found her CR-V stolen",
+      "source": [
+        "01_Theft_FNOL",
+        "02_Police_Theft_Report"
+      ],
+      "source_excerpt": "Date of Theft: August 3, 2026"
+    },
+    {
+      "event_date": "2026-08-03",
+      "event_type": "other",
+      "summary": "Theft reported to Columbus Police",
+      "source": [
+        "02_Police_Theft_Report",
+        "01_Theft_FNOL",
+        "03_Insured_Initial_Email"
+      ],
+      "source_excerpt": "Natalie Brooks reported her 2022 Honda CR-V stolen on August 3, 2026."
+    },
+    {
+      "event_date": "2026-08-04",
+      "event_type": "contact",
+      "summary": "Claim reported",
+      "source": [
+        "01_Theft_FNOL",
+        "03_Insured_Initial_Email"
+      ],
+      "source_excerpt": "Date Claim Reported: August 4, 2026"
+    },
+    {
+      "event_date": "2026-08-05",
+      "event_type": "contact",
+      "summary": "Adjuster spoke with insured",
+      "source": [
+        "04_Adjuster_Notes"
+      ],
+      "source_excerpt": "Spoke with insured on August 5, 2026."
+    },
+    {
+      "event_date": "2026-08-07",
+      "event_type": "other",
+      "summary": "Police recovered the vehicle",
+      "source": [
+        "05_Police_Recovery_Notice",
+        "04_Adjuster_Notes"
+      ],
+      "source_excerpt": "Columbus Police recovered the insured vehicle on August 7, 2026 at 6:25 AM."
+    },
+    {
+      "event_date": "2026-08-07",
+      "event_type": "contact",
+      "summary": "Recovery reported to insurer",
+      "source": [
+        "05_Police_Recovery_Notice",
+        "04_Adjuster_Notes"
+      ],
+      "source_excerpt": "The recovery was reported to the insurer on August 7, 2026."
+    },
+    {
+      "event_date": "2026-08-07",
+      "event_type": "other",
+      "summary": "Recovered vehicle towed to Capital Auto Repair",
+      "source": [
+        "06_Recovery_Tow_Receipt",
+        "05_Police_Recovery_Notice"
+      ],
+      "source_excerpt": "Towing service completed on August 7, 2026."
+    },
+    {
+      "event_date": "2026-08-10",
+      "event_type": "inspection",
+      "summary": "Vehicle inspected; theft damage documented",
+      "source": [
+        "04_Adjuster_Notes",
+        "08_Theft_Damage_Estimate",
+        "07_Recovery_Condition_Photos"
+      ],
+      "source_excerpt": "Vehicle inspection completed on August 10, 2026."
+    },
+    {
+      "event_date": "2026-08-11",
+      "event_type": "estimate",
+      "summary": "Theft damage estimate of $3,172.15 prepared",
+      "source": [
+        "08_Theft_Damage_Estimate",
+        "09_Insured_Recovery_Email"
+      ],
+      "source_excerpt": "Repair estimate prepared on August 11, 2026."
+    },
+    {
+      "event_date": "2026-08-12",
+      "event_type": "decision",
+      "summary": "Insured authorized shop to begin repairs",
+      "source": [
+        "09_Insured_Recovery_Email"
+      ],
+      "source_excerpt": "I authorized the shop to begin repairs on August 12, 2026."
+    },
+    {
+      "event_date": "2026-08-13",
+      "event_type": "repair",
+      "summary": "Repairs began",
+      "source": [
+        "10_Repair_Completion_Invoice"
+      ],
+      "source_excerpt": "Repairs Began: August 13, 2026"
+    },
+    {
+      "event_date": "2026-08-17",
+      "event_type": "repair",
+      "summary": "Repairs completed",
+      "source": [
+        "10_Repair_Completion_Invoice"
+      ],
+      "source_excerpt": "Repairs Completed: August 17, 2026"
+    },
+    {
+      "event_date": "2026-08-18",
+      "event_type": "payment",
+      "summary": "Repair payment of $2,672.15 issued to shop",
+      "source": [
+        "11_Claim_Payment_Letter",
+        "04_Adjuster_Notes"
+      ],
+      "source_excerpt": "A repair payment of $2,672.15 was issued on August 18, 2026."
+    },
+    {
+      "event_date": "2026-08-18",
+      "event_type": "contact",
+      "summary": "Insured notified of payment",
+      "source": [
+        "11_Claim_Payment_Letter"
+      ],
+      "source_excerpt": "The insured was notified of the payment on August 18, 2026."
+    }
+  ]
+}

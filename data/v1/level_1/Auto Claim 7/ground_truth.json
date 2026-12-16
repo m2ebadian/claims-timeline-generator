@@ -1,0 +1,385 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-9ee5e906233f51fdbf1ad7d3d12ae273",
+  "level": 1,
+  "line_of_business": "Personal Auto",
+  "claim_id": "SYN-AUTO-007",
+  "origin": "reference/test_data/level_1/answer_keys/auto_claims/auto_claim_07.json (hand-written by Mint Menakanit; converted by eval/import_mint_keys.py)",
+  "events": [
+    {
+      "event_id": "auto_claim_7-01",
+      "event_date": "2026-06-03",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Parked Subaru hit by a pickup that drove off",
+      "source": "art-341efa178f9359149cd09ff89efe5e85",
+      "artifact_date": null,
+      "source_excerpt": "on June 3, 2026 at approximately 6:40 PM, the vehicle was struck while parked",
+      "evidence": [
+        {
+          "artifact_id": "art-341efa178f9359149cd09ff89efe5e85",
+          "artifact_date": null,
+          "excerpt": "on June 3, 2026 at approximately 6:40 PM, the vehicle was struck while parked"
+        },
+        {
+          "artifact_id": "art-6616e3d20e545411be9fb161d52116c7",
+          "artifact_date": null,
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-226a365d1e345a01ab971367565ed1c9",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_7-02",
+      "event_date": "2026-06-03",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Claim reported",
+      "source": "art-341efa178f9359149cd09ff89efe5e85",
+      "artifact_date": null,
+      "source_excerpt": "The claim was reported on June 3, 2026 at 8:12 PM.",
+      "evidence": [
+        {
+          "artifact_id": "art-341efa178f9359149cd09ff89efe5e85",
+          "artifact_date": null,
+          "excerpt": "The claim was reported on June 3, 2026 at 8:12 PM."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_7-03",
+      "event_date": "2026-06-03",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Police responded to Lakeside Market",
+      "source": "art-59955f8351285bed8e80321936228b3e",
+      "artifact_date": null,
+      "source_excerpt": "On June 3, 2026 at 7:05 PM, Officer Lena Ortiz responded to Lakeside Market",
+      "evidence": [
+        {
+          "artifact_id": "art-59955f8351285bed8e80321936228b3e",
+          "artifact_date": null,
+          "excerpt": "On June 3, 2026 at 7:05 PM, Officer Lena Ortiz responded to Lakeside Market"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_7-04",
+      "event_date": "2026-06-04",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Adjuster's first contact with insured",
+      "source": "art-ad30feeda2e35f5e96cefcc27094a027",
+      "artifact_date": null,
+      "source_excerpt": "Initial contact completed with insured.",
+      "evidence": [
+        {
+          "artifact_id": "art-ad30feeda2e35f5e96cefcc27094a027",
+          "artifact_date": null,
+          "excerpt": "Initial contact completed with insured."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_7-05",
+      "event_date": "2026-06-04",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Witness gave statement",
+      "source": "art-6616e3d20e545411be9fb161d52116c7",
+      "artifact_date": null,
+      "source_excerpt": "Statement obtained: June 4, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-6616e3d20e545411be9fb161d52116c7",
+          "artifact_date": null,
+          "excerpt": "Statement obtained: June 4, 2026"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_7-06",
+      "event_date": "2026-06-05",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Police reviewed video and found a partial plate",
+      "source": "art-528840c61c1d53fba35d40fb58c6aa80",
+      "artifact_date": null,
+      "source_excerpt": "Police reviewed preserved surveillance footage on June 5, 2026 and identified a partial license plate.",
+      "evidence": [
+        {
+          "artifact_id": "art-528840c61c1d53fba35d40fb58c6aa80",
+          "artifact_date": null,
+          "excerpt": "Police reviewed preserved surveillance footage on June 5, 2026 and identified a partial license plate."
+        },
+        {
+          "artifact_id": "art-ad30feeda2e35f5e96cefcc27094a027",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_7-07",
+      "event_date": "2026-06-08",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "Vehicle inspected at Northside Collision",
+      "source": "art-e4819b7585bb56fea1cbe355fc15de27",
+      "artifact_date": null,
+      "source_excerpt": "Vehicle inspected: June 8, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-e4819b7585bb56fea1cbe355fc15de27",
+          "artifact_date": null,
+          "excerpt": "Vehicle inspected: June 8, 2026"
+        },
+        {
+          "artifact_id": "art-ac967dc9dc0a59d388307fc4ec0fdc05",
+          "artifact_date": null,
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-ad30feeda2e35f5e96cefcc27094a027",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_7-08",
+      "event_date": "2026-06-08",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "Repair estimate of $4,286.70 prepared",
+      "source": "art-e4819b7585bb56fea1cbe355fc15de27",
+      "artifact_date": null,
+      "source_excerpt": "Estimate prepared: June 8, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-e4819b7585bb56fea1cbe355fc15de27",
+          "artifact_date": null,
+          "excerpt": "Estimate prepared: June 8, 2026"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_7-09",
+      "event_date": "2026-06-10",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Police identified other vehicle and driver",
+      "source": "art-528840c61c1d53fba35d40fb58c6aa80",
+      "artifact_date": null,
+      "source_excerpt": "On June 10, 2026, investigators identified the other vehicle as a 2020 Ford F-150 and identified its driver.",
+      "evidence": [
+        {
+          "artifact_id": "art-528840c61c1d53fba35d40fb58c6aa80",
+          "artifact_date": null,
+          "excerpt": "On June 10, 2026, investigators identified the other vehicle as a 2020 Ford F-150 and identified its driver."
+        },
+        {
+          "artifact_id": "art-ad30feeda2e35f5e96cefcc27094a027",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_7-10",
+      "event_date": "2026-06-11",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Repairs authorized to begin",
+      "source": "art-e4819b7585bb56fea1cbe355fc15de27",
+      "artifact_date": null,
+      "source_excerpt": "Repairs authorized to begin June 11, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-e4819b7585bb56fea1cbe355fc15de27",
+          "artifact_date": null,
+          "excerpt": "Repairs authorized to begin June 11, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_7-11",
+      "event_date": "2026-06-11",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Other driver's insurer opened liability investigation",
+      "source": "art-94acf7caca0e5b4cba232e38ea04cd81",
+      "artifact_date": null,
+      "source_excerpt": "Prairie Mutual confirmed that its liability investigation was opened on June 11, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-94acf7caca0e5b4cba232e38ea04cd81",
+          "artifact_date": null,
+          "excerpt": "Prairie Mutual confirmed that its liability investigation was opened on June 11, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_7-12",
+      "event_date": "2026-06-12",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Subrogation referral opened",
+      "source": "art-2322bba71ad75f24b0433d2a27c3e32e",
+      "artifact_date": null,
+      "source_excerpt": "The subrogation referral was opened on June 12, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-2322bba71ad75f24b0433d2a27c3e32e",
+          "artifact_date": null,
+          "excerpt": "The subrogation referral was opened on June 12, 2026"
+        },
+        {
+          "artifact_id": "art-ad30feeda2e35f5e96cefcc27094a027",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_7-13",
+      "event_date": "2026-06-18",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Repairs completed",
+      "source": "art-3527284465235875ad5cb6894e632f14",
+      "artifact_date": null,
+      "source_excerpt": "Repairs were completed on June 18, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-3527284465235875ad5cb6894e632f14",
+          "artifact_date": null,
+          "excerpt": "Repairs were completed on June 18, 2026."
+        },
+        {
+          "artifact_id": "art-ad30feeda2e35f5e96cefcc27094a027",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_7-14",
+      "event_date": "2026-06-19",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Insured picked up repaired vehicle",
+      "source": "art-3527284465235875ad5cb6894e632f14",
+      "artifact_date": null,
+      "source_excerpt": "Jordan Mercer picked up the repaired vehicle on June 19, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-3527284465235875ad5cb6894e632f14",
+          "artifact_date": null,
+          "excerpt": "Jordan Mercer picked up the repaired vehicle on June 19, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_7-15",
+      "event_date": "2026-06-20",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "Repair payment of $3,786.70 issued to shop",
+      "source": "art-d5aaeac4cc425048bc307b7bb0de623d",
+      "artifact_date": null,
+      "source_excerpt": "Payment was issued to Northside Collision on June 20, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-d5aaeac4cc425048bc307b7bb0de623d",
+          "artifact_date": null,
+          "excerpt": "Payment was issued to Northside Collision on June 20, 2026."
+        },
+        {
+          "artifact_id": "art-ad30feeda2e35f5e96cefcc27094a027",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    }
+  ]
+}

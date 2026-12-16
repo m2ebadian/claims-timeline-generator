@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-9ebaf0f7f1915579b864de6c6b8c0594",
+  "level": 2,
+  "line_of_business": "Commercial Auto",
+  "claim_id": "SYN-L2-027",
+  "origin": "reference/test_data/level_2/Packet E/Ground Truth/Level 2 Claim Packet 27 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-07-11",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Loss occurred: construction pickup collision",
+      "source": "art-eb1f1dd33db25a9c8b2655a1c487508f",
+      "artifact_date": "2026-07-17",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-eb1f1dd33db25a9c8b2655a1c487508f",
+          "artifact_date": "2026-07-17",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-2370f15d83d35ee3aa25b4a475eaf1b6",
+          "artifact_date": "2026-07-15",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-526f431924b35287826a7d45dd79a559",
+          "artifact_date": "2026-07-14",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-698149de4a5b50b0a1f7a9c489712f9b",
+          "artifact_date": "2026-07-19",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-07-13",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "incident report filed",
+      "source": "art-40729e8dbeba5b08ae7bc097de6d578f",
+      "artifact_date": "2026-07-24",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-40729e8dbeba5b08ae7bc097de6d578f",
+          "artifact_date": "2026-07-24",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-07-16",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "third party contacted",
+      "source": "art-1181e4dafbf8592ab96c35256e56405b",
+      "artifact_date": "2026-07-27",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-1181e4dafbf8592ab96c35256e56405b",
+          "artifact_date": "2026-07-27",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-fe875463df21510f8bc2146eb48af188",
+          "artifact_date": "2026-07-24",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-f30268debc1f59c9b719e719cd448014",
+          "artifact_date": "2026-07-23",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-1131895bd9cf5ae3a3c7da767f74b23e",
+          "artifact_date": "2026-07-21",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-07-20",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "assessment completed",
+      "source": "art-e20c3630680f528c93c0fd28a7067f61",
+      "artifact_date": "2026-07-21",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-e20c3630680f528c93c0fd28a7067f61",
+          "artifact_date": "2026-07-21",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-c90694d67a3955bb99de4cc171181fb1",
+          "artifact_date": "2026-07-28",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-07-25",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "review concluded",
+      "source": "art-9f7d2ee280635bcb9394f774e731ef87",
+      "artifact_date": "2026-07-29",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-9f7d2ee280635bcb9394f774e731ef87",
+          "artifact_date": "2026-07-29",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-9db6cb89de255559a48f689c588ac243",
+          "artifact_date": "2026-07-27",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-08-01",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "settlement paid",
+      "source": "art-b66f95449cef51d59609d0ebd632346b",
+      "artifact_date": "2026-08-13",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-b66f95449cef51d59609d0ebd632346b",
+          "artifact_date": "2026-08-13",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-eedf1f5107a45ae68cc075f9bcf6d8de",
+          "artifact_date": "2026-08-08",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

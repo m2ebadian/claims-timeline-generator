@@ -1,0 +1,8 @@
+Claim: SYN-L4-018
+Policy line: BOP
+Loss description: office break-in
+Record date: June 9, 2026
+
+RE: WO-018-B
+Work for WO-018-B was completed 4 calendar days after the start date recorded on the work order.
+The completion message does not separately list the completion date.

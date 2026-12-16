@@ -1,0 +1,6 @@
+Claim: SYN-L4-030
+Policy line: Commercial Property / TPP
+Loss description: inventory damage from burst pipe
+Record date: September 10, 2026
+
+On September 10, 2026, adjuster reviewed coverage and vendor documentation.

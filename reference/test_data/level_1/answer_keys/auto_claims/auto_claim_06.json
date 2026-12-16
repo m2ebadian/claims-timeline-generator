@@ -1,0 +1,127 @@
+{
+  "case": "Auto Claim 6",
+  "claim_number": "SYN-AUTO-006",
+  "level": 1,
+  "events": [
+    {
+      "event_date": "2026-05-06",
+      "event_type": "loss",
+      "summary": "Hail damaged windshield and roof while parked",
+      "source": [
+        "01_FNOL",
+        "02_Weather_Verification"
+      ],
+      "source_excerpt": "on May 6, 2026 at 4:35 PM, the vehicle was parked at 8800 Westfield Road"
+    },
+    {
+      "event_date": "2026-05-07",
+      "event_type": "contact",
+      "summary": "Claim reported",
+      "source": [
+        "01_FNOL"
+      ],
+      "source_excerpt": "The claim was reported on May 7, 2026 at 8:12 AM."
+    },
+    {
+      "event_date": "2026-05-07",
+      "event_type": "contact",
+      "summary": "Insured uploaded damage photos",
+      "source": [
+        "03_Insured_Text_Transcript"
+      ],
+      "source_excerpt": "I uploaded pictures of the windshield and roof damage today, May 7, 2026."
+    },
+    {
+      "event_date": "2026-05-07",
+      "event_type": "decision",
+      "summary": "Coverage verified",
+      "source": [
+        "06_Adjuster_Notes"
+      ],
+      "source_excerpt": "Coverage verified and weather report requested."
+    },
+    {
+      "event_date": "2026-05-08",
+      "event_type": "repair",
+      "summary": "Windshield replaced and camera calibrated",
+      "source": [
+        "04_Mobile_Glass_Work_Order"
+      ],
+      "source_excerpt": "Windshield replacement May 8, 2026"
+    },
+    {
+      "event_date": "2026-05-11",
+      "event_type": "inspection",
+      "summary": "Dent repair shop inspected hail dents",
+      "source": [
+        "05_PDR_Estimate"
+      ],
+      "source_excerpt": "Inspection date: May 11, 2026"
+    },
+    {
+      "event_date": "2026-05-11",
+      "event_type": "estimate",
+      "summary": "Dent repair estimate of $1,486.00 prepared",
+      "source": [
+        "05_PDR_Estimate"
+      ],
+      "source_excerpt": "Estimate prepared May 11, 2026."
+    },
+    {
+      "event_date": "2026-05-12",
+      "event_type": "decision",
+      "summary": "Dent repair estimate approved",
+      "source": [
+        "06_Adjuster_Notes"
+      ],
+      "source_excerpt": "PDR estimate reviewed and approved on May 12, 2026."
+    },
+    {
+      "event_date": "2026-05-14",
+      "event_type": "repair",
+      "summary": "Hood and roof dent repairs completed",
+      "source": [
+        "07_Final_Repair_and_Payment",
+        "06_Adjuster_Notes"
+      ],
+      "source_excerpt": "Northside Paintless Dent Repair completed hood and roof repairs on May 14, 2026."
+    },
+    {
+      "event_date": "2026-05-14",
+      "event_type": "other",
+      "summary": "Vehicle returned to insured",
+      "source": [
+        "07_Final_Repair_and_Payment"
+      ],
+      "source_excerpt": "Vehicle returned May 14, 2026"
+    },
+    {
+      "event_date": "2026-05-15",
+      "event_type": "payment",
+      "summary": "Dent repair payment of $1,486.00 issued",
+      "source": [
+        "07_Final_Repair_and_Payment",
+        "06_Adjuster_Notes"
+      ],
+      "source_excerpt": "The insurer issued payment of $1,486.00 for paintless dent repair on May 15, 2026."
+    },
+    {
+      "event_date": "2026-05-15",
+      "event_type": "payment",
+      "summary": "Glass invoice of $684.20 paid to ClearView",
+      "source": [
+        "07_Final_Repair_and_Payment"
+      ],
+      "source_excerpt": "was paid directly to ClearView Mobile Glass on May 15, 2026."
+    },
+    {
+      "event_date": "2026-05-15",
+      "event_type": "decision",
+      "summary": "Claim closed",
+      "source": [
+        "07_Final_Repair_and_Payment"
+      ],
+      "source_excerpt": "Claim status was changed to closed on May 15, 2026."
+    }
+  ]
+}

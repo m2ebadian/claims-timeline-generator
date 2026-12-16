@@ -1,0 +1,8 @@
+Recorded Call Summary
+
+Claim: SYN-L2-007
+Policy line: Personal Auto
+Loss category: parking lot sideswipe
+Document date: March 16, 2026
+Event referenced: Payment issued on March 14, 2026. 
+Additional file history: claim reported on February 23, 2026.

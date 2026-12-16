@@ -1,0 +1,7 @@
+Payment Advice
+
+Claim: SYN-L2-008
+Policy line: Homeowners
+Loss category: fallen tree on garage
+Document date: March 31, 2026
+Event referenced: Payment issued on March 21, 2026. 

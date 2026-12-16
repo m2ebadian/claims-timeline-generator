@@ -1,0 +1,99 @@
+{
+  "case": "Auto Claim 9",
+  "claim_number": "AC9-20817",
+  "level": 1,
+  "events": [
+    {
+      "event_date": "2026-09-02",
+      "event_type": "loss",
+      "summary": "Insured backed into a light pole",
+      "source": [
+        "01_Online_Claim_Submission",
+        "02_Insured_Photo_Notes"
+      ],
+      "source_excerpt": "Loss date: September 2, 2026."
+    },
+    {
+      "event_date": "2026-09-03",
+      "event_type": "contact",
+      "summary": "Claim reported online",
+      "source": [
+        "01_Online_Claim_Submission"
+      ],
+      "source_excerpt": "Reported online: September 3, 2026."
+    },
+    {
+      "event_date": "2026-09-05",
+      "event_type": "inspection",
+      "summary": "Body shop inspected vehicle",
+      "source": [
+        "03_Body_Shop_Estimate"
+      ],
+      "source_excerpt": "Inspection performed: September 5, 2026."
+    },
+    {
+      "event_date": "2026-09-05",
+      "event_type": "estimate",
+      "summary": "Estimate of $1,486.72 prepared",
+      "source": [
+        "03_Body_Shop_Estimate",
+        "04_Adjuster_Note"
+      ],
+      "source_excerpt": "Estimate prepared: September 5, 2026."
+    },
+    {
+      "event_date": "2026-09-06",
+      "event_type": "decision",
+      "summary": "Coverage confirmed",
+      "source": [
+        "04_Adjuster_Note"
+      ],
+      "source_excerpt": "Coverage confirmed on September 6, 2026."
+    },
+    {
+      "event_date": "2026-09-06",
+      "event_type": "decision",
+      "summary": "Repair authorization sent to shop",
+      "source": [
+        "04_Adjuster_Note"
+      ],
+      "source_excerpt": "Repair authorization sent to shop on September 6, 2026."
+    },
+    {
+      "event_date": "2026-09-12",
+      "event_type": "other",
+      "summary": "Vehicle dropped off at shop",
+      "source": [
+        "05_Repair_Invoice"
+      ],
+      "source_excerpt": "Vehicle dropped off: September 12, 2026."
+    },
+    {
+      "event_date": "2026-09-13",
+      "event_type": "repair",
+      "summary": "Repairs completed",
+      "source": [
+        "05_Repair_Invoice"
+      ],
+      "source_excerpt": "Repairs completed: September 13, 2026."
+    },
+    {
+      "event_date": "2026-09-13",
+      "event_type": "other",
+      "summary": "Insured picked up vehicle",
+      "source": [
+        "05_Repair_Invoice"
+      ],
+      "source_excerpt": "Customer picked up vehicle on September 13, 2026."
+    },
+    {
+      "event_date": "2026-09-14",
+      "event_type": "payment",
+      "summary": "Payment of $986.72 issued to shop",
+      "source": [
+        "06_Payment_Notice"
+      ],
+      "source_excerpt": "Payment of $986.72 was issued to the repair facility on September 14, 2026"
+    }
+  ]
+}

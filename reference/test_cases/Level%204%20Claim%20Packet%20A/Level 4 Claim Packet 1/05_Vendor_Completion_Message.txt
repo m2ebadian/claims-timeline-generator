@@ -1,0 +1,8 @@
+Claim: SYN-L4-001
+Policy line: Personal Auto
+Loss description: rear-end collision with rental
+Record date: January 23, 2026
+
+RE: WO-001-B
+Work for WO-001-B was completed 3 calendar days after the start date recorded on the work order.
+The completion message does not separately list the completion date.

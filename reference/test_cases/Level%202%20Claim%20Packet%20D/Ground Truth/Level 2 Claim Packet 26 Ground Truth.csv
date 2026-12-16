@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-026,2026-07-04,Loss occurred: chimney fire,Referenced,01_First_Notice_of_Loss.jpg; 07_Incident_Report.docx,2026-07-12; 2026-07-25,Homeowners
+SYN-L2-026,2026-07-06,emergency service completed,Referenced,02_Adjuster_Diary.pdf,2026-07-13,Homeowners
+SYN-L2-026,2026-07-09,adjuster inspected,Referenced,03_Insured_Email.csv; 08_Contractor_Letter.txt,2026-07-18; 2026-07-11,Homeowners
+SYN-L2-026,2026-07-13,estimate received,Referenced,04_Vendor_Work_Order.csv,2026-07-25,Homeowners
+SYN-L2-026,2026-07-18,restoration completed,Referenced,05_Inspection_Report.txt; 07_Incident_Report.docx,2026-07-24; 2026-07-25,Homeowners
+SYN-L2-026,2026-07-25,payment issued,Referenced,06_Payment_Advice.jpg,2026-07-31,Homeowners

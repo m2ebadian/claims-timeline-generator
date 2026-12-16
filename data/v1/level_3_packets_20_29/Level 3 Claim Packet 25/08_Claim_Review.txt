@@ -1,0 +1,8 @@
+Claim Review
+Claim: SYN-L3-025-2026 | Policy: Personal Auto | Record date: June 30, 2026
+
+Loss type: Hail and windshield. Reference: SYN-L3-025-2026. This is a synthetic claim record for evaluation.
+
+Activity record: Payment issued occurred on June 30, 2026. The event was recorded at the time of occurrence.
+
+Supporting information was received from the relevant party.

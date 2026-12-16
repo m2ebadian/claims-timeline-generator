@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-019,2026-05-16,Loss occurred: vehicle theft recovery,Referenced,01_First_Notice_of_Loss.csv,2026-05-24,Personal Auto
+SYN-L2-019,2026-05-18,claim reported,Referenced,02_Adjuster_Diary.txt; 07_Incident_Report.csv,2026-05-24; 2026-06-07,Personal Auto
+SYN-L2-019,2026-05-21,inspection completed,Referenced,03_Insured_Email.csv; 08_Contractor_Letter.txt,2026-05-26; 2026-05-28,Personal Auto
+SYN-L2-019,2026-05-25,estimate prepared,Referenced,04_Vendor_Work_Order.csv; 09_Service_Invoice.csv,2026-06-02; 2026-06-04,Personal Auto
+SYN-L2-019,2026-05-30,repairs authorized,Referenced,05_Inspection_Report.csv,2026-05-31,Personal Auto
+SYN-L2-019,2026-06-06,payment issued,Referenced,06_Payment_Advice.docx; 07_Incident_Report.csv,2026-06-15; 2026-06-07,Personal Auto

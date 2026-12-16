@@ -1,0 +1,109 @@
+{
+  "case": "L3_packet_18",
+  "claim_id": "SYN-L3-018-2026",
+  "level": 3,
+  "line": "Commercial Property / TPP",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 18 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-05-19",
+      "event_type": "loss",
+      "summary": "hailstorm damage",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-03",
+      "ao_event_label": "hailstorm damage"
+    },
+    {
+      "event_date": "2026-05-19",
+      "event_type": "other",
+      "summary": "roof photos",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-13",
+      "ao_event_label": "roof photos",
+      "date_text": "ten days ago"
+    },
+    {
+      "event_date": "2026-05-19",
+      "event_type": "repair",
+      "summary": "emergency covering",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-06",
+      "ao_event_label": "emergency covering",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-05-19",
+      "event_type": "inspection",
+      "summary": "roofer survey",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-09",
+      "ao_event_label": "roofer survey"
+    },
+    {
+      "event_date": "2026-05-19",
+      "event_type": "inspection",
+      "summary": "adjuster inspection",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-12",
+      "ao_event_label": "adjuster inspection",
+      "date_text": "four days ago"
+    },
+    {
+      "event_date": "2026-05-19",
+      "event_type": "decision",
+      "summary": "roof scope approval",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-05-11",
+      "ao_event_label": "roof scope approval"
+    },
+    {
+      "event_date": "2026-05-19",
+      "event_type": "repair",
+      "summary": "roof work completed",
+      "source": [
+        "07_Contractor_Status"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-19",
+      "ao_event_label": "roof work completed",
+      "date_text": "five days ago"
+    },
+    {
+      "event_date": "2026-05-19",
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": [
+        "08_Claim_Review"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-05-19",
+      "ao_event_label": "payment issued"
+    }
+  ]
+}

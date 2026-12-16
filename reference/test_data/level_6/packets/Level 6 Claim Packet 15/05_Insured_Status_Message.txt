@@ -1,0 +1,74 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 8 0 R /MediaBox [ 0 0 612 792 ] /Parent 7 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+>>
+endobj
+6 0 obj
+<<
+/Author (\(anonymous\)) /CreationDate (D:20261103133126+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261103133126+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (\(anonymous\)) /Trapped /False
+>>
+endobj
+7 0 obj
+<<
+/Count 1 /Kids [ 4 0 R ] /Type /Pages
+>>
+endobj
+8 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 465
+>>
+stream
+Gat=fbAP0N&4Q>@`EgoL7i[[W\t_Mp,bU3O7@0;p1am@ZFr("(m=\MTK;)7HZK0EWS28_-39H=nAf5P0U]3SE>f9hXYNI'8?l$53/TT//I1/\\P"j.L@rg0VA`UIeWQ@gMf@6-m7^bg6^5CK[ZRMVn*3US<B2LL7SD>=E,JLRA=*&h"*7&)C7>$\$n2caA/BO&B$i[G!H]lf&KB-5h\R>?<UtRiP]JcMY<Hf$s*TB$R"N/X;jHhu'fEl79lI8CsAR)NoVAL+1DaXj0s+[C;UQ7gA6Lmjq@%#1Y'mQH#Xr?iEHSp8@ZQeE6^S/5&qi[Q/KH7R_)`3]__b3)LH@K&41TW?J5Dok0Wh:BV_/c4udsM8r_*O>YG/?B*AmZt2-+:>eL!ip:$H9gkdVG'nrZt^f]ioRhCA7C'E2=5Q/,`QnV>X33%lBD&DMi5#o(%tpa[S?V*)q)pI0)HDnX9~>endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000514 00000 n 
+0000000582 00000 n 
+0000000862 00000 n 
+0000000921 00000 n 
+trailer
+<<
+/ID 
+[<d1ffbc1163706962e3e09092a0cd205f><d1ffbc1163706962e3e09092a0cd205f>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 6 0 R
+/Root 5 0 R
+/Size 9
+>>
+startxref
+1476
+%%EOF

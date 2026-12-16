@@ -1,0 +1,8 @@
+Claim: SYN-L4-022
+Policy line: CGL
+Loss description: contractor damage to client flooring
+Record date: July 11, 2026
+
+RE: WO-022-B
+Work for WO-022-B was completed 4 calendar days after the start date recorded on the work order.
+The completion message does not separately list the completion date.

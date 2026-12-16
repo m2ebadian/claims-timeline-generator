@@ -1,0 +1,102 @@
+{
+  "case": "L4_packet_24",
+  "claim_id": "SYN-L4-024",
+  "level": 4,
+  "line": "",
+  "note": "Converted from Auto-Owners' 'Level 4 Claim Packet 24 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-07-16",
+      "event_type": "loss",
+      "summary": "Loss occurred",
+      "source": [
+        "01_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-07-17",
+      "ao_event_label": "Loss occurred",
+      "ao_dependency_chain": "Loss date stated in notice"
+    },
+    {
+      "event_date": "2026-07-18",
+      "event_type": "contact",
+      "summary": "Insured requested status",
+      "source": [
+        "07_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-07-18",
+      "ao_event_label": "Insured requested status",
+      "ao_dependency_chain": "Event date in same document"
+    },
+    {
+      "event_date": "2026-07-19",
+      "event_type": "inspection",
+      "summary": "Inspection performed",
+      "source": [
+        "02_Inspection_Register"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-20",
+      "ao_event_label": "Inspection performed",
+      "ao_dependency_chain": "Register states inspection date"
+    },
+    {
+      "event_date": "2026-07-19",
+      "event_type": "repair",
+      "summary": "Temporary protective measures installed",
+      "source": [
+        "03_Adjuster_Review",
+        "02_Inspection_Register"
+      ],
+      "source_excerpt": "",
+      "date_basis": "cross_artifact",
+      "artifact_date": "2026-07-22",
+      "ao_event_label": "Temporary protective measures installed",
+      "ao_dependency_chain": "Event occurred on same day as INSP-024-A; inspection register dates INSP-024-A"
+    },
+    {
+      "event_date": "2026-07-21",
+      "event_type": "repair",
+      "summary": "Vendor work started",
+      "source": [
+        "04_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-22",
+      "ao_event_label": "Vendor work started",
+      "ao_dependency_chain": "Work order states start date"
+    },
+    {
+      "event_date": "2026-07-23",
+      "event_type": "repair",
+      "summary": "Vendor work completed",
+      "source": [
+        "05_Vendor_Completion_Message",
+        "04_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "cross_artifact",
+      "artifact_date": "2026-07-25",
+      "ao_event_label": "Vendor work completed",
+      "ao_dependency_chain": "Work order WO-024-B started 2026-07-21; add 2 calendar days"
+    },
+    {
+      "event_date": "2026-07-29",
+      "event_type": "payment",
+      "summary": "Claim payment issued",
+      "source": [
+        "06_Payment_Advice"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-07-29",
+      "ao_event_label": "Claim payment issued",
+      "ao_dependency_chain": "Payment date directly stated"
+    }
+  ]
+}

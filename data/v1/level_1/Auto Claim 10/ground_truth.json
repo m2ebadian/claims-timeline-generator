@@ -1,0 +1,429 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-f2613a5833f15555b8a1426f05a2760d",
+  "level": 1,
+  "line_of_business": "Personal Auto",
+  "claim_id": "AC10-33106",
+  "origin": "reference/test_data/level_1/answer_keys/auto_claims/auto_claim_10.json (hand-written by Mint Menakanit; converted by eval/import_mint_keys.py)",
+  "events": [
+    {
+      "event_id": "auto_claim_10-01",
+      "event_date": "2026-09-18",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Three-car chain-reaction crash; insured in the middle",
+      "source": "art-3c6d2c185a2f5ce6b5b88aa266bf327f",
+      "artifact_date": null,
+      "source_excerpt": "Loss occurred September 18, 2026 at 8:12 AM.",
+      "evidence": [
+        {
+          "artifact_id": "art-3c6d2c185a2f5ce6b5b88aa266bf327f",
+          "artifact_date": null,
+          "excerpt": "Loss occurred September 18, 2026 at 8:12 AM."
+        },
+        {
+          "artifact_id": "art-0ca98152c0805d848bfb0e3fe22d5e82",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_10-02",
+      "event_date": "2026-09-18",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Claim reported",
+      "source": "art-3c6d2c185a2f5ce6b5b88aa266bf327f",
+      "artifact_date": null,
+      "source_excerpt": "Claim reported September 18, 2026 at 9:04 AM.",
+      "evidence": [
+        {
+          "artifact_id": "art-3c6d2c185a2f5ce6b5b88aa266bf327f",
+          "artifact_date": null,
+          "excerpt": "Claim reported September 18, 2026 at 9:04 AM."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_10-03",
+      "event_date": "2026-09-18",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Police arrived at scene",
+      "source": "art-0ca98152c0805d848bfb0e3fe22d5e82",
+      "artifact_date": null,
+      "source_excerpt": "Officer arrival: September 18, 2026 at 8:24 AM.",
+      "evidence": [
+        {
+          "artifact_id": "art-0ca98152c0805d848bfb0e3fe22d5e82",
+          "artifact_date": null,
+          "excerpt": "Officer arrival: September 18, 2026 at 8:24 AM."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_10-04",
+      "event_date": "2026-09-18",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "EMS evaluated claimant (Vehicle 3 driver), who declined transport",
+      "source": "art-253e87bb3759539292e32c429047f95a",
+      "artifact_date": null,
+      "source_excerpt": "Claimant evaluated for right shoulder pain on September 18, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-253e87bb3759539292e32c429047f95a",
+          "artifact_date": null,
+          "excerpt": "Claimant evaluated for right shoulder pain on September 18, 2026"
+        },
+        {
+          "artifact_id": "art-0ca98152c0805d848bfb0e3fe22d5e82",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_10-05",
+      "event_date": "2026-09-18",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Vehicle towed to Metro Collision",
+      "source": "art-67550f05b4c95ad6944c1c64e89f04eb",
+      "artifact_date": null,
+      "source_excerpt": "Vehicle delivered to Metro Collision on September 18, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-67550f05b4c95ad6944c1c64e89f04eb",
+          "artifact_date": null,
+          "excerpt": "Vehicle delivered to Metro Collision on September 18, 2026."
+        },
+        {
+          "artifact_id": "art-c75f51a23a055e2a910b066c71f366b2",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_10-06",
+      "event_date": "2026-09-19",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Statements taken from insured and rear driver",
+      "source": "art-79ba072c1f7f529bb2e1471e711b5e7e",
+      "artifact_date": null,
+      "source_excerpt": "Statements obtained from insured and rear driver on September 19, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-79ba072c1f7f529bb2e1471e711b5e7e",
+          "artifact_date": null,
+          "excerpt": "Statements obtained from insured and rear driver on September 19, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_10-07",
+      "event_date": "2026-09-20",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "Vehicle inspected",
+      "source": "art-79ba072c1f7f529bb2e1471e711b5e7e",
+      "artifact_date": null,
+      "source_excerpt": "Vehicle inspection completed September 20, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-79ba072c1f7f529bb2e1471e711b5e7e",
+          "artifact_date": null,
+          "excerpt": "Vehicle inspection completed September 20, 2026."
+        },
+        {
+          "artifact_id": "art-f582c70910b9515e9b90393591469392",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_10-08",
+      "event_date": "2026-09-20",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "Initial estimate of $8,942.31 prepared",
+      "source": "art-f582c70910b9515e9b90393591469392",
+      "artifact_date": null,
+      "source_excerpt": "Estimate date: September 20, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-f582c70910b9515e9b90393591469392",
+          "artifact_date": null,
+          "excerpt": "Estimate date: September 20, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_10-09",
+      "event_date": "2026-09-21",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Claimant called about ongoing shoulder pain",
+      "source": "art-9ac8c94fd2ce5e0688b042113a62b8c3",
+      "artifact_date": null,
+      "source_excerpt": "Call date: September 21, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-9ac8c94fd2ce5e0688b042113a62b8c3",
+          "artifact_date": null,
+          "excerpt": "Call date: September 21, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_10-10",
+      "event_date": "2026-09-21",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Claimant urgent care visit (shoulder strain)",
+      "source": "art-a139cc384f9558749d8c13fe5cb27c85",
+      "artifact_date": null,
+      "source_excerpt": "Visit date: September 21, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-a139cc384f9558749d8c13fe5cb27c85",
+          "artifact_date": null,
+          "excerpt": "Visit date: September 21, 2026."
+        },
+        {
+          "artifact_id": "art-9ac8c94fd2ce5e0688b042113a62b8c3",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_10-11",
+      "event_date": "2026-09-22",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Liability determined: insured was rear-ended and pushed forward",
+      "source": "art-fb1ba8431c845990974ce8076c280e8d",
+      "artifact_date": null,
+      "source_excerpt": "Liability review completed September 22, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-fb1ba8431c845990974ce8076c280e8d",
+          "artifact_date": null,
+          "excerpt": "Liability review completed September 22, 2026."
+        },
+        {
+          "artifact_id": "art-79ba072c1f7f529bb2e1471e711b5e7e",
+          "artifact_date": null,
+          "excerpt": "Liability review completed September 22, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_10-12",
+      "event_date": "2026-09-28",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "Supplement prepared for hidden damage",
+      "source": "art-17513cc299be5e45873a621c685280eb",
+      "artifact_date": null,
+      "source_excerpt": "Supplement prepared: September 28, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-17513cc299be5e45873a621c685280eb",
+          "artifact_date": null,
+          "excerpt": "Supplement prepared: September 28, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_10-13",
+      "event_date": "2026-09-28",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Claimant follow-up; released from care",
+      "source": "art-0b7f0cef446e55f188a4a5fa79069f04",
+      "artifact_date": null,
+      "source_excerpt": "Claimant released from care on September 28, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-0b7f0cef446e55f188a4a5fa79069f04",
+          "artifact_date": null,
+          "excerpt": "Claimant released from care on September 28, 2026."
+        },
+        {
+          "artifact_id": "art-a139cc384f9558749d8c13fe5cb27c85",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_10-14",
+      "event_date": "2026-09-29",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Supplement approved",
+      "source": "art-17513cc299be5e45873a621c685280eb",
+      "artifact_date": null,
+      "source_excerpt": "Supplement approved by insurer September 29, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-17513cc299be5e45873a621c685280eb",
+          "artifact_date": null,
+          "excerpt": "Supplement approved by insurer September 29, 2026."
+        },
+        {
+          "artifact_id": "art-79ba072c1f7f529bb2e1471e711b5e7e",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_10-15",
+      "event_date": "2026-10-05",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Repairs completed",
+      "source": "art-12722fb9adda53ee997cb4b009d1397c",
+      "artifact_date": null,
+      "source_excerpt": "Repairs completed October 5, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-12722fb9adda53ee997cb4b009d1397c",
+          "artifact_date": null,
+          "excerpt": "Repairs completed October 5, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_10-16",
+      "event_date": "2026-10-05",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Insured picked up vehicle",
+      "source": "art-12722fb9adda53ee997cb4b009d1397c",
+      "artifact_date": null,
+      "source_excerpt": "Vehicle picked up by insured October 5, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-12722fb9adda53ee997cb4b009d1397c",
+          "artifact_date": null,
+          "excerpt": "Vehicle picked up by insured October 5, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_10-17",
+      "event_date": "2026-10-06",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "Property damage payment approved and issued",
+      "source": "art-73feb8e2b6435fcea3b1a25662caedaf",
+      "artifact_date": null,
+      "source_excerpt": "Payment issued October 6, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-73feb8e2b6435fcea3b1a25662caedaf",
+          "artifact_date": null,
+          "excerpt": "Payment issued October 6, 2026."
+        },
+        {
+          "artifact_id": "art-79ba072c1f7f529bb2e1471e711b5e7e",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    }
+  ]
+}

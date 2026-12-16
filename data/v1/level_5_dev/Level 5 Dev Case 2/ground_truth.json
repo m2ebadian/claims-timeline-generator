@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-f8a1be85c2e258b9ab40dd44660f8d6d",
+  "level": 5,
+  "line_of_business": "Homeowners",
+  "claim_id": "DEV-L5-002",
+  "origin": "generated: data/generated/build_level5_6.py (developer-made, not AO data)",
+  "events": [
+    {
+      "event_id": "dev-l5-002-01",
+      "event_date": "2026-10-06",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "October 6, 2026",
+      "event_type": "contact",
+      "summary": "Claim reported",
+      "source": "art-de5fd5af153758bf9994c2db673675c4",
+      "artifact_date": "2026-10-06",
+      "source_excerpt": "Claim: DEV-L5-002 | Report date: October 6, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-de5fd5af153758bf9994c2db673675c4",
+          "artifact_date": "2026-10-06",
+          "excerpt": "Claim: DEV-L5-002 | Report date: October 6, 2026"
+        }
+      ],
+      "amounts": [],
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l5-002-02",
+      "event_date": "2026-10-05",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "October 5, 2026",
+      "event_type": "loss",
+      "summary": "Pipe burst and water damaged the kitchen ceiling",
+      "source": "art-de5fd5af153758bf9994c2db673675c4",
+      "artifact_date": "2026-10-06",
+      "source_excerpt": "A pipe burst in the upstairs bathroom on October 5, 2026 and water damaged the kitchen ceiling.",
+      "evidence": [
+        {
+          "artifact_id": "art-de5fd5af153758bf9994c2db673675c4",
+          "artifact_date": "2026-10-06",
+          "excerpt": "A pipe burst in the upstairs bathroom on October 5, 2026 and water damaged the kitchen ceiling."
+        }
+      ],
+      "amounts": [],
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l5-002-03",
+      "event_date": "2026-10-08",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "October 8, 2026",
+      "event_type": "repair",
+      "summary": "Water extraction and drying completed",
+      "source": "art-a4478be28785578fa4581bdac4f7c410",
+      "artifact_date": "2026-10-09",
+      "source_excerpt": "Water extraction and drying completed on October 8, 2026. Amount due: $1,180.00",
+      "evidence": [
+        {
+          "artifact_id": "art-a4478be28785578fa4581bdac4f7c410",
+          "artifact_date": "2026-10-09",
+          "excerpt": "Water extraction and drying completed on October 8, 2026. Amount due: $1,180.00"
+        }
+      ],
+      "amounts": [
+        "$1,180.00"
+      ],
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l5-002-04",
+      "event_date": "2026-10-14",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "October 14, 2026",
+      "event_type": "inspection",
+      "summary": "Adjuster inspected the kitchen ceiling and bathroom",
+      "source": "art-b9f57531865856d4bd3b5cbf1c856eaa",
+      "artifact_date": "2026-10-14",
+      "source_excerpt": "Inspected the kitchen ceiling and upstairs bathroom on October 14, 2026. Moisture readings high.",
+      "evidence": [
+        {
+          "artifact_id": "art-b9f57531865856d4bd3b5cbf1c856eaa",
+          "artifact_date": "2026-10-14",
+          "excerpt": "Inspected the kitchen ceiling and upstairs bathroom on October 14, 2026. Moisture readings high."
+        },
+        {
+          "artifact_id": "art-e5071571f0665041b8377900bec012c7",
+          "artifact_date": "2026-10-18",
+          "excerpt": "The adjuster came out to inspect the damage on October 16, 2026."
+        }
+      ],
+      "amounts": [],
+      "flags": [
+        "contradiction"
+      ],
+      "conflicts": [
+        {
+          "attribute": "event_date",
+          "values": [
+            "2026-10-14",
+            "2026-10-16"
+          ],
+          "artifact_ids": [
+            "art-b9f57531865856d4bd3b5cbf1c856eaa",
+            "art-e5071571f0665041b8377900bec012c7"
+          ]
+        }
+      ]
+    }
+  ]
+}

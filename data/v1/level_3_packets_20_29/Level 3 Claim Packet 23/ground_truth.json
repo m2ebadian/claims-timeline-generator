@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-4ee2eab16dad5767b3fc7f538d4dc2b3",
+  "level": 3,
+  "line_of_business": "CGL",
+  "claim_id": "SYN-L3-023-2026",
+  "origin": "reference/test_data/level_3/Packets 20-29/Ground Truth/Level 3 Claim Packet 23 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-06-10",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "visitor tripped",
+      "source": "art-e3c34837fc6e5b2180cf5af794869244",
+      "artifact_date": "2026-06-06",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-e3c34837fc6e5b2180cf5af794869244",
+          "artifact_date": "2026-06-06",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-06-10",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "staff incident report",
+      "source": "art-93727e1f6f945aababef615871014a30",
+      "artifact_date": "2026-06-02",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-93727e1f6f945aababef615871014a30",
+          "artifact_date": "2026-06-02",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-06-10",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "ten days ago",
+      "event_type": "other",
+      "summary": "claimant urgent care",
+      "source": "art-925c72eed4b15e969e6118ac53e2908e",
+      "artifact_date": "2026-06-13",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-925c72eed4b15e969e6118ac53e2908e",
+          "artifact_date": "2026-06-13",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "ten days ago (anchor 2026-06-13)"
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-06-10",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "site inspection",
+      "source": "art-a467a8934160552190ffc0de9276e0cd",
+      "artifact_date": "2026-06-08",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-a467a8934160552190ffc0de9276e0cd",
+          "artifact_date": "2026-06-08",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-06-10",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "one week ago",
+      "event_type": "contact",
+      "summary": "witness interview",
+      "source": "art-3a40a550237a5257b09447b9a6def1a9",
+      "artifact_date": "2026-06-14",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-3a40a550237a5257b09447b9a6def1a9",
+          "artifact_date": "2026-06-14",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "one week ago (anchor 2026-06-14)"
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-06-10",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "liability evaluation",
+      "source": "art-9c08d1a6c198536eb725e4315d348b86",
+      "artifact_date": "2026-06-10",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-9c08d1a6c198536eb725e4315d348b86",
+          "artifact_date": "2026-06-10",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

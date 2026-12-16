@@ -1,0 +1,7 @@
+Packet,Claim ID,Policy Type,Scenario,Event,Event Date,Source Document,Source Document Date,Extraction Type,Relative Expression,Anchor Date,Relative Unit,Status
+17,SYN-L3-017-2026,CGL,Completed operations water damage,pipe fitting failure,"May 5, 2026",01_First_Notice_of_Loss.pdf,"May 1, 2026",Referenced,,,,Completed
+17,SYN-L3-017-2026,CGL,Completed operations water damage,property manager complaint,"May 5, 2026",02_Adjuster_Activity.txt,"April 27, 2026",Explicit,,,,Completed
+17,SYN-L3-017-2026,CGL,Completed operations water damage,contractor site visit,"May 5, 2026",03_Vendor_Work_Order.jpg,"May 5, 2026",Relative,one week ago,"May 5, 2026",day,Completed
+17,SYN-L3-017-2026,CGL,Completed operations water damage,mitigation started,"May 5, 2026",04_Insured_Email.docx,"May 1, 2026",Referenced,,,,Completed
+17,SYN-L3-017-2026,CGL,Completed operations water damage,expert evaluation,"May 5, 2026",05_Field_Inspection.csv,"May 6, 2026",Relative,four days ago,"May 6, 2026",day,Completed
+17,SYN-L3-017-2026,CGL,Completed operations water damage,liability determination,"May 5, 2026",06_Claims_Correspondence.pdf,"May 5, 2026",Explicit,,,,Completed

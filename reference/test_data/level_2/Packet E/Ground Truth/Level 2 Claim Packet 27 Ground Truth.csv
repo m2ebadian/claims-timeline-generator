@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-027,2026-07-11,Loss occurred: construction pickup collision,Referenced,01_First_Notice_of_Loss.jpg; 09_Service_Invoice.pdf; 11_Repair_Update.pdf; 15_Followup_Message.csv,2026-07-17; 2026-07-15; 2026-07-14; 2026-07-19,Commercial Auto
+SYN-L2-027,2026-07-13,incident report filed,Referenced,02_Adjuster_Diary.pdf,2026-07-24,Commercial Auto
+SYN-L2-027,2026-07-16,third party contacted,Referenced,03_Insured_Email.jpg; 07_Incident_Report.txt; 10_Recorded_Call_Summary.pdf; 13_Field_Note.docx,2026-07-27; 2026-07-24; 2026-07-23; 2026-07-21,Commercial Auto
+SYN-L2-027,2026-07-20,assessment completed,Referenced,04_Vendor_Work_Order.pdf; 12_Third_Party_Letter.jpg,2026-07-21; 2026-07-28,Commercial Auto
+SYN-L2-027,2026-07-25,review concluded,Referenced,05_Inspection_Report.pdf; 08_Contractor_Letter.pdf,2026-07-29; 2026-07-27,Commercial Auto
+SYN-L2-027,2026-08-01,settlement paid,Referenced,06_Payment_Advice.jpg; 14_Claim_Activity.jpg,2026-08-13; 2026-08-08,Commercial Auto

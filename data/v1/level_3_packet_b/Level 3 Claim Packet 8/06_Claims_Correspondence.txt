@@ -1,0 +1,8 @@
+Claims Correspondence
+Claim: SYN-L3-008-2026 | Policy: Homeowners | Record date: March 12, 2026
+
+Loss type: Wind-damaged roof. Reference: SYN-L3-008-2026. This is a synthetic claim record for evaluation.
+
+Activity record: Roof replacement occurred on March 12, 2026. The event was recorded at the time of occurrence.
+
+Follow-up routed to the claim file.

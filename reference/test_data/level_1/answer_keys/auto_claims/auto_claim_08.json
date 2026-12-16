@@ -1,0 +1,124 @@
+{
+  "case": "Auto Claim 8",
+  "claim_number": "AC8-10482",
+  "level": 1,
+  "events": [
+    {
+      "event_date": "2026-08-03",
+      "event_type": "loss",
+      "summary": "Insured swerved on I-94 and rolled the vehicle",
+      "source": [
+        "01_FNOL",
+        "02_State_Police_Report"
+      ],
+      "source_excerpt": "Date of loss: August 3, 2026."
+    },
+    {
+      "event_date": "2026-08-03",
+      "event_type": "contact",
+      "summary": "Claim reported",
+      "source": [
+        "01_FNOL"
+      ],
+      "source_excerpt": "Claim reported: August 3, 2026."
+    },
+    {
+      "event_date": "2026-08-03",
+      "event_type": "other",
+      "summary": "State police arrived at scene",
+      "source": [
+        "02_State_Police_Report"
+      ],
+      "source_excerpt": "Officer arrived at 6:51 PM on August 3, 2026."
+    },
+    {
+      "event_date": "2026-08-03",
+      "event_type": "other",
+      "summary": "EMS took insured to Memorial Hospital",
+      "source": [
+        "03_EMS_Report",
+        "01_FNOL",
+        "02_State_Police_Report"
+      ],
+      "source_excerpt": "EMS departed scene at 7:08 PM on August 3, 2026"
+    },
+    {
+      "event_date": "2026-08-03",
+      "event_type": "other",
+      "summary": "Vehicle towed by Northside Towing",
+      "source": [
+        "02_State_Police_Report",
+        "05_Insured_Message"
+      ],
+      "source_excerpt": "Vehicle was removed by Northside Towing on August 3, 2026."
+    },
+    {
+      "event_date": "2026-08-04",
+      "event_type": "other",
+      "summary": "Insured discharged from ER (cervical strain)",
+      "source": [
+        "04_Hospital_Discharge",
+        "05_Insured_Message"
+      ],
+      "source_excerpt": "Discharged: August 4, 2026 at 12:18 AM."
+    },
+    {
+      "event_date": "2026-08-05",
+      "event_type": "inspection",
+      "summary": "Vehicle inspected; probable total loss",
+      "source": [
+        "06_Adjuster_Log",
+        "07_Total_Loss_Valuation"
+      ],
+      "source_excerpt": "Vehicle inspected on August 5, 2026; probable total loss."
+    },
+    {
+      "event_date": "2026-08-07",
+      "event_type": "decision",
+      "summary": "Valuation done ($31,840 ACV); declared total loss",
+      "source": [
+        "07_Total_Loss_Valuation",
+        "06_Adjuster_Log"
+      ],
+      "source_excerpt": "Vehicle determined to be a total loss on August 7, 2026."
+    },
+    {
+      "event_date": "2026-08-10",
+      "event_type": "other",
+      "summary": "Primary care follow-up; neck improving",
+      "source": [
+        "09_Primary_Care_Followup",
+        "04_Hospital_Discharge"
+      ],
+      "source_excerpt": "Visit date: August 10, 2026."
+    },
+    {
+      "event_date": "2026-08-11",
+      "event_type": "other",
+      "summary": "Lienholder payoff statement received ($18,420.15)",
+      "source": [
+        "08_Lienholder_Payoff",
+        "06_Adjuster_Log"
+      ],
+      "source_excerpt": "Payoff amount received by insurer on August 11, 2026: $18,420.15."
+    },
+    {
+      "event_date": "2026-08-13",
+      "event_type": "payment",
+      "summary": "Lienholder paid",
+      "source": [
+        "10_Settlement_Letter"
+      ],
+      "source_excerpt": "Lienholder payment issued August 13, 2026."
+    },
+    {
+      "event_date": "2026-08-13",
+      "event_type": "payment",
+      "summary": "Remaining settlement paid to insured",
+      "source": [
+        "10_Settlement_Letter"
+      ],
+      "source_excerpt": "Remaining settlement payment to insured issued August 13"
+    }
+  ]
+}

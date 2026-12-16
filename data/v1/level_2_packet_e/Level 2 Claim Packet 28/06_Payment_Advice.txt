@@ -1,0 +1,7 @@
+Payment Advice
+
+Claim: SYN-L2-028
+Policy line: BOP
+Loss category: bookstore storefront impact
+Document date: August 18, 2026
+Event referenced: Payment issued on August 08, 2026. 

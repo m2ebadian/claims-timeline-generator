@@ -1,0 +1,118 @@
+/* Auto-Owners colours for the main UI (UI_THEME=autoowners).
+   Loaded after styles.css, so it only changes colours and fonts; the layout stays the same.
+   Streamlit's own widgets get the light palette from the --theme.* flags in AGENTS.md.
+   The font is linked by shared.inject_styles (THEME_FONTS).
+   Colours: AO navy #084477 (Pantone 2187 C), blue #0068B3, light blue #C6DDEE, taken from
+   third-party logo sites (brandpalettes.com, whatthelogo.com). The header logo is assets/ao_logo.png (shared.render_logo_link).
+   Confirm the values with AO before a demo. */
+
+:root {
+    --ao-navy: #084477;
+    --ao-blue: #0068b3;
+    --ao-sky: #c6ddee;
+    --ao-mist: #eaf2f9;
+    --text: #0f2236;
+    --muted: #4f6275;
+    --faint: rgba(8, 68, 119, 0.05);
+    --line: #c9d6e3;
+    --warn: #8a5a00;
+    --ok: #2d7d43;
+    --bad: #a3263a;
+    --surface: #ffffff;
+    --surface-2: #f5f8fb;
+    --font-body: "Source Sans 3", system-ui, "Segoe UI", sans-serif;
+}
+
+/* type */
+.stApp, .stApp p, .stApp label, .stApp input, .stApp textarea, .stApp button, .stApp li { font-family: var(--font-body); }
+.stApp h1, .stApp h2, .stApp h3 { font-family: var(--font-body); font-weight: 700; color: var(--ao-navy); }
+
+/* sidebar: navy band with light text */
+[data-testid="stSidebar"] { background-color: var(--ao-navy); border-right: 0; }
+[data-testid="stSidebar"] :is(p, label, span, li, h1, h2, h3, small, .eyebrow, .card-meta) { color: #ffffff; }
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p { color: var(--ao-sky); }
+[data-testid="stSidebar"] [data-testid="stVerticalBlockBorderWrapper"] { background: rgba(255, 255, 255, 0.07);
+                                                                        border-color: rgba(255, 255, 255, 0.22) !important; }
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] { background: rgba(255, 255, 255, 0.08) !important;
+                                                                   border: 1.5px dashed rgba(255, 255, 255, 0.5) !important; }
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] :is(span, small, div) { color: #ffffff; }
+[data-testid="stSidebar"] :is(input, textarea) { color: var(--text) !important; }
+/* sidebar buttons: white outline on navy, so their white text stays readable */
+[data-testid="stSidebar"] :is([data-testid^="stBaseButton"], [data-testid="stPopoverButton"]) { background: transparent !important; border: 1px solid rgba(255, 255, 255, 0.6) !important;
+                                   color: #ffffff !important; }
+[data-testid="stSidebar"] :is([data-testid^="stBaseButton"], [data-testid="stPopoverButton"]):hover { background: rgba(255, 255, 255, 0.12) !important; border-color: #ffffff !important; }
+[data-testid="stSidebar"] :is([data-testid^="stBaseButton"], [data-testid="stPopoverButton"]):disabled { opacity: 0.45; }
+[data-testid="stSidebar"] :is([data-testid^="stBaseButton"], [data-testid="stPopoverButton"]) :is(p, span, div) { color: #ffffff !important; }
+/* Streamlit's own surfaces in the sidebar keep the light palette's light background (an alert, the expander
+   header), so the white text above would vanish on them: give their text a dark colour */
+[data-testid="stSidebar"] [data-testid="stAlertContainer"] :is(p, div, span) { color: var(--text); }
+[data-testid="stSidebar"] [data-testid="stExpander"] summary :is(p, span, div) { color: var(--ao-navy); }
+[data-testid="stSidebar"] :is([data-testid="stTextInputIcon"], [data-testid="stSelectbox"] button svg) {
+    color: var(--muted); fill: var(--muted); }
+/* the password eye is a plain button, not the leading stTextInputIcon, and its Material icon
+   span hard-codes white; the aria-label names both states */
+[data-testid="stTextInputRootElement"] button[aria-label$="password"] [data-testid="stIconMaterial"] {
+    color: var(--muted) !important; fill: var(--muted) !important; }
+
+/* masthead and title */
+.eyebrow { color: var(--ao-blue); font-weight: 600; letter-spacing: 0.06em; }
+.page-title { color: var(--ao-navy); font-weight: 700; }
+.logo { background: var(--ao-navy); color: #ffffff !important; border-radius: 8px; }
+.logo:hover { background: var(--ao-blue); }
+[data-testid="stSidebar"] .logo { background: #ffffff; color: var(--ao-navy) !important; }
+[data-testid="stSidebar"] .logo:hover { background: var(--ao-sky); }
+
+/* stat tiles: white cards with a navy number */
+.stat { background: var(--surface); border-color: var(--line); border-radius: 8px;
+        box-shadow: 0 1px 2px rgba(8, 68, 119, 0.06); }
+.stat-label { color: var(--muted); }
+.stat-value { color: var(--ao-navy); font-weight: 700; }
+.tone-ok { color: var(--ok); }
+.tone-warn { color: var(--warn); }
+.tone-bad, .pic-red, .pic-warn, .pic-issues { color: var(--bad); }
+.mode { border-color: var(--line); color: var(--muted); background: var(--surface); }
+.mode b, .event-meta b { color: var(--text); }
+
+/* buttons and tabs */
+.stApp button[kind], [data-testid="stPopoverButton"], [data-testid="stBaseButton-secondary"],
+[data-testid="stBaseButton-primary"], [data-testid="stDownloadButton"] button { border-radius: 6px !important; }
+[data-testid="stBaseButton-primary"] { background: var(--ao-navy) !important; border-color: var(--ao-navy) !important;
+                                       color: #ffffff !important; }
+[data-testid="stBaseButton-primary"]:hover { background: var(--ao-blue) !important; border-color: var(--ao-blue) !important; }
+[data-testid="stBaseButton-secondary"] { border-color: var(--ao-navy) !important; color: var(--ao-navy) !important; }
+.stTabs [data-baseweb="tab"] { font-weight: 600; }
+.stTabs [data-baseweb="tab-highlight"] { background-color: var(--ao-blue) !important; }
+.stTabs [aria-selected="true"] p { color: var(--ao-navy) !important; }
+[data-testid="stFileUploaderDropzone"] { background: var(--ao-mist) !important;
+                                         border: 1.5px dashed var(--ao-blue) !important; }
+
+/* cards and day headings */
+[data-testid="stVerticalBlockBorderWrapper"] { background: var(--surface); border-color: var(--line) !important;
+                                               border-radius: 8px !important; }
+.day { border-bottom: 2px solid var(--ao-sky); }
+.day-name { color: var(--ao-navy); font-weight: 700; }
+.chip { border-color: var(--line); color: var(--muted); }
+.chip.warn { color: var(--warn); border-color: color-mix(in srgb, #b77400 55%, transparent); }
+.chip.decision { color: var(--text); }
+.chip.decision-confirmed { border-color: var(--ok); color: var(--ok); }
+.chip.decision-edited { border-color: var(--ao-blue); color: var(--ao-blue); }
+.chip.decision-rejected { border-color: var(--bad); color: var(--bad); }
+.conflict { color: var(--warn); }
+
+/* evidence: white paper, AO light blue highlight */
+.evidence-text { background: #ffffff; border: 1px solid var(--line); border-radius: 8px; }
+.evidence-mark { background: var(--ao-sky); color: var(--text); box-shadow: inset 0 -2px 0 var(--ao-navy); }
+.evidence-quote { border-left: 4px solid var(--ao-blue); background: var(--ao-mist); border-radius: 0 8px 8px 0;
+                  padding: 0.45rem 0.8rem; }
+a.doc-link { color: var(--ao-blue) !important; }
+
+/* picture */
+.pic-track::before { background: var(--ao-sky); }
+.pic-dot { background: #ffffff; border-color: var(--ao-navy); }
+.pic-day.problem .pic-dot { background: var(--bad); border-color: var(--bad); box-shadow: 0 0 0 4px rgba(163, 38, 58, 0.18); }
+.pic-label { color: var(--ao-navy); }
+.pic-card { background: var(--surface); border-color: var(--line); border-radius: 8px; }
+.pic-card:hover { background: var(--ao-mist); border-color: var(--ao-blue); }
+.pic-card.problem { border-color: var(--bad); background: rgba(163, 38, 58, 0.06); }
+.pic-quote { border-left-color: var(--ao-blue); }
+.pic-quote div { color: var(--text); }

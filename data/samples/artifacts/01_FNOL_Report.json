@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "artifact_id": "art-6625f6ff68c65eb897f452e3bdccd312",
+  "case_id": "case-a5eec634d9c75c58b204f4039d700b05",
+  "filename": "01_FNOL_Report.pdf",
+  "source_key": "01_FNOL_Report.pdf",
+  "mime_type": "application/pdf",
+  "text": "FIRST NOTICE OF LOSS\nField\nValue\nClaim Number\nSYN-AUTO-2026-0017\nNamed Insured\nJordan Ellis\nPolicy Number\nSYN-PA-448210\nVehicle\n2022 Honda CR-V EX\nVIN\n7FARS4H58NE000417\nDate of Loss\nSeptember 8, 2026\nTime of Loss\n7:42 AM\nLocation\nIntersection of Cedar Street and West Avenue, Lansing, Michigan\nDate Reported\nSeptember 8, 2026\nReported At\n9:18 AM\nLoss Description: On September 8, 2026 at 7:42 AM, the insured vehicle was stopped for a red traffic signal at Cedar Street\nand West Avenue. A 2019 Ford F-150 struck the rear of the insured vehicle. The insured reported no bodily injury at the scene.\nImmediate Actions: On September 8, 2026, Capital City Towing removed the insured vehicle from the loss location at 8:35\nAM and transported it to Lansing Collision Center.\nPolice Response: Lansing Police Department responded on September 8, 2026. Report number LPD-26-091874 was\nprovided to the insured.",
+  "pages": [
+    {
+      "page_number": 1,
+      "char_start": 0,
+      "char_end": 899
+    }
+  ],
+  "needs_ocr": false,
+  "loader": "pdf-v1",
+  "metadata": {},
+  "text_coverage": "complete"
+}

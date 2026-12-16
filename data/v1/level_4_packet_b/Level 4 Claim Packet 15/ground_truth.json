@@ -1,0 +1,342 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-525effaf351657e49bcda70e9f58b404",
+  "level": 4,
+  "line_of_business": "Commercial Auto",
+  "claim_id": "SYN-L4-015",
+  "origin": "reference/test_data/level_4/Packet B/Ground Truth/Level 4 Claim Packet 15 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-05-05",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Loss occurred",
+      "source": "art-d7fbb85c613f5bed87f8271ed18fd937",
+      "artifact_date": "2026-05-06",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-d7fbb85c613f5bed87f8271ed18fd937",
+          "artifact_date": "2026-05-06",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Loss date stated in notice"
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-05-07",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Incident report filed",
+      "source": "art-03c8d573e1f35d3eb288ff9a8a72e889",
+      "artifact_date": "2026-05-07",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-03c8d573e1f35d3eb288ff9a8a72e889",
+          "artifact_date": "2026-05-07",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Event date in same document"
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-05-07",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Insured requested status",
+      "source": "art-b08b3cd45f3f581ea6189ab5b823e029",
+      "artifact_date": "2026-05-07",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-b08b3cd45f3f581ea6189ab5b823e029",
+          "artifact_date": "2026-05-07",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Event date in same document"
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-05-08",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "Inspection performed",
+      "source": "art-cc033138f7ab569981830307c35f0ddf",
+      "artifact_date": "2026-05-09",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-cc033138f7ab569981830307c35f0ddf",
+          "artifact_date": "2026-05-09",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Register states inspection date"
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-05-08",
+      "date_precision": "day",
+      "date_basis": "cross_artifact",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Temporary protective measures installed",
+      "source": "art-6593e12c13ed53c79de004d809be2e64",
+      "artifact_date": "2026-05-11",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-6593e12c13ed53c79de004d809be2e64",
+          "artifact_date": "2026-05-11",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-cc033138f7ab569981830307c35f0ddf",
+          "artifact_date": "2026-05-09",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Event occurred on same day as INSP-015-A; inspection register dates INSP-015-A"
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-05-10",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "Photos cataloged",
+      "source": "art-c19dcff515c5529caac582a1e46af03e",
+      "artifact_date": "2026-05-10",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-c19dcff515c5529caac582a1e46af03e",
+          "artifact_date": "2026-05-10",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Event date in same document"
+    },
+    {
+      "event_id": "gt_007",
+      "event_date": "2026-05-10",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Vendor work started",
+      "source": "art-5d4bdb4f8fd95a128a2132d8c2647188",
+      "artifact_date": "2026-05-11",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-5d4bdb4f8fd95a128a2132d8c2647188",
+          "artifact_date": "2026-05-11",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Work order states start date"
+    },
+    {
+      "event_id": "gt_008",
+      "event_date": "2026-05-12",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Claimant or insured contacted",
+      "source": "art-3f750a8cba0358e3835e9a8bee6b6b33",
+      "artifact_date": "2026-05-12",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-3f750a8cba0358e3835e9a8bee6b6b33",
+          "artifact_date": "2026-05-12",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Event date in same document"
+    },
+    {
+      "event_id": "gt_009",
+      "event_date": "2026-05-13",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Coverage and documents reviewed",
+      "source": "art-af64278799f15e2bbef0a4ac9bc10224",
+      "artifact_date": "2026-05-13",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-af64278799f15e2bbef0a4ac9bc10224",
+          "artifact_date": "2026-05-13",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Event date in same document"
+    },
+    {
+      "event_id": "gt_010",
+      "event_date": "2026-05-15",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "Estimate prepared",
+      "source": "art-a3e55b82cb03562d8e5fcbdb5267b40d",
+      "artifact_date": "2026-05-15",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-a3e55b82cb03562d8e5fcbdb5267b40d",
+          "artifact_date": "2026-05-15",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Event date in same document"
+    },
+    {
+      "event_id": "gt_011",
+      "event_date": "2026-05-15",
+      "date_precision": "day",
+      "date_basis": "cross_artifact",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Vendor work completed",
+      "source": "art-b3b9bffebda5539bb23f9ed222be89d0",
+      "artifact_date": "2026-05-17",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-b3b9bffebda5539bb23f9ed222be89d0",
+          "artifact_date": "2026-05-17",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-5d4bdb4f8fd95a128a2132d8c2647188",
+          "artifact_date": "2026-05-11",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Work order WO-015-B started 2026-05-10; add 5 calendar days"
+    },
+    {
+      "event_id": "gt_012",
+      "event_date": "2026-05-16",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Approval recorded",
+      "source": "art-ec560ad367525f0dad002084a19444e4",
+      "artifact_date": "2026-05-16",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-ec560ad367525f0dad002084a19444e4",
+          "artifact_date": "2026-05-16",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Event date in same document"
+    },
+    {
+      "event_id": "gt_013",
+      "event_date": "2026-05-18",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "Claim payment issued",
+      "source": "art-3666158451bb5a58b82d94a386e198ef",
+      "artifact_date": "2026-05-18",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-3666158451bb5a58b82d94a386e198ef",
+          "artifact_date": "2026-05-18",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Payment date directly stated"
+    },
+    {
+      "event_id": "gt_014",
+      "event_date": "2026-05-18",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Vendor invoice issued",
+      "source": "art-ee064cc7f47550859b47ed2e594591d2",
+      "artifact_date": "2026-05-18",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-ee064cc7f47550859b47ed2e594591d2",
+          "artifact_date": "2026-05-18",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "Event date in same document"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-bbab7864bd2b53319380907a43aec458",
+  "level": 3,
+  "line_of_business": "Personal Auto",
+  "claim_id": "SYN-L3-025-2026",
+  "origin": "reference/test_data/level_3/Packets 20-29/Ground Truth/Level 3 Claim Packet 25 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-06-30",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "hail impact",
+      "source": "art-120d56a670285046a95913dcfc5529bb",
+      "artifact_date": "2026-06-16",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-120d56a670285046a95913dcfc5529bb",
+          "artifact_date": "2026-06-16",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-06-30",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "glass vendor contacted",
+      "source": "art-0bf7364724a15da084e0b1d9b8a3012a",
+      "artifact_date": "2026-06-14",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-0bf7364724a15da084e0b1d9b8a3012a",
+          "artifact_date": "2026-06-14",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-06-30",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "five days ago",
+      "event_type": "contact",
+      "summary": "claim filed",
+      "source": "art-516e9102862f513ba3da2b1db868a429",
+      "artifact_date": "2026-06-20",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-516e9102862f513ba3da2b1db868a429",
+          "artifact_date": "2026-06-20",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "five days ago (anchor 2026-06-20)"
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-06-30",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "photo review",
+      "source": "art-5f32aae28cf45a65812b2b540da2bc04",
+      "artifact_date": "2026-06-20",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-5f32aae28cf45a65812b2b540da2bc04",
+          "artifact_date": "2026-06-20",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-06-30",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "three days ago",
+      "event_type": "repair",
+      "summary": "glass service",
+      "source": "art-f5813179e0bd55c0a8454a36577e2ddb",
+      "artifact_date": "2026-06-22",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-f5813179e0bd55c0a8454a36577e2ddb",
+          "artifact_date": "2026-06-22",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "three days ago (anchor 2026-06-22)"
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-06-30",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "dent estimate",
+      "source": "art-9f035ab8d5f256bfa02197f833173200",
+      "artifact_date": "2026-06-22",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-9f035ab8d5f256bfa02197f833173200",
+          "artifact_date": "2026-06-22",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_007",
+      "event_date": "2026-06-30",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "ten days ago",
+      "event_type": "repair",
+      "summary": "dent repair",
+      "source": "art-b92a0cc6d2df5196b9dfa6201d02213f",
+      "artifact_date": "2026-07-05",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-b92a0cc6d2df5196b9dfa6201d02213f",
+          "artifact_date": "2026-07-05",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "ten days ago (anchor 2026-07-05)"
+    },
+    {
+      "event_id": "gt_008",
+      "event_date": "2026-06-30",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": "art-41e6e5a2d34c58e5ae3950eec7f5aa1a",
+      "artifact_date": "2026-06-30",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-41e6e5a2d34c58e5ae3950eec7f5aa1a",
+          "artifact_date": "2026-06-30",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

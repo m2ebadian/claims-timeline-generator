@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-f4e5aedb1e3455ef9eb5976c3069b2a9",
+  "level": 2,
+  "line_of_business": "CGL",
+  "claim_id": "SYN-L2-029",
+  "origin": "reference/test_data/level_2/Packet E/Ground Truth/Level 2 Claim Packet 29 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-07-25",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Loss occurred: landscaper property damage",
+      "source": "art-e9e56c92d45b5bce92d2c1f5e131e2b5",
+      "artifact_date": "2026-07-29",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-e9e56c92d45b5bce92d2c1f5e131e2b5",
+          "artifact_date": "2026-07-29",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-07-27",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "emergency service completed",
+      "source": "art-44d6e43416bf588a9876c12039e8f171",
+      "artifact_date": "2026-07-28",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-44d6e43416bf588a9876c12039e8f171",
+          "artifact_date": "2026-07-28",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-5501b0f8a47b56279b39301ac669e446",
+          "artifact_date": "2026-08-08",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-07-30",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "adjuster inspected",
+      "source": "art-7ecc0a79066556dabdb249857a0bf201",
+      "artifact_date": "2026-08-03",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-7ecc0a79066556dabdb249857a0bf201",
+          "artifact_date": "2026-08-03",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-a1a2acc5e6e15dff92775c5cfe415f90",
+          "artifact_date": "2026-08-07",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-08-03",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "estimate received",
+      "source": "art-b922a059fa3a5d2c913c3dbe475776bb",
+      "artifact_date": "2026-08-06",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-b922a059fa3a5d2c913c3dbe475776bb",
+          "artifact_date": "2026-08-06",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-fea13019d7a355339650fd6aff395f49",
+          "artifact_date": "2026-08-09",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-08-08",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "restoration completed",
+      "source": "art-375b4453f5a05b3d9b5ad154effee0e1",
+      "artifact_date": "2026-08-16",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-375b4453f5a05b3d9b5ad154effee0e1",
+          "artifact_date": "2026-08-16",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-08-15",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": "art-a93f6a3928e55071853060254c53955d",
+      "artifact_date": "2026-08-26",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-a93f6a3928e55071853060254c53955d",
+          "artifact_date": "2026-08-26",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

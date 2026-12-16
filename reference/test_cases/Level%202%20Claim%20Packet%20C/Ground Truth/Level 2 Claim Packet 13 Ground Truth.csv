@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-013,2026-04-04,Loss occurred: deer strike,Referenced,01_First_Notice_of_Loss.pdf,2026-04-10,Personal Auto
+SYN-L2-013,2026-04-06,claim reported,Referenced,02_Adjuster_Diary.csv,2026-04-09,Personal Auto
+SYN-L2-013,2026-04-09,inspection completed,Referenced,03_Insured_Email.docx,2026-04-13,Personal Auto
+SYN-L2-013,2026-04-13,estimate prepared,Referenced,04_Vendor_Work_Order.jpg; 07_Incident_Report.jpg,2026-04-20; 2026-04-22,Personal Auto
+SYN-L2-013,2026-04-18,repairs authorized,Referenced,05_Inspection_Report.txt,2026-04-30,Personal Auto
+SYN-L2-013,2026-04-25,payment issued,Referenced,06_Payment_Advice.txt,2026-04-30,Personal Auto

@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-010,2026-03-14,Loss occurred: cafe smoke damage,Referenced,01_First_Notice_of_Loss.docx,2026-03-17,BOP
+SYN-L2-010,2026-03-16,claim reported,Referenced,02_Adjuster_Diary.jpg,2026-03-24,BOP
+SYN-L2-010,2026-03-19,inspection completed,Referenced,03_Insured_Email.jpg,2026-03-27,BOP
+SYN-L2-010,2026-03-23,estimate prepared,Referenced,04_Vendor_Work_Order.jpg,2026-03-27,BOP
+SYN-L2-010,2026-03-28,repairs authorized,Referenced,05_Inspection_Report.pdf,2026-03-30,BOP
+SYN-L2-010,2026-04-04,payment issued,Referenced,06_Payment_Advice.pdf,2026-04-14,BOP

@@ -1,0 +1,316 @@
+Packet,Claim ID,Event Date,Event,Primary Source,Source Document Date,Extraction Type,Required Source Documents,Dependency Chain
+1,SYN-L4-001,2026-01-13,Loss occurred,01_Notice_of_Loss.pdf,2026-01-14,Explicit,,Loss date stated in notice
+1,SYN-L4-001,2026-01-16,Inspection performed,02_Inspection_Register.csv,2026-01-17,Referenced,,Register states inspection date
+1,SYN-L4-001,2026-01-16,Temporary protective measures installed,03_Adjuster_Review.docx,2026-01-19,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-001-A; inspection register dates INSP-001-A
+1,SYN-L4-001,2026-01-18,Vendor work started,04_Vendor_Work_Order.pdf,2026-01-19,Referenced,,Work order states start date
+1,SYN-L4-001,2026-01-21,Vendor work completed,05_Vendor_Completion_Message.txt,2026-01-23,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-001-B started 2026-01-18; add 3 calendar days
+1,SYN-L4-001,2026-01-26,Claim payment issued,06_Payment_Advice.pdf,2026-01-26,Explicit,,Payment date directly stated
+2,SYN-L4-002,2026-01-21,Loss occurred,01_Notice_of_Loss.pdf,2026-01-22,Explicit,,Loss date stated in notice
+2,SYN-L4-002,2026-01-23,Incident report filed,08_Police_or_Incident_Report.pdf,2026-01-23,Explicit,,Event date in same document
+2,SYN-L4-002,2026-01-23,Insured requested status,07_Insured_Email.docx,2026-01-23,Explicit,,Event date in same document
+2,SYN-L4-002,2026-01-24,Inspection performed,02_Inspection_Register.csv,2026-01-25,Referenced,,Register states inspection date
+2,SYN-L4-002,2026-01-24,Temporary protective measures installed,03_Adjuster_Review.docx,2026-01-27,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-002-A; inspection register dates INSP-002-A
+2,SYN-L4-002,2026-01-26,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-01-26,Explicit,,Event date in same document
+2,SYN-L4-002,2026-01-26,Vendor work started,04_Vendor_Work_Order.pdf,2026-01-27,Referenced,,Work order states start date
+2,SYN-L4-002,2026-01-30,Vendor work completed,05_Vendor_Completion_Message.txt,2026-02-01,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-002-B started 2026-01-26; add 4 calendar days
+2,SYN-L4-002,2026-02-03,Claim payment issued,06_Payment_Advice.pdf,2026-02-03,Explicit,,Payment date directly stated
+3,SYN-L4-003,2026-01-29,Loss occurred,01_Notice_of_Loss.pdf,2026-01-30,Explicit,,Loss date stated in notice
+3,SYN-L4-003,2026-01-31,Incident report filed,08_Police_or_Incident_Report.pdf,2026-01-31,Explicit,,Event date in same document
+3,SYN-L4-003,2026-01-31,Insured requested status,07_Insured_Email.docx,2026-01-31,Explicit,,Event date in same document
+3,SYN-L4-003,2026-02-01,Inspection performed,02_Inspection_Register.csv,2026-02-02,Referenced,,Register states inspection date
+3,SYN-L4-003,2026-02-01,Temporary protective measures installed,03_Adjuster_Review.docx,2026-02-04,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-003-A; inspection register dates INSP-003-A
+3,SYN-L4-003,2026-02-03,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-02-03,Explicit,,Event date in same document
+3,SYN-L4-003,2026-02-03,Vendor work started,04_Vendor_Work_Order.pdf,2026-02-04,Referenced,,Work order states start date
+3,SYN-L4-003,2026-02-05,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-02-05,Explicit,,Event date in same document
+3,SYN-L4-003,2026-02-06,Coverage and documents reviewed,12_Adjuster_Diary.txt,2026-02-06,Explicit,,Event date in same document
+3,SYN-L4-003,2026-02-08,Vendor work completed,05_Vendor_Completion_Message.txt,2026-02-10,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-003-B started 2026-02-03; add 5 calendar days
+3,SYN-L4-003,2026-02-11,Claim payment issued,06_Payment_Advice.pdf,2026-02-11,Explicit,,Payment date directly stated
+3,SYN-L4-003,2026-02-11,Vendor invoice issued,11_Invoice.pdf,2026-02-11,Explicit,,Event date in same document
+4,SYN-L4-004,2026-02-06,Loss occurred,01_Notice_of_Loss.pdf,2026-02-07,Explicit,,Loss date stated in notice
+4,SYN-L4-004,2026-02-08,Insured requested status,07_Insured_Email.docx,2026-02-08,Explicit,,Event date in same document
+4,SYN-L4-004,2026-02-09,Inspection performed,02_Inspection_Register.csv,2026-02-10,Referenced,,Register states inspection date
+4,SYN-L4-004,2026-02-09,Temporary protective measures installed,03_Adjuster_Review.docx,2026-02-12,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-004-A; inspection register dates INSP-004-A
+4,SYN-L4-004,2026-02-11,Vendor work started,04_Vendor_Work_Order.pdf,2026-02-12,Referenced,,Work order states start date
+4,SYN-L4-004,2026-02-13,Vendor work completed,05_Vendor_Completion_Message.txt,2026-02-15,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-004-B started 2026-02-11; add 2 calendar days
+4,SYN-L4-004,2026-02-19,Claim payment issued,06_Payment_Advice.pdf,2026-02-19,Explicit,,Payment date directly stated
+5,SYN-L4-005,2026-02-14,Loss occurred,01_Notice_of_Loss.pdf,2026-02-15,Explicit,,Loss date stated in notice
+5,SYN-L4-005,2026-02-16,Incident report filed,08_Police_or_Incident_Report.pdf,2026-02-16,Explicit,,Event date in same document
+5,SYN-L4-005,2026-02-16,Insured requested status,07_Insured_Email.docx,2026-02-16,Explicit,,Event date in same document
+5,SYN-L4-005,2026-02-17,Inspection performed,02_Inspection_Register.csv,2026-02-18,Referenced,,Register states inspection date
+5,SYN-L4-005,2026-02-17,Temporary protective measures installed,03_Adjuster_Review.docx,2026-02-20,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-005-A; inspection register dates INSP-005-A
+5,SYN-L4-005,2026-02-19,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-02-19,Explicit,,Event date in same document
+5,SYN-L4-005,2026-02-19,Vendor work started,04_Vendor_Work_Order.pdf,2026-02-20,Referenced,,Work order states start date
+5,SYN-L4-005,2026-02-21,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-02-21,Explicit,,Event date in same document
+5,SYN-L4-005,2026-02-22,Coverage and documents reviewed,12_Adjuster_Diary.txt,2026-02-22,Explicit,,Event date in same document
+5,SYN-L4-005,2026-02-22,Vendor work completed,05_Vendor_Completion_Message.txt,2026-02-24,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-005-B started 2026-02-19; add 3 calendar days
+5,SYN-L4-005,2026-02-24,Estimate prepared,13_Estimate.docx,2026-02-24,Explicit,,Event date in same document
+5,SYN-L4-005,2026-02-25,Approval recorded,14_Approval_Register.csv,2026-02-25,Explicit,,Event date in same document
+5,SYN-L4-005,2026-02-25,Vendor invoice issued,11_Invoice.pdf,2026-02-25,Explicit,,Event date in same document
+5,SYN-L4-005,2026-02-27,Claim payment issued,06_Payment_Advice.pdf,2026-02-27,Explicit,,Payment date directly stated
+6,SYN-L4-006,2026-02-22,Loss occurred,01_Notice_of_Loss.pdf,2026-02-23,Explicit,,Loss date stated in notice
+6,SYN-L4-006,2026-02-24,Incident report filed,08_Police_or_Incident_Report.pdf,2026-02-24,Explicit,,Event date in same document
+6,SYN-L4-006,2026-02-24,Insured requested status,07_Insured_Email.docx,2026-02-24,Explicit,,Event date in same document
+6,SYN-L4-006,2026-02-25,Inspection performed,02_Inspection_Register.csv,2026-02-26,Referenced,,Register states inspection date
+6,SYN-L4-006,2026-02-25,Temporary protective measures installed,03_Adjuster_Review.docx,2026-02-28,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-006-A; inspection register dates INSP-006-A
+6,SYN-L4-006,2026-02-27,Vendor work started,04_Vendor_Work_Order.pdf,2026-02-28,Referenced,,Work order states start date
+6,SYN-L4-006,2026-03-03,Vendor work completed,05_Vendor_Completion_Message.txt,2026-03-05,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-006-B started 2026-02-27; add 4 calendar days
+6,SYN-L4-006,2026-03-07,Claim payment issued,06_Payment_Advice.pdf,2026-03-07,Explicit,,Payment date directly stated
+7,SYN-L4-007,2026-03-02,Loss occurred,01_Notice_of_Loss.pdf,2026-03-03,Explicit,,Loss date stated in notice
+7,SYN-L4-007,2026-03-04,Incident report filed,08_Police_or_Incident_Report.pdf,2026-03-04,Explicit,,Event date in same document
+7,SYN-L4-007,2026-03-04,Insured requested status,07_Insured_Email.docx,2026-03-04,Explicit,,Event date in same document
+7,SYN-L4-007,2026-03-05,Inspection performed,02_Inspection_Register.csv,2026-03-06,Referenced,,Register states inspection date
+7,SYN-L4-007,2026-03-05,Temporary protective measures installed,03_Adjuster_Review.docx,2026-03-08,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-007-A; inspection register dates INSP-007-A
+7,SYN-L4-007,2026-03-07,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-03-07,Explicit,,Event date in same document
+7,SYN-L4-007,2026-03-07,Vendor work started,04_Vendor_Work_Order.pdf,2026-03-08,Referenced,,Work order states start date
+7,SYN-L4-007,2026-03-09,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-03-09,Explicit,,Event date in same document
+7,SYN-L4-007,2026-03-12,Vendor work completed,05_Vendor_Completion_Message.txt,2026-03-14,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-007-B started 2026-03-07; add 5 calendar days
+7,SYN-L4-007,2026-03-15,Claim payment issued,06_Payment_Advice.pdf,2026-03-15,Explicit,,Payment date directly stated
+7,SYN-L4-007,2026-03-15,Vendor invoice issued,11_Invoice.pdf,2026-03-15,Explicit,,Event date in same document
+8,SYN-L4-008,2026-03-10,Loss occurred,01_Notice_of_Loss.pdf,2026-03-11,Explicit,,Loss date stated in notice
+8,SYN-L4-008,2026-03-12,Incident report filed,08_Police_or_Incident_Report.pdf,2026-03-12,Explicit,,Event date in same document
+8,SYN-L4-008,2026-03-12,Insured requested status,07_Insured_Email.docx,2026-03-12,Explicit,,Event date in same document
+8,SYN-L4-008,2026-03-13,Inspection performed,02_Inspection_Register.csv,2026-03-14,Referenced,,Register states inspection date
+8,SYN-L4-008,2026-03-13,Temporary protective measures installed,03_Adjuster_Review.docx,2026-03-16,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-008-A; inspection register dates INSP-008-A
+8,SYN-L4-008,2026-03-15,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-03-15,Explicit,,Event date in same document
+8,SYN-L4-008,2026-03-15,Vendor work started,04_Vendor_Work_Order.pdf,2026-03-16,Referenced,,Work order states start date
+8,SYN-L4-008,2026-03-17,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-03-17,Explicit,,Event date in same document
+8,SYN-L4-008,2026-03-17,Vendor work completed,05_Vendor_Completion_Message.txt,2026-03-19,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-008-B started 2026-03-15; add 2 calendar days
+8,SYN-L4-008,2026-03-18,Coverage and documents reviewed,12_Adjuster_Diary.txt,2026-03-18,Explicit,,Event date in same document
+8,SYN-L4-008,2026-03-20,Estimate prepared,13_Estimate.docx,2026-03-20,Explicit,,Event date in same document
+8,SYN-L4-008,2026-03-20,Vendor invoice issued,11_Invoice.pdf,2026-03-20,Explicit,,Event date in same document
+8,SYN-L4-008,2026-03-21,Approval recorded,14_Approval_Register.csv,2026-03-21,Explicit,,Event date in same document
+8,SYN-L4-008,2026-03-23,Claim payment issued,06_Payment_Advice.pdf,2026-03-23,Explicit,,Payment date directly stated
+8,SYN-L4-008,2026-03-25,Closeout correspondence issued,15_Closeout_Letter.pdf,2026-03-25,Explicit,,Event date in same document
+9,SYN-L4-009,2026-03-18,Loss occurred,01_Notice_of_Loss.pdf,2026-03-19,Explicit,,Loss date stated in notice
+9,SYN-L4-009,2026-03-20,Incident report filed,08_Police_or_Incident_Report.pdf,2026-03-20,Explicit,,Event date in same document
+9,SYN-L4-009,2026-03-20,Insured requested status,07_Insured_Email.docx,2026-03-20,Explicit,,Event date in same document
+9,SYN-L4-009,2026-03-21,Inspection performed,02_Inspection_Register.csv,2026-03-22,Referenced,,Register states inspection date
+9,SYN-L4-009,2026-03-21,Temporary protective measures installed,03_Adjuster_Review.docx,2026-03-24,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-009-A; inspection register dates INSP-009-A
+9,SYN-L4-009,2026-03-23,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-03-23,Explicit,,Event date in same document
+9,SYN-L4-009,2026-03-23,Vendor work started,04_Vendor_Work_Order.pdf,2026-03-24,Referenced,,Work order states start date
+9,SYN-L4-009,2026-03-25,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-03-25,Explicit,,Event date in same document
+9,SYN-L4-009,2026-03-26,Vendor work completed,05_Vendor_Completion_Message.txt,2026-03-28,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-009-B started 2026-03-23; add 3 calendar days
+9,SYN-L4-009,2026-03-31,Claim payment issued,06_Payment_Advice.pdf,2026-03-31,Explicit,,Payment date directly stated
+10,SYN-L4-010,2026-03-26,Loss occurred,01_Notice_of_Loss.pdf,2026-03-27,Explicit,,Loss date stated in notice
+10,SYN-L4-010,2026-03-28,Incident report filed,08_Police_or_Incident_Report.pdf,2026-03-28,Explicit,,Event date in same document
+10,SYN-L4-010,2026-03-28,Insured requested status,07_Insured_Email.docx,2026-03-28,Explicit,,Event date in same document
+10,SYN-L4-010,2026-03-29,Inspection performed,02_Inspection_Register.csv,2026-03-30,Referenced,,Register states inspection date
+10,SYN-L4-010,2026-03-29,Temporary protective measures installed,03_Adjuster_Review.docx,2026-04-01,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-010-A; inspection register dates INSP-010-A
+10,SYN-L4-010,2026-03-31,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-03-31,Explicit,,Event date in same document
+10,SYN-L4-010,2026-03-31,Vendor work started,04_Vendor_Work_Order.pdf,2026-04-01,Referenced,,Work order states start date
+10,SYN-L4-010,2026-04-02,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-04-02,Explicit,,Event date in same document
+10,SYN-L4-010,2026-04-03,Coverage and documents reviewed,12_Adjuster_Diary.txt,2026-04-03,Explicit,,Event date in same document
+10,SYN-L4-010,2026-04-04,Vendor work completed,05_Vendor_Completion_Message.txt,2026-04-06,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-010-B started 2026-03-31; add 4 calendar days
+10,SYN-L4-010,2026-04-05,Estimate prepared,13_Estimate.docx,2026-04-05,Explicit,,Event date in same document
+10,SYN-L4-010,2026-04-07,Vendor invoice issued,11_Invoice.pdf,2026-04-07,Explicit,,Event date in same document
+10,SYN-L4-010,2026-04-08,Claim payment issued,06_Payment_Advice.pdf,2026-04-08,Explicit,,Payment date directly stated
+11,SYN-L4-011,2026-04-03,Loss occurred,01_Notice_of_Loss.pdf,2026-04-04,Explicit,,Loss date stated in notice
+11,SYN-L4-011,2026-04-06,Inspection performed,02_Inspection_Register.csv,2026-04-07,Referenced,,Register states inspection date
+11,SYN-L4-011,2026-04-06,Temporary protective measures installed,03_Adjuster_Review.docx,2026-04-09,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-011-A; inspection register dates INSP-011-A
+11,SYN-L4-011,2026-04-08,Vendor work started,04_Vendor_Work_Order.pdf,2026-04-09,Referenced,,Work order states start date
+11,SYN-L4-011,2026-04-13,Vendor work completed,05_Vendor_Completion_Message.txt,2026-04-15,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-011-B started 2026-04-08; add 5 calendar days
+11,SYN-L4-011,2026-04-16,Claim payment issued,06_Payment_Advice.pdf,2026-04-16,Explicit,,Payment date directly stated
+12,SYN-L4-012,2026-04-11,Loss occurred,01_Notice_of_Loss.pdf,2026-04-12,Explicit,,Loss date stated in notice
+12,SYN-L4-012,2026-04-13,Incident report filed,08_Police_or_Incident_Report.pdf,2026-04-13,Explicit,,Event date in same document
+12,SYN-L4-012,2026-04-13,Insured requested status,07_Insured_Email.docx,2026-04-13,Explicit,,Event date in same document
+12,SYN-L4-012,2026-04-14,Inspection performed,02_Inspection_Register.csv,2026-04-15,Referenced,,Register states inspection date
+12,SYN-L4-012,2026-04-14,Temporary protective measures installed,03_Adjuster_Review.docx,2026-04-17,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-012-A; inspection register dates INSP-012-A
+12,SYN-L4-012,2026-04-16,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-04-16,Explicit,,Event date in same document
+12,SYN-L4-012,2026-04-16,Vendor work started,04_Vendor_Work_Order.pdf,2026-04-17,Referenced,,Work order states start date
+12,SYN-L4-012,2026-04-18,Vendor work completed,05_Vendor_Completion_Message.txt,2026-04-20,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-012-B started 2026-04-16; add 2 calendar days
+12,SYN-L4-012,2026-04-24,Claim payment issued,06_Payment_Advice.pdf,2026-04-24,Explicit,,Payment date directly stated
+13,SYN-L4-013,2026-04-19,Loss occurred,01_Notice_of_Loss.pdf,2026-04-20,Explicit,,Loss date stated in notice
+13,SYN-L4-013,2026-04-21,Incident report filed,08_Police_or_Incident_Report.pdf,2026-04-21,Explicit,,Event date in same document
+13,SYN-L4-013,2026-04-21,Insured requested status,07_Insured_Email.docx,2026-04-21,Explicit,,Event date in same document
+13,SYN-L4-013,2026-04-22,Inspection performed,02_Inspection_Register.csv,2026-04-23,Referenced,,Register states inspection date
+13,SYN-L4-013,2026-04-22,Temporary protective measures installed,03_Adjuster_Review.docx,2026-04-25,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-013-A; inspection register dates INSP-013-A
+13,SYN-L4-013,2026-04-24,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-04-24,Explicit,,Event date in same document
+13,SYN-L4-013,2026-04-24,Vendor work started,04_Vendor_Work_Order.pdf,2026-04-25,Referenced,,Work order states start date
+13,SYN-L4-013,2026-04-26,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-04-26,Explicit,,Event date in same document
+13,SYN-L4-013,2026-04-27,Coverage and documents reviewed,12_Adjuster_Diary.txt,2026-04-27,Explicit,,Event date in same document
+13,SYN-L4-013,2026-04-27,Vendor work completed,05_Vendor_Completion_Message.txt,2026-04-29,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-013-B started 2026-04-24; add 3 calendar days
+13,SYN-L4-013,2026-04-30,Vendor invoice issued,11_Invoice.pdf,2026-04-30,Explicit,,Event date in same document
+13,SYN-L4-013,2026-05-02,Claim payment issued,06_Payment_Advice.pdf,2026-05-02,Explicit,,Payment date directly stated
+14,SYN-L4-014,2026-04-27,Loss occurred,01_Notice_of_Loss.pdf,2026-04-28,Explicit,,Loss date stated in notice
+14,SYN-L4-014,2026-04-29,Insured requested status,07_Insured_Email.docx,2026-04-29,Explicit,,Event date in same document
+14,SYN-L4-014,2026-04-30,Inspection performed,02_Inspection_Register.csv,2026-05-01,Referenced,,Register states inspection date
+14,SYN-L4-014,2026-04-30,Temporary protective measures installed,03_Adjuster_Review.docx,2026-05-03,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-014-A; inspection register dates INSP-014-A
+14,SYN-L4-014,2026-05-02,Vendor work started,04_Vendor_Work_Order.pdf,2026-05-03,Referenced,,Work order states start date
+14,SYN-L4-014,2026-05-06,Vendor work completed,05_Vendor_Completion_Message.txt,2026-05-08,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-014-B started 2026-05-02; add 4 calendar days
+14,SYN-L4-014,2026-05-10,Claim payment issued,06_Payment_Advice.pdf,2026-05-10,Explicit,,Payment date directly stated
+15,SYN-L4-015,2026-05-05,Loss occurred,01_Notice_of_Loss.pdf,2026-05-06,Explicit,,Loss date stated in notice
+15,SYN-L4-015,2026-05-07,Incident report filed,08_Police_or_Incident_Report.pdf,2026-05-07,Explicit,,Event date in same document
+15,SYN-L4-015,2026-05-07,Insured requested status,07_Insured_Email.docx,2026-05-07,Explicit,,Event date in same document
+15,SYN-L4-015,2026-05-08,Inspection performed,02_Inspection_Register.csv,2026-05-09,Referenced,,Register states inspection date
+15,SYN-L4-015,2026-05-08,Temporary protective measures installed,03_Adjuster_Review.docx,2026-05-11,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-015-A; inspection register dates INSP-015-A
+15,SYN-L4-015,2026-05-10,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-05-10,Explicit,,Event date in same document
+15,SYN-L4-015,2026-05-10,Vendor work started,04_Vendor_Work_Order.pdf,2026-05-11,Referenced,,Work order states start date
+15,SYN-L4-015,2026-05-12,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-05-12,Explicit,,Event date in same document
+15,SYN-L4-015,2026-05-13,Coverage and documents reviewed,12_Adjuster_Diary.txt,2026-05-13,Explicit,,Event date in same document
+15,SYN-L4-015,2026-05-15,Estimate prepared,13_Estimate.docx,2026-05-15,Explicit,,Event date in same document
+15,SYN-L4-015,2026-05-15,Vendor work completed,05_Vendor_Completion_Message.txt,2026-05-17,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-015-B started 2026-05-10; add 5 calendar days
+15,SYN-L4-015,2026-05-16,Approval recorded,14_Approval_Register.csv,2026-05-16,Explicit,,Event date in same document
+15,SYN-L4-015,2026-05-18,Claim payment issued,06_Payment_Advice.pdf,2026-05-18,Explicit,,Payment date directly stated
+15,SYN-L4-015,2026-05-18,Vendor invoice issued,11_Invoice.pdf,2026-05-18,Explicit,,Event date in same document
+16,SYN-L4-016,2026-05-13,Loss occurred,01_Notice_of_Loss.pdf,2026-05-14,Explicit,,Loss date stated in notice
+16,SYN-L4-016,2026-05-15,Incident report filed,08_Police_or_Incident_Report.pdf,2026-05-15,Explicit,,Event date in same document
+16,SYN-L4-016,2026-05-15,Insured requested status,07_Insured_Email.docx,2026-05-15,Explicit,,Event date in same document
+16,SYN-L4-016,2026-05-16,Inspection performed,02_Inspection_Register.csv,2026-05-17,Referenced,,Register states inspection date
+16,SYN-L4-016,2026-05-16,Temporary protective measures installed,03_Adjuster_Review.docx,2026-05-19,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-016-A; inspection register dates INSP-016-A
+16,SYN-L4-016,2026-05-18,Vendor work started,04_Vendor_Work_Order.pdf,2026-05-19,Referenced,,Work order states start date
+16,SYN-L4-016,2026-05-20,Vendor work completed,05_Vendor_Completion_Message.txt,2026-05-22,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-016-B started 2026-05-18; add 2 calendar days
+16,SYN-L4-016,2026-05-26,Claim payment issued,06_Payment_Advice.pdf,2026-05-26,Explicit,,Payment date directly stated
+17,SYN-L4-017,2026-05-21,Loss occurred,01_Notice_of_Loss.pdf,2026-05-22,Explicit,,Loss date stated in notice
+17,SYN-L4-017,2026-05-23,Incident report filed,08_Police_or_Incident_Report.pdf,2026-05-23,Explicit,,Event date in same document
+17,SYN-L4-017,2026-05-23,Insured requested status,07_Insured_Email.docx,2026-05-23,Explicit,,Event date in same document
+17,SYN-L4-017,2026-05-24,Inspection performed,02_Inspection_Register.csv,2026-05-25,Referenced,,Register states inspection date
+17,SYN-L4-017,2026-05-24,Temporary protective measures installed,03_Adjuster_Review.docx,2026-05-27,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-017-A; inspection register dates INSP-017-A
+17,SYN-L4-017,2026-05-26,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-05-26,Explicit,,Event date in same document
+17,SYN-L4-017,2026-05-26,Vendor work started,04_Vendor_Work_Order.pdf,2026-05-27,Referenced,,Work order states start date
+17,SYN-L4-017,2026-05-28,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-05-28,Explicit,,Event date in same document
+17,SYN-L4-017,2026-05-29,Vendor work completed,05_Vendor_Completion_Message.txt,2026-05-31,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-017-B started 2026-05-26; add 3 calendar days
+17,SYN-L4-017,2026-06-01,Vendor invoice issued,11_Invoice.pdf,2026-06-01,Explicit,,Event date in same document
+17,SYN-L4-017,2026-06-03,Claim payment issued,06_Payment_Advice.pdf,2026-06-03,Explicit,,Payment date directly stated
+18,SYN-L4-018,2026-05-29,Loss occurred,01_Notice_of_Loss.pdf,2026-05-30,Explicit,,Loss date stated in notice
+18,SYN-L4-018,2026-05-31,Incident report filed,08_Police_or_Incident_Report.pdf,2026-05-31,Explicit,,Event date in same document
+18,SYN-L4-018,2026-05-31,Insured requested status,07_Insured_Email.docx,2026-05-31,Explicit,,Event date in same document
+18,SYN-L4-018,2026-06-01,Inspection performed,02_Inspection_Register.csv,2026-06-02,Referenced,,Register states inspection date
+18,SYN-L4-018,2026-06-01,Temporary protective measures installed,03_Adjuster_Review.docx,2026-06-04,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-018-A; inspection register dates INSP-018-A
+18,SYN-L4-018,2026-06-03,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-06-03,Explicit,,Event date in same document
+18,SYN-L4-018,2026-06-03,Vendor work started,04_Vendor_Work_Order.pdf,2026-06-04,Referenced,,Work order states start date
+18,SYN-L4-018,2026-06-05,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-06-05,Explicit,,Event date in same document
+18,SYN-L4-018,2026-06-06,Coverage and documents reviewed,12_Adjuster_Diary.txt,2026-06-06,Explicit,,Event date in same document
+18,SYN-L4-018,2026-06-07,Vendor work completed,05_Vendor_Completion_Message.txt,2026-06-09,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-018-B started 2026-06-03; add 4 calendar days
+18,SYN-L4-018,2026-06-08,Estimate prepared,13_Estimate.docx,2026-06-08,Explicit,,Event date in same document
+18,SYN-L4-018,2026-06-09,Approval recorded,14_Approval_Register.csv,2026-06-09,Explicit,,Event date in same document
+18,SYN-L4-018,2026-06-10,Vendor invoice issued,11_Invoice.pdf,2026-06-10,Explicit,,Event date in same document
+18,SYN-L4-018,2026-06-11,Claim payment issued,06_Payment_Advice.pdf,2026-06-11,Explicit,,Payment date directly stated
+18,SYN-L4-018,2026-06-13,Closeout correspondence issued,15_Closeout_Letter.pdf,2026-06-13,Explicit,,Event date in same document
+19,SYN-L4-019,2026-06-06,Loss occurred,01_Notice_of_Loss.pdf,2026-06-07,Explicit,,Loss date stated in notice
+19,SYN-L4-019,2026-06-08,Incident report filed,08_Police_or_Incident_Report.pdf,2026-06-08,Explicit,,Event date in same document
+19,SYN-L4-019,2026-06-08,Insured requested status,07_Insured_Email.docx,2026-06-08,Explicit,,Event date in same document
+19,SYN-L4-019,2026-06-09,Inspection performed,02_Inspection_Register.csv,2026-06-10,Referenced,,Register states inspection date
+19,SYN-L4-019,2026-06-09,Temporary protective measures installed,03_Adjuster_Review.docx,2026-06-12,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-019-A; inspection register dates INSP-019-A
+19,SYN-L4-019,2026-06-11,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-06-11,Explicit,,Event date in same document
+19,SYN-L4-019,2026-06-11,Vendor work started,04_Vendor_Work_Order.pdf,2026-06-12,Referenced,,Work order states start date
+19,SYN-L4-019,2026-06-13,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-06-13,Explicit,,Event date in same document
+19,SYN-L4-019,2026-06-16,Vendor work completed,05_Vendor_Completion_Message.txt,2026-06-18,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-019-B started 2026-06-11; add 5 calendar days
+19,SYN-L4-019,2026-06-19,Claim payment issued,06_Payment_Advice.pdf,2026-06-19,Explicit,,Payment date directly stated
+20,SYN-L4-020,2026-06-14,Loss occurred,01_Notice_of_Loss.pdf,2026-06-15,Explicit,,Loss date stated in notice
+20,SYN-L4-020,2026-06-16,Incident report filed,08_Police_or_Incident_Report.pdf,2026-06-16,Explicit,,Event date in same document
+20,SYN-L4-020,2026-06-16,Insured requested status,07_Insured_Email.docx,2026-06-16,Explicit,,Event date in same document
+20,SYN-L4-020,2026-06-17,Inspection performed,02_Inspection_Register.csv,2026-06-18,Referenced,,Register states inspection date
+20,SYN-L4-020,2026-06-17,Temporary protective measures installed,03_Adjuster_Review.docx,2026-06-20,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-020-A; inspection register dates INSP-020-A
+20,SYN-L4-020,2026-06-19,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-06-19,Explicit,,Event date in same document
+20,SYN-L4-020,2026-06-19,Vendor work started,04_Vendor_Work_Order.pdf,2026-06-20,Referenced,,Work order states start date
+20,SYN-L4-020,2026-06-21,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-06-21,Explicit,,Event date in same document
+20,SYN-L4-020,2026-06-21,Vendor work completed,05_Vendor_Completion_Message.txt,2026-06-23,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-020-B started 2026-06-19; add 2 calendar days
+20,SYN-L4-020,2026-06-22,Coverage and documents reviewed,12_Adjuster_Diary.txt,2026-06-22,Explicit,,Event date in same document
+20,SYN-L4-020,2026-06-24,Estimate prepared,13_Estimate.docx,2026-06-24,Explicit,,Event date in same document
+20,SYN-L4-020,2026-06-24,Vendor invoice issued,11_Invoice.pdf,2026-06-24,Explicit,,Event date in same document
+20,SYN-L4-020,2026-06-27,Claim payment issued,06_Payment_Advice.pdf,2026-06-27,Explicit,,Payment date directly stated
+21,SYN-L4-021,2026-06-22,Loss occurred,01_Notice_of_Loss.pdf,2026-06-23,Explicit,,Loss date stated in notice
+21,SYN-L4-021,2026-06-25,Inspection performed,02_Inspection_Register.csv,2026-06-26,Referenced,,Register states inspection date
+21,SYN-L4-021,2026-06-25,Temporary protective measures installed,03_Adjuster_Review.docx,2026-06-28,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-021-A; inspection register dates INSP-021-A
+21,SYN-L4-021,2026-06-27,Vendor work started,04_Vendor_Work_Order.pdf,2026-06-28,Referenced,,Work order states start date
+21,SYN-L4-021,2026-06-30,Vendor work completed,05_Vendor_Completion_Message.txt,2026-07-02,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-021-B started 2026-06-27; add 3 calendar days
+21,SYN-L4-021,2026-07-05,Claim payment issued,06_Payment_Advice.pdf,2026-07-05,Explicit,,Payment date directly stated
+22,SYN-L4-022,2026-06-30,Loss occurred,01_Notice_of_Loss.pdf,2026-07-01,Explicit,,Loss date stated in notice
+22,SYN-L4-022,2026-07-02,Incident report filed,08_Police_or_Incident_Report.pdf,2026-07-02,Explicit,,Event date in same document
+22,SYN-L4-022,2026-07-02,Insured requested status,07_Insured_Email.docx,2026-07-02,Explicit,,Event date in same document
+22,SYN-L4-022,2026-07-03,Inspection performed,02_Inspection_Register.csv,2026-07-04,Referenced,,Register states inspection date
+22,SYN-L4-022,2026-07-03,Temporary protective measures installed,03_Adjuster_Review.docx,2026-07-06,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-022-A; inspection register dates INSP-022-A
+22,SYN-L4-022,2026-07-05,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-07-05,Explicit,,Event date in same document
+22,SYN-L4-022,2026-07-05,Vendor work started,04_Vendor_Work_Order.pdf,2026-07-06,Referenced,,Work order states start date
+22,SYN-L4-022,2026-07-09,Vendor work completed,05_Vendor_Completion_Message.txt,2026-07-11,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-022-B started 2026-07-05; add 4 calendar days
+22,SYN-L4-022,2026-07-13,Claim payment issued,06_Payment_Advice.pdf,2026-07-13,Explicit,,Payment date directly stated
+23,SYN-L4-023,2026-07-08,Loss occurred,01_Notice_of_Loss.pdf,2026-07-09,Explicit,,Loss date stated in notice
+23,SYN-L4-023,2026-07-10,Incident report filed,08_Police_or_Incident_Report.pdf,2026-07-10,Explicit,,Event date in same document
+23,SYN-L4-023,2026-07-10,Insured requested status,07_Insured_Email.docx,2026-07-10,Explicit,,Event date in same document
+23,SYN-L4-023,2026-07-11,Inspection performed,02_Inspection_Register.csv,2026-07-12,Referenced,,Register states inspection date
+23,SYN-L4-023,2026-07-11,Temporary protective measures installed,03_Adjuster_Review.docx,2026-07-14,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-023-A; inspection register dates INSP-023-A
+23,SYN-L4-023,2026-07-13,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-07-13,Explicit,,Event date in same document
+23,SYN-L4-023,2026-07-13,Vendor work started,04_Vendor_Work_Order.pdf,2026-07-14,Referenced,,Work order states start date
+23,SYN-L4-023,2026-07-15,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-07-15,Explicit,,Event date in same document
+23,SYN-L4-023,2026-07-16,Coverage and documents reviewed,12_Adjuster_Diary.txt,2026-07-16,Explicit,,Event date in same document
+23,SYN-L4-023,2026-07-18,Vendor work completed,05_Vendor_Completion_Message.txt,2026-07-20,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-023-B started 2026-07-13; add 5 calendar days
+23,SYN-L4-023,2026-07-21,Claim payment issued,06_Payment_Advice.pdf,2026-07-21,Explicit,,Payment date directly stated
+23,SYN-L4-023,2026-07-21,Vendor invoice issued,11_Invoice.pdf,2026-07-21,Explicit,,Event date in same document
+24,SYN-L4-024,2026-07-16,Loss occurred,01_Notice_of_Loss.pdf,2026-07-17,Explicit,,Loss date stated in notice
+24,SYN-L4-024,2026-07-18,Insured requested status,07_Insured_Email.docx,2026-07-18,Explicit,,Event date in same document
+24,SYN-L4-024,2026-07-19,Inspection performed,02_Inspection_Register.csv,2026-07-20,Referenced,,Register states inspection date
+24,SYN-L4-024,2026-07-19,Temporary protective measures installed,03_Adjuster_Review.docx,2026-07-22,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-024-A; inspection register dates INSP-024-A
+24,SYN-L4-024,2026-07-21,Vendor work started,04_Vendor_Work_Order.pdf,2026-07-22,Referenced,,Work order states start date
+24,SYN-L4-024,2026-07-23,Vendor work completed,05_Vendor_Completion_Message.txt,2026-07-25,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-024-B started 2026-07-21; add 2 calendar days
+24,SYN-L4-024,2026-07-29,Claim payment issued,06_Payment_Advice.pdf,2026-07-29,Explicit,,Payment date directly stated
+25,SYN-L4-025,2026-07-24,Loss occurred,01_Notice_of_Loss.pdf,2026-07-25,Explicit,,Loss date stated in notice
+25,SYN-L4-025,2026-07-26,Incident report filed,08_Police_or_Incident_Report.pdf,2026-07-26,Explicit,,Event date in same document
+25,SYN-L4-025,2026-07-26,Insured requested status,07_Insured_Email.docx,2026-07-26,Explicit,,Event date in same document
+25,SYN-L4-025,2026-07-27,Inspection performed,02_Inspection_Register.csv,2026-07-28,Referenced,,Register states inspection date
+25,SYN-L4-025,2026-07-27,Temporary protective measures installed,03_Adjuster_Review.docx,2026-07-30,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-025-A; inspection register dates INSP-025-A
+25,SYN-L4-025,2026-07-29,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-07-29,Explicit,,Event date in same document
+25,SYN-L4-025,2026-07-29,Vendor work started,04_Vendor_Work_Order.pdf,2026-07-30,Referenced,,Work order states start date
+25,SYN-L4-025,2026-07-31,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-07-31,Explicit,,Event date in same document
+25,SYN-L4-025,2026-08-01,Coverage and documents reviewed,12_Adjuster_Diary.txt,2026-08-01,Explicit,,Event date in same document
+25,SYN-L4-025,2026-08-01,Vendor work completed,05_Vendor_Completion_Message.txt,2026-08-03,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-025-B started 2026-07-29; add 3 calendar days
+25,SYN-L4-025,2026-08-03,Estimate prepared,13_Estimate.docx,2026-08-03,Explicit,,Event date in same document
+25,SYN-L4-025,2026-08-04,Approval recorded,14_Approval_Register.csv,2026-08-04,Explicit,,Event date in same document
+25,SYN-L4-025,2026-08-04,Vendor invoice issued,11_Invoice.pdf,2026-08-04,Explicit,,Event date in same document
+25,SYN-L4-025,2026-08-06,Claim payment issued,06_Payment_Advice.pdf,2026-08-06,Explicit,,Payment date directly stated
+26,SYN-L4-026,2026-08-01,Loss occurred,01_Notice_of_Loss.pdf,2026-08-02,Explicit,,Loss date stated in notice
+26,SYN-L4-026,2026-08-03,Incident report filed,08_Police_or_Incident_Report.pdf,2026-08-03,Explicit,,Event date in same document
+26,SYN-L4-026,2026-08-03,Insured requested status,07_Insured_Email.docx,2026-08-03,Explicit,,Event date in same document
+26,SYN-L4-026,2026-08-04,Inspection performed,02_Inspection_Register.csv,2026-08-05,Referenced,,Register states inspection date
+26,SYN-L4-026,2026-08-04,Temporary protective measures installed,03_Adjuster_Review.docx,2026-08-07,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-026-A; inspection register dates INSP-026-A
+26,SYN-L4-026,2026-08-06,Vendor work started,04_Vendor_Work_Order.pdf,2026-08-07,Referenced,,Work order states start date
+26,SYN-L4-026,2026-08-10,Vendor work completed,05_Vendor_Completion_Message.txt,2026-08-12,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-026-B started 2026-08-06; add 4 calendar days
+26,SYN-L4-026,2026-08-14,Claim payment issued,06_Payment_Advice.pdf,2026-08-14,Explicit,,Payment date directly stated
+27,SYN-L4-027,2026-08-09,Loss occurred,01_Notice_of_Loss.pdf,2026-08-10,Explicit,,Loss date stated in notice
+27,SYN-L4-027,2026-08-11,Incident report filed,08_Police_or_Incident_Report.pdf,2026-08-11,Explicit,,Event date in same document
+27,SYN-L4-027,2026-08-11,Insured requested status,07_Insured_Email.docx,2026-08-11,Explicit,,Event date in same document
+27,SYN-L4-027,2026-08-12,Inspection performed,02_Inspection_Register.csv,2026-08-13,Referenced,,Register states inspection date
+27,SYN-L4-027,2026-08-12,Temporary protective measures installed,03_Adjuster_Review.docx,2026-08-15,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-027-A; inspection register dates INSP-027-A
+27,SYN-L4-027,2026-08-14,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-08-14,Explicit,,Event date in same document
+27,SYN-L4-027,2026-08-14,Vendor work started,04_Vendor_Work_Order.pdf,2026-08-15,Referenced,,Work order states start date
+27,SYN-L4-027,2026-08-16,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-08-16,Explicit,,Event date in same document
+27,SYN-L4-027,2026-08-19,Vendor work completed,05_Vendor_Completion_Message.txt,2026-08-21,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-027-B started 2026-08-14; add 5 calendar days
+27,SYN-L4-027,2026-08-22,Claim payment issued,06_Payment_Advice.pdf,2026-08-22,Explicit,,Payment date directly stated
+27,SYN-L4-027,2026-08-22,Vendor invoice issued,11_Invoice.pdf,2026-08-22,Explicit,,Event date in same document
+28,SYN-L4-028,2026-08-17,Loss occurred,01_Notice_of_Loss.pdf,2026-08-18,Explicit,,Loss date stated in notice
+28,SYN-L4-028,2026-08-19,Incident report filed,08_Police_or_Incident_Report.pdf,2026-08-19,Explicit,,Event date in same document
+28,SYN-L4-028,2026-08-19,Insured requested status,07_Insured_Email.docx,2026-08-19,Explicit,,Event date in same document
+28,SYN-L4-028,2026-08-20,Inspection performed,02_Inspection_Register.csv,2026-08-21,Referenced,,Register states inspection date
+28,SYN-L4-028,2026-08-20,Temporary protective measures installed,03_Adjuster_Review.docx,2026-08-23,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-028-A; inspection register dates INSP-028-A
+28,SYN-L4-028,2026-08-22,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-08-22,Explicit,,Event date in same document
+28,SYN-L4-028,2026-08-22,Vendor work started,04_Vendor_Work_Order.pdf,2026-08-23,Referenced,,Work order states start date
+28,SYN-L4-028,2026-08-24,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-08-24,Explicit,,Event date in same document
+28,SYN-L4-028,2026-08-24,Vendor work completed,05_Vendor_Completion_Message.txt,2026-08-26,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-028-B started 2026-08-22; add 2 calendar days
+28,SYN-L4-028,2026-08-25,Coverage and documents reviewed,12_Adjuster_Diary.txt,2026-08-25,Explicit,,Event date in same document
+28,SYN-L4-028,2026-08-27,Estimate prepared,13_Estimate.docx,2026-08-27,Explicit,,Event date in same document
+28,SYN-L4-028,2026-08-27,Vendor invoice issued,11_Invoice.pdf,2026-08-27,Explicit,,Event date in same document
+28,SYN-L4-028,2026-08-28,Approval recorded,14_Approval_Register.csv,2026-08-28,Explicit,,Event date in same document
+28,SYN-L4-028,2026-08-30,Claim payment issued,06_Payment_Advice.pdf,2026-08-30,Explicit,,Payment date directly stated
+28,SYN-L4-028,2026-09-01,Closeout correspondence issued,15_Closeout_Letter.pdf,2026-09-01,Explicit,,Event date in same document
+29,SYN-L4-029,2026-08-25,Loss occurred,01_Notice_of_Loss.pdf,2026-08-26,Explicit,,Loss date stated in notice
+29,SYN-L4-029,2026-08-27,Incident report filed,08_Police_or_Incident_Report.pdf,2026-08-27,Explicit,,Event date in same document
+29,SYN-L4-029,2026-08-27,Insured requested status,07_Insured_Email.docx,2026-08-27,Explicit,,Event date in same document
+29,SYN-L4-029,2026-08-28,Inspection performed,02_Inspection_Register.csv,2026-08-29,Referenced,,Register states inspection date
+29,SYN-L4-029,2026-08-28,Temporary protective measures installed,03_Adjuster_Review.docx,2026-08-31,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-029-A; inspection register dates INSP-029-A
+29,SYN-L4-029,2026-08-30,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-08-30,Explicit,,Event date in same document
+29,SYN-L4-029,2026-08-30,Vendor work started,04_Vendor_Work_Order.pdf,2026-08-31,Referenced,,Work order states start date
+29,SYN-L4-029,2026-09-01,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-09-01,Explicit,,Event date in same document
+29,SYN-L4-029,2026-09-02,Vendor work completed,05_Vendor_Completion_Message.txt,2026-09-04,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-029-B started 2026-08-30; add 3 calendar days
+29,SYN-L4-029,2026-09-07,Claim payment issued,06_Payment_Advice.pdf,2026-09-07,Explicit,,Payment date directly stated
+30,SYN-L4-030,2026-09-02,Loss occurred,01_Notice_of_Loss.pdf,2026-09-03,Explicit,,Loss date stated in notice
+30,SYN-L4-030,2026-09-04,Incident report filed,08_Police_or_Incident_Report.pdf,2026-09-04,Explicit,,Event date in same document
+30,SYN-L4-030,2026-09-04,Insured requested status,07_Insured_Email.docx,2026-09-04,Explicit,,Event date in same document
+30,SYN-L4-030,2026-09-05,Inspection performed,02_Inspection_Register.csv,2026-09-06,Referenced,,Register states inspection date
+30,SYN-L4-030,2026-09-05,Temporary protective measures installed,03_Adjuster_Review.docx,2026-09-08,Cross-artifact,03_Adjuster_Review.docx + 02_Inspection_Register.csv,Event occurred on same day as INSP-030-A; inspection register dates INSP-030-A
+30,SYN-L4-030,2026-09-07,Photos cataloged,09_Contractor_Photo_Sheet.jpg,2026-09-07,Explicit,,Event date in same document
+30,SYN-L4-030,2026-09-07,Vendor work started,04_Vendor_Work_Order.pdf,2026-09-08,Referenced,,Work order states start date
+30,SYN-L4-030,2026-09-09,Claimant or insured contacted,10_Claimant_Contact_Log.csv,2026-09-09,Explicit,,Event date in same document
+30,SYN-L4-030,2026-09-10,Coverage and documents reviewed,12_Adjuster_Diary.txt,2026-09-10,Explicit,,Event date in same document
+30,SYN-L4-030,2026-09-11,Vendor work completed,05_Vendor_Completion_Message.txt,2026-09-13,Cross-artifact,05_Vendor_Completion_Message.txt + 04_Vendor_Work_Order.pdf,Work order WO-030-B started 2026-09-07; add 4 calendar days
+30,SYN-L4-030,2026-09-12,Estimate prepared,13_Estimate.docx,2026-09-12,Explicit,,Event date in same document
+30,SYN-L4-030,2026-09-14,Vendor invoice issued,11_Invoice.pdf,2026-09-14,Explicit,,Event date in same document
+30,SYN-L4-030,2026-09-15,Claim payment issued,06_Payment_Advice.pdf,2026-09-15,Explicit,,Payment date directly stated

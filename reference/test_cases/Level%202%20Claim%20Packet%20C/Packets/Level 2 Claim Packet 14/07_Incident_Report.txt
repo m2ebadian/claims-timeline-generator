@@ -1,0 +1,7 @@
+Incident Report
+
+Claim: SYN-L2-014
+Policy line: Homeowners
+Loss category: basement sewer backup
+Document date: April 25, 2026
+Event referenced: Estimate received on April 20, 2026. 

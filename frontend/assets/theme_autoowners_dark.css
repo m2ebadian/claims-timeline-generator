@@ -1,0 +1,135 @@
+/* Dark mode for the Auto-Owners theme. shared.inject_styles always loads it after theme_autoowners.css
+   (shared.DARK_THEMES), and every rule sits inside one block that only applies while the "Dark mode"
+   switch (key ui-dark-mode, so class st-key-ui-dark-mode) is checked. The browser applies it the moment
+   the switch flips, without waiting for Streamlit's rerun. Uses CSS nesting (Edge / Chrome 120+).
+   Streamlit starts with the light palette from the --theme.* flags, so its own widgets
+   (inputs, selects, tabs, expanders, alerts, dialogs) are restyled by data-testid / role.
+   Re-check those selectors after a Streamlit upgrade. */
+
+body:has(.st-key-ui-dark-mode input:checked) {
+    & {
+        --ao-navy: #0a3c66;
+        --ao-blue: #5aa9e6;
+        --ao-sky: #2b5d87;
+        --ao-mist: #12304d;
+        --text: #e6eef6;
+        --muted: #9fb3c8;
+        --faint: rgba(230, 238, 246, 0.06);
+        --line: #2a4361;
+        --warn: #e3a65c;
+        --ok: #8cc47a;
+        --bad: #ef8a95;
+        --surface: #12263c;
+        --surface-2: #0f2033;
+        --page: #0b1a2b;
+    }
+
+    /* page and text */
+    .stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"], [data-testid="stBottomBlockContainer"] {
+        background: var(--page) !important; color: var(--text); }
+    [data-testid="stHeader"] { background: transparent !important; }
+    [data-testid="stHeader"] :is(button, svg, span) { color: var(--text) !important; }
+    /* no .stApp scope: a dialog renders on document.body, outside .stApp, so its labels and hints
+       would keep the light palette's dark text */
+    :is(p, li, label, h1, h2, h3, h4, small, [data-testid="stMarkdownContainer"],
+        [data-testid="stWidgetLabel"], [data-testid="stCaptionContainer"]) { color: var(--text); }
+    [data-testid="stCaptionContainer"] p { color: var(--muted); }
+    .stApp h1, .stApp h2, .stApp h3, .page-title, .day-name, .stat-value, .pic-label { color: #ffffff; }
+    .eyebrow { color: var(--ao-blue); }
+
+    /* sidebar: a deeper navy than the page */
+    [data-testid="stSidebar"] { background-color: var(--ao-navy); border-right: 1px solid var(--line); }
+
+    /* the TL logo */
+    .logo { background: var(--ao-blue); color: #0b1a2b !important; }
+    .logo:hover { background: #8cc4ef; }
+
+    /* inputs, selects and their menus. Streamlit 1.67 builds these with React Aria:
+       the box of a text input is stTextInputRootElement, a selectbox's box is its [role="group"]. */
+    :is([data-testid="stTextInputRootElement"], [data-testid="stTextAreaRootElement"],
+        [data-testid="stNumberInputContainer"], [data-testid="stSelectbox"] [role="group"],
+        [data-testid="stMultiSelect"] [role="group"], [data-testid="stDateInput"] [role="group"]) {
+        background: var(--surface) !important; border-color: var(--line) !important; }
+    :is(input, textarea) { color: var(--text) !important; -webkit-text-fill-color: var(--text) !important;
+                           caret-color: var(--text); background: transparent !important; }
+    :is(input, textarea)::placeholder { color: var(--muted) !important; -webkit-text-fill-color: var(--muted) !important; }
+    [data-testid="stTextInputIcon"], [data-testid="stSelectbox"] button svg { color: var(--muted) !important; }
+    /* the open menu of a selectbox */
+    [role="listbox"] { background: var(--surface) !important; border-color: var(--line) !important; }
+    [role="listbox"] [role="option"] { color: var(--text) !important; }
+    [role="listbox"] [role="option"]:is(:hover, [data-focused], [aria-selected="true"]) { background: var(--ao-mist) !important; }
+    /* switches and checkboxes: the track or box is the first div inside the label; give the unticked one a visible colour */
+    .stApp label:has(input[type="checkbox"]:not(:checked)) > div:first-of-type { background: #3a5573 !important;
+                                                                                border-color: #5d7a99 !important; }
+    /* the "?" help icons */
+    [data-testid="stTooltipHoverTarget"] svg, [data-testid="stTooltipIcon"] svg { color: var(--muted) !important;
+                                                                                   fill: var(--muted) !important; }
+    [data-testid="stSliderThumbValue"], [data-testid="stSliderTickBarMin"], [data-testid="stSliderTickBarMax"] {
+        color: var(--text) !important; }
+
+    /* buttons */
+    [data-testid="stBaseButton-primary"] { background: #0068b3 !important; border-color: #0068b3 !important; }
+    [data-testid="stBaseButton-primary"]:hover { background: #1f82cc !important; border-color: #1f82cc !important; }
+    [data-testid="stBaseButton-secondary"], [data-testid="stPopoverButton"], [data-testid="stDownloadButton"] button {
+        background: transparent !important; border-color: var(--ao-blue) !important; color: var(--text) !important; }
+    [data-testid="stBaseButton-secondary"]:hover, [data-testid="stPopoverButton"]:hover {
+        background: rgba(90, 169, 230, 0.12) !important; }
+    [data-testid="stBaseButton-secondary"] :is(p, span), [data-testid="stPopoverButton"] :is(p, span) { color: var(--text) !important; }
+    [data-testid="stBaseButton-secondary"]:disabled { opacity: 0.45; }
+
+    /* tabs, expanders, containers, alerts, dialogs */
+    .stTabs [data-baseweb="tab-list"] { border-bottom-color: var(--line) !important; }
+    .stTabs [data-baseweb="tab"] p { color: var(--muted) !important; }
+    .stTabs [aria-selected="true"] p { color: #ffffff !important; }
+    .stTabs [data-baseweb="tab-border"] { background-color: var(--line) !important; }
+    [data-testid="stExpander"] details { background: var(--surface) !important; border-color: var(--line) !important; }
+    /* the summary has its own background from the light palette, which painted a light bar over the details */
+    [data-testid="stExpander"] summary { background: var(--surface) !important; }
+    [data-testid="stExpander"] summary :is(p, span, div, svg) { color: var(--text) !important; fill: var(--text); }
+    [data-testid="stExpander"] summary:hover { background: var(--ao-mist) !important; }
+    /* a bordered st.container paints stVerticalBlock itself (1.67 has no BorderWrapper testid);
+       unbordered blocks have border-style none, so only border=True containers change */
+    [data-testid="stVerticalBlock"] { border-color: #3d5a7a !important; }
+    /* a warning's translucent blue blended into navy; amber with dark text pops. Other alerts keep
+       the old tint so an error still reads as one. */
+    [data-testid="stAlertContainer"] { background: rgba(90, 169, 230, 0.12) !important; color: var(--text) !important; }
+    [data-testid="stAlertContainer"] :is(p, div, span) { color: var(--text) !important; }
+    [data-testid="stAlertContainer"]:has([data-testid="stAlertContentWarning"]) {
+        background: var(--warn) !important; color: #1a1204 !important; }
+    [data-testid="stAlertContainer"]:has([data-testid="stAlertContentWarning"]) :is(p, div, span, svg) {
+        color: #1a1204 !important; fill: #1a1204 !important; }
+    /* the toast keeps the light palette's light background while the rules above turn its text light;
+       paint it like a warning so it reads as one */
+    [data-testid="stToast"] { background: var(--warn) !important; }
+    [data-testid="stToast"] * { color: #1a1204 !important; fill: #1a1204 !important; }
+    [role="dialog"] { background: var(--surface) !important; color: var(--text) !important; }
+    [data-testid="stFileUploaderDropzone"] { background: var(--surface) !important; border-color: var(--ao-blue) !important; }
+    [data-testid="stFileUploaderDropzone"] :is(span, small, div) { color: var(--text) !important; }
+    .stApp hr { border-color: var(--line) !important; }
+    [data-testid="stJson"], .stApp pre, .stApp code { background: var(--surface-2) !important; color: var(--text) !important; }
+
+    /* our own cards and tags */
+    .stat { background: var(--surface); border-color: var(--line); box-shadow: none; }
+    .mode { background: var(--surface); border-color: var(--line); }
+    .mode b, .event-meta b { color: #ffffff; }
+    .pill { color: color-mix(in srgb, var(--c) 45%, #ffffff); background: color-mix(in srgb, var(--c) 28%, transparent);
+            border-color: color-mix(in srgb, var(--c) 60%, transparent); }
+    .chip { border-color: var(--line); color: var(--muted); }
+    .chip.decision { color: var(--text); }
+    .chip.decision-edited { border-color: var(--ao-blue); color: var(--ao-blue); }
+    .day { border-bottom-color: var(--line); }
+
+    /* evidence: dark paper, blue highlight */
+    .evidence-text { background: var(--surface-2); border-color: var(--line); color: var(--text); }
+    .evidence-mark { background: rgba(90, 169, 230, 0.32); color: #ffffff; box-shadow: inset 0 -2px 0 var(--ao-blue); }
+    .evidence-quote { background: var(--ao-mist); border-left-color: var(--ao-blue); color: var(--text); }
+    a.doc-link { color: var(--ao-blue) !important; }
+
+    /* picture */
+    .pic-track::before { background: var(--line); }
+    .pic-dot { background: var(--page); border-color: var(--ao-blue); }
+    .pic-card { background: var(--surface); border-color: var(--line); }
+    .pic-card:hover { background: var(--ao-mist); border-color: var(--ao-blue); }
+    .pic-card.problem { background: rgba(239, 138, 149, 0.10); }
+    .pic-quote div { color: var(--text); }
+}

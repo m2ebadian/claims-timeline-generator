@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-a8dc12b5473550f9a169b854abb37ade",
+  "level": 2,
+  "line_of_business": "BOP",
+  "claim_id": "SYN-L2-010",
+  "origin": "reference/test_data/level_2/Packet B/Ground Truth/Level 2 Claim Packet 10 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-03-14",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Loss occurred: cafe smoke damage",
+      "source": "art-6c726c06b91b5b98b0dc5076916563cd",
+      "artifact_date": "2026-03-17",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-6c726c06b91b5b98b0dc5076916563cd",
+          "artifact_date": "2026-03-17",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-03-16",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "claim reported",
+      "source": "art-7a5cfb4ecc23524b84706d593203ba82",
+      "artifact_date": "2026-03-24",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-7a5cfb4ecc23524b84706d593203ba82",
+          "artifact_date": "2026-03-24",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-03-19",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "inspection completed",
+      "source": "art-69190ae3dc28537b86327e8c1bd39d13",
+      "artifact_date": "2026-03-27",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-69190ae3dc28537b86327e8c1bd39d13",
+          "artifact_date": "2026-03-27",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-03-23",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "estimate prepared",
+      "source": "art-296b0f2998c25c42b92df7942636490a",
+      "artifact_date": "2026-03-27",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-296b0f2998c25c42b92df7942636490a",
+          "artifact_date": "2026-03-27",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-03-28",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "repairs authorized",
+      "source": "art-59639775e4c85dfaa36cedcfe8fdfdb5",
+      "artifact_date": "2026-03-30",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-59639775e4c85dfaa36cedcfe8fdfdb5",
+          "artifact_date": "2026-03-30",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-04-04",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": "art-7ab26aca763c5319883bf58a9ad61b73",
+      "artifact_date": "2026-04-14",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-7ab26aca763c5319883bf58a9ad61b73",
+          "artifact_date": "2026-04-14",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

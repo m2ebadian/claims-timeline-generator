@@ -1,0 +1,8 @@
+Incident Report
+
+Claim: SYN-L2-011
+Policy line: CGL
+Loss category: contractor damaged customer flooring
+Document date: April 16, 2026
+Event referenced: Restoration completed on April 04, 2026. 
+Additional file history: Loss occurred: contractor damaged customer flooring on March 21, 2026.

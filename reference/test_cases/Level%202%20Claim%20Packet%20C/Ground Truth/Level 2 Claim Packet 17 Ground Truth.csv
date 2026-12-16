@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-017,2026-05-02,Loss occurred: restaurant scald injury,Referenced,01_First_Notice_of_Loss.docx; 07_Incident_Report.txt; 10_Recorded_Call_Summary.csv; 13_Field_Note.pdf,2026-05-05; 2026-05-14; 2026-05-07; 2026-05-26,CGL
+SYN-L2-017,2026-05-04,emergency service completed,Referenced,02_Adjuster_Diary.docx; 15_Followup_Message.docx,2026-05-11; 2026-05-16,CGL
+SYN-L2-017,2026-05-07,adjuster inspected,Referenced,03_Insured_Email.pdf; 07_Incident_Report.txt; 08_Contractor_Letter.docx; 10_Recorded_Call_Summary.csv; 11_Repair_Update.docx,2026-05-17; 2026-05-14; 2026-05-19; 2026-05-07; 2026-05-13,CGL
+SYN-L2-017,2026-05-11,estimate received,Referenced,04_Vendor_Work_Order.txt; 12_Third_Party_Letter.jpg; 14_Claim_Activity.pdf,2026-05-18; 2026-05-17; 2026-05-13,CGL
+SYN-L2-017,2026-05-16,restoration completed,Referenced,05_Inspection_Report.docx; 09_Service_Invoice.docx; 13_Field_Note.pdf,2026-05-19; 2026-05-18; 2026-05-26,CGL
+SYN-L2-017,2026-05-23,payment issued,Referenced,06_Payment_Advice.txt,2026-05-27,CGL

@@ -1,0 +1,8 @@
+Claim: SYN-L4-013
+Policy line: Commercial Auto
+Loss description: fleet vehicle windshield damage
+Record date: April 29, 2026
+
+RE: WO-013-B
+Work for WO-013-B was completed 3 calendar days after the start date recorded on the work order.
+The completion message does not separately list the completion date.

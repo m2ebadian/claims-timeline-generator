@@ -1,0 +1,7 @@
+Adjuster Diary
+
+Claim: SYN-L2-023
+Policy line: CGL
+Loss category: visitor trip hazard
+Document date: June 21, 2026
+Event referenced: Emergency service completed on June 15, 2026. 

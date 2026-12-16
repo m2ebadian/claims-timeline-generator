@@ -1,0 +1,7 @@
+Repair Update
+
+Claim: SYN-L2-028
+Policy line: BOP
+Loss category: bookstore storefront impact
+Document date: July 28, 2026
+Event referenced: Claim reported on July 20, 2026. 

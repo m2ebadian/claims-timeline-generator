@@ -1,0 +1,83 @@
+{
+  "case": "L3_packet_21",
+  "claim_id": "SYN-L3-021-2026",
+  "level": 3,
+  "line": "Commercial Auto",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 21 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-05-29",
+      "event_type": "loss",
+      "summary": "bus collision",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-21",
+      "ao_event_label": "bus collision"
+    },
+    {
+      "event_date": "2026-05-29",
+      "event_type": "contact",
+      "summary": "route supervisor notice",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-05-21",
+      "ao_event_label": "route supervisor notice"
+    },
+    {
+      "event_date": "2026-05-29",
+      "event_type": "other",
+      "summary": "incident report",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-26",
+      "ao_event_label": "incident report",
+      "date_text": "four days ago"
+    },
+    {
+      "event_date": "2026-05-29",
+      "event_type": "contact",
+      "summary": "passenger statements",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-29",
+      "ao_event_label": "passenger statements"
+    },
+    {
+      "event_date": "2026-05-29",
+      "event_type": "repair",
+      "summary": "mirror replacement",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-30",
+      "ao_event_label": "mirror replacement",
+      "date_text": "four days ago"
+    },
+    {
+      "event_date": "2026-05-29",
+      "event_type": "decision",
+      "summary": "claim review",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-05-29",
+      "ao_event_label": "claim review"
+    }
+  ]
+}

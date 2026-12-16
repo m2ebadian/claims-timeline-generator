@@ -1,0 +1,471 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-e509ad6d9e705845b51ca65369f64122",
+  "level": 1,
+  "line_of_business": "Personal Auto",
+  "claim_id": "SYN-AUTO-004",
+  "origin": "reference/test_data/level_1/answer_keys/auto_claims/auto_claim_04.json (hand-written by Mint Menakanit; converted by eval/import_mint_keys.py)",
+  "events": [
+    {
+      "event_id": "auto_claim_12-01",
+      "event_date": "2026-08-12",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Insured's Subaru and claimant's Honda collided in intersection",
+      "source": "art-f45b79946856539baf83e1c6993e21d0",
+      "artifact_date": null,
+      "source_excerpt": "Crash Date: August 12, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-f45b79946856539baf83e1c6993e21d0",
+          "artifact_date": null,
+          "excerpt": "Crash Date: August 12, 2026."
+        },
+        {
+          "artifact_id": "art-c0e37ae288355542b95b18157a1fccb8",
+          "artifact_date": null,
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-7f8970967216552580972288eadbfda4",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-02",
+      "event_date": "2026-08-12",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Officer Ortiz arrived at scene",
+      "source": "art-f45b79946856539baf83e1c6993e21d0",
+      "artifact_date": null,
+      "source_excerpt": "Officer Lena Ortiz arrived at the scene on August 12, 2026 at 4:55 PM.",
+      "evidence": [
+        {
+          "artifact_id": "art-f45b79946856539baf83e1c6993e21d0",
+          "artifact_date": null,
+          "excerpt": "Officer Lena Ortiz arrived at the scene on August 12, 2026 at 4:55 PM."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-03",
+      "event_date": "2026-08-12",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Witness gave statement to police at scene",
+      "source": "art-f45b79946856539baf83e1c6993e21d0",
+      "artifact_date": null,
+      "source_excerpt": "Witness Morgan Price provided a statement to Officer Ortiz on August 12, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-f45b79946856539baf83e1c6993e21d0",
+          "artifact_date": null,
+          "excerpt": "Witness Morgan Price provided a statement to Officer Ortiz on August 12, 2026."
+        },
+        {
+          "artifact_id": "art-7f8970967216552580972288eadbfda4",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-04",
+      "event_date": "2026-08-13",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Claim reported",
+      "source": "art-c0e37ae288355542b95b18157a1fccb8",
+      "artifact_date": null,
+      "source_excerpt": "Date reported: August 13, 2026 at 8:18 AM.",
+      "evidence": [
+        {
+          "artifact_id": "art-c0e37ae288355542b95b18157a1fccb8",
+          "artifact_date": null,
+          "excerpt": "Date reported: August 13, 2026 at 8:18 AM."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-05",
+      "event_date": "2026-08-13",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Adjuster contacted insured",
+      "source": "art-79e3a393510953889eac111cb56a20ec",
+      "artifact_date": null,
+      "source_excerpt": "Assigned claim; reviewed FNOL and contacted insured Jordan Ellis.",
+      "evidence": [
+        {
+          "artifact_id": "art-79e3a393510953889eac111cb56a20ec",
+          "artifact_date": null,
+          "excerpt": "Assigned claim; reviewed FNOL and contacted insured Jordan Ellis."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-06",
+      "event_date": "2026-08-13",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Witness statement taken by phone",
+      "source": "art-7f8970967216552580972288eadbfda4",
+      "artifact_date": null,
+      "source_excerpt": "Statement taken by telephone on August 13, 2026 at 2:10 PM.",
+      "evidence": [
+        {
+          "artifact_id": "art-7f8970967216552580972288eadbfda4",
+          "artifact_date": null,
+          "excerpt": "Statement taken by telephone on August 13, 2026 at 2:10 PM."
+        },
+        {
+          "artifact_id": "art-79e3a393510953889eac111cb56a20ec",
+          "artifact_date": null,
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-b4fcde346f265fa0927543a46e68caea",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-07",
+      "event_date": "2026-08-14",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Adjuster spoke with claimant",
+      "source": "art-79e3a393510953889eac111cb56a20ec",
+      "artifact_date": null,
+      "source_excerpt": "Spoke with claimant Avery Monroe; claimant reported no injury and requested vehicle inspection.",
+      "evidence": [
+        {
+          "artifact_id": "art-79e3a393510953889eac111cb56a20ec",
+          "artifact_date": null,
+          "excerpt": "Spoke with claimant Avery Monroe; claimant reported no injury and requested vehicle inspection."
+        },
+        {
+          "artifact_id": "art-31a9c4a631bf5da1a41ee9b10ac74d53",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-08",
+      "event_date": "2026-08-17",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "Claimant's Honda inspected",
+      "source": "art-741ecd3809ea528a848f7469ffa2af35",
+      "artifact_date": null,
+      "source_excerpt": "Inspection date: August 17, 2026 at 10:00 AM.",
+      "evidence": [
+        {
+          "artifact_id": "art-741ecd3809ea528a848f7469ffa2af35",
+          "artifact_date": null,
+          "excerpt": "Inspection date: August 17, 2026 at 10:00 AM."
+        },
+        {
+          "artifact_id": "art-31a9c4a631bf5da1a41ee9b10ac74d53",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-09",
+      "event_date": "2026-08-17",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "Claimant appraisal of $4,286.70 completed",
+      "source": "art-741ecd3809ea528a848f7469ffa2af35",
+      "artifact_date": null,
+      "source_excerpt": "Appraisal completed: August 17, 2026 at 2:25 PM.",
+      "evidence": [
+        {
+          "artifact_id": "art-741ecd3809ea528a848f7469ffa2af35",
+          "artifact_date": null,
+          "excerpt": "Appraisal completed: August 17, 2026 at 2:25 PM."
+        },
+        {
+          "artifact_id": "art-79e3a393510953889eac111cb56a20ec",
+          "artifact_date": null,
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-208221f903dc5852a10976b5b0de6e3e",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-10",
+      "event_date": "2026-08-18",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "Insured's Subaru inspected",
+      "source": "art-c3171422923857b8874283b81673db6f",
+      "artifact_date": null,
+      "source_excerpt": "Inspection performed August 18, 2026 at 9:30 AM.",
+      "evidence": [
+        {
+          "artifact_id": "art-c3171422923857b8874283b81673db6f",
+          "artifact_date": null,
+          "excerpt": "Inspection performed August 18, 2026 at 9:30 AM."
+        },
+        {
+          "artifact_id": "art-79e3a393510953889eac111cb56a20ec",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-11",
+      "event_date": "2026-08-18",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "Insured estimate of $3,742.18 prepared",
+      "source": "art-c3171422923857b8874283b81673db6f",
+      "artifact_date": null,
+      "source_excerpt": "Estimate prepared August 18, 2026 at 11:05 AM.",
+      "evidence": [
+        {
+          "artifact_id": "art-c3171422923857b8874283b81673db6f",
+          "artifact_date": null,
+          "excerpt": "Estimate prepared August 18, 2026 at 11:05 AM."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-12",
+      "event_date": "2026-08-19",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Insured dropped Subaru at Northside Auto Body",
+      "source": "art-8d549d2c64f75ddd9094da0783eb0e01",
+      "artifact_date": null,
+      "source_excerpt": "I dropped my Subaru at Northside Auto Body for repairs on August 19, 2026 at 7:30 AM.",
+      "evidence": [
+        {
+          "artifact_id": "art-8d549d2c64f75ddd9094da0783eb0e01",
+          "artifact_date": null,
+          "excerpt": "I dropped my Subaru at Northside Auto Body for repairs on August 19, 2026 at 7:30 AM."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-13",
+      "event_date": "2026-08-20",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Liability review completed; payment handling authorized",
+      "source": "art-b4fcde346f265fa0927543a46e68caea",
+      "artifact_date": null,
+      "source_excerpt": "Review completed: August 20, 2026 at 1:15 PM.",
+      "evidence": [
+        {
+          "artifact_id": "art-b4fcde346f265fa0927543a46e68caea",
+          "artifact_date": null,
+          "excerpt": "Review completed: August 20, 2026 at 1:15 PM."
+        },
+        {
+          "artifact_id": "art-79e3a393510953889eac111cb56a20ec",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-14",
+      "event_date": "2026-08-20",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Insured repairs began",
+      "source": "art-ed3b8f995e37529798a12d754093dcc4",
+      "artifact_date": null,
+      "source_excerpt": "Repairs began August 20, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-ed3b8f995e37529798a12d754093dcc4",
+          "artifact_date": null,
+          "excerpt": "Repairs began August 20, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-15",
+      "event_date": "2026-08-24",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "Claimant payment of $4,286.70 issued",
+      "source": "art-208221f903dc5852a10976b5b0de6e3e",
+      "artifact_date": null,
+      "source_excerpt": "Payment issued: August 24, 2026. Amount: $4,286.70.",
+      "evidence": [
+        {
+          "artifact_id": "art-208221f903dc5852a10976b5b0de6e3e",
+          "artifact_date": null,
+          "excerpt": "Payment issued: August 24, 2026. Amount: $4,286.70."
+        },
+        {
+          "artifact_id": "art-79e3a393510953889eac111cb56a20ec",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-16",
+      "event_date": "2026-08-25",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Insured repairs completed",
+      "source": "art-ed3b8f995e37529798a12d754093dcc4",
+      "artifact_date": null,
+      "source_excerpt": "Repairs were completed August 25, 2026 at 3:20 PM.",
+      "evidence": [
+        {
+          "artifact_id": "art-ed3b8f995e37529798a12d754093dcc4",
+          "artifact_date": null,
+          "excerpt": "Repairs were completed August 25, 2026 at 3:20 PM."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-17",
+      "event_date": "2026-08-25",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Insured told vehicle is ready",
+      "source": "art-ed3b8f995e37529798a12d754093dcc4",
+      "artifact_date": null,
+      "source_excerpt": "Customer was notified on August 25, 2026 at 3:35 PM that the vehicle was ready for pickup.",
+      "evidence": [
+        {
+          "artifact_id": "art-ed3b8f995e37529798a12d754093dcc4",
+          "artifact_date": null,
+          "excerpt": "Customer was notified on August 25, 2026 at 3:35 PM that the vehicle was ready for pickup."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_12-18",
+      "event_date": "2026-08-26",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "Insured repair payment of $3,242.18 issued",
+      "source": "art-fd0f43f1a1295dac9c2bac53196a1b44",
+      "artifact_date": null,
+      "source_excerpt": "Payment issued: August 26, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-fd0f43f1a1295dac9c2bac53196a1b44",
+          "artifact_date": null,
+          "excerpt": "Payment issued: August 26, 2026."
+        },
+        {
+          "artifact_id": "art-79e3a393510953889eac111cb56a20ec",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    }
+  ]
+}

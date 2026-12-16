@@ -1,0 +1,6 @@
+Claim: SYN-L4-025
+Policy line: CGL
+Loss description: vendor trip hazard injury
+Record date: August 1, 2026
+
+On August 1, 2026, adjuster reviewed coverage and vendor documentation.

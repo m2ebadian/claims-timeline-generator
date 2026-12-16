@@ -1,0 +1,7 @@
+First Notice of Loss
+
+Claim: SYN-L2-004
+Policy line: BOP
+Loss category: retail sprinkler discharge
+Document date: February 05, 2026
+Event referenced: Loss occurred: retail sprinkler discharge on January 31, 2026. 

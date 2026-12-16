@@ -1,0 +1,32 @@
+# SG-11: run the test suite on every push and pull request.
+# The tests make no model, Pinecone or Azure calls, so no secrets are needed here.
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      # GitHub-owned actions only (the repo may not allow third-party ones); uv comes from pip
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"  # what the team develops and tests on
+
+      - name: Install dependencies from uv.lock
+        run: |
+          python -m pip install --upgrade uv
+          uv sync --frozen --python "$(which python)"
+
+      - name: Run the tests
+        env:
+          TIMELINE_OCR: "0"
+          TIMELINE_VERIFY: "0"
+        run: uv run python -m unittest discover tests

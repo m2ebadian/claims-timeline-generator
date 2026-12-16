@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-6bc41aea18b558f4ad5da330ff4a447d",
+  "level": 2,
+  "line_of_business": "Homeowners",
+  "claim_id": "SYN-L2-002",
+  "origin": "reference/test_data/level_2/Packet A/Ground Truth/Level 2 Claim Packet 2 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-01-17",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Loss occurred: burst kitchen supply line",
+      "source": "art-5c25618d4ca850029de54e8d790101d0",
+      "artifact_date": "2026-01-18",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-5c25618d4ca850029de54e8d790101d0",
+          "artifact_date": "2026-01-18",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-cb1f5ab1e381511f88dfd6ec85ac0153",
+          "artifact_date": "2026-01-23",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-01-19",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "emergency service completed",
+      "source": "art-acc13312c28b5505a99dd99ff17a4724",
+      "artifact_date": "2026-01-29",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-acc13312c28b5505a99dd99ff17a4724",
+          "artifact_date": "2026-01-29",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-2174b538ccfd58d393e58a72a05509e4",
+          "artifact_date": "2026-02-17",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-600f1026fe6a537c9d1589a879073450",
+          "artifact_date": "2026-02-08",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-01-22",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "adjuster inspected",
+      "source": "art-4c59b24ab8e45229b66ba0c2ba49ad1a",
+      "artifact_date": "2026-01-31",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-4c59b24ab8e45229b66ba0c2ba49ad1a",
+          "artifact_date": "2026-01-31",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-01-26",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "estimate received",
+      "source": "art-d72ede4cabd151cdad11e252901a9f14",
+      "artifact_date": "2026-01-28",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-d72ede4cabd151cdad11e252901a9f14",
+          "artifact_date": "2026-01-28",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-01-31",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "restoration completed",
+      "source": "art-fe7edf6d7b4e5441964359d15c5557a7",
+      "artifact_date": "2026-02-01",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-fe7edf6d7b4e5441964359d15c5557a7",
+          "artifact_date": "2026-02-01",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-6764392a65055b8484589bf0e4566918",
+          "artifact_date": "2026-02-03",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-02-07",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": "art-a807fb5172445462a04578a56ce1f668",
+      "artifact_date": "2026-02-13",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-a807fb5172445462a04578a56ce1f668",
+          "artifact_date": "2026-02-13",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-2174b538ccfd58d393e58a72a05509e4",
+          "artifact_date": "2026-02-17",
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-600f1026fe6a537c9d1589a879073450",
+          "artifact_date": "2026-02-08",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

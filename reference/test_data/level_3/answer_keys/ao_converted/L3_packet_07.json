@@ -1,0 +1,96 @@
+{
+  "case": "L3_packet_07",
+  "claim_id": "SYN-L3-007-2026",
+  "level": 3,
+  "line": "Personal Auto",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 7 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-03-09",
+      "event_type": "loss",
+      "summary": "animal collision",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-02-26",
+      "ao_event_label": "animal collision"
+    },
+    {
+      "event_date": "2026-03-09",
+      "event_type": "other",
+      "summary": "tow service",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-02-26",
+      "ao_event_label": "tow service"
+    },
+    {
+      "event_date": "2026-03-09",
+      "event_type": "contact",
+      "summary": "claim reported",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-03-01",
+      "ao_event_label": "claim reported",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-03-09",
+      "event_type": "estimate",
+      "summary": "appraisal",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-03-04",
+      "ao_event_label": "appraisal"
+    },
+    {
+      "event_date": "2026-03-09",
+      "event_type": "other",
+      "summary": "parts ordered",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-03-05",
+      "ao_event_label": "parts ordered",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-03-09",
+      "event_type": "repair",
+      "summary": "glass replacement",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-03-11",
+      "ao_event_label": "glass replacement",
+      "date_text": "five days ago"
+    },
+    {
+      "event_date": "2026-03-09",
+      "event_type": "other",
+      "summary": "vehicle returned",
+      "source": [
+        "07_Contractor_Status"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-03-10",
+      "ao_event_label": "vehicle returned"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Claim: SYN-L4-003
+Policy line: Personal Auto
+Loss description: parking-lot hit-and-run
+Record date: February 6, 2026
+
+On February 6, 2026, adjuster reviewed coverage and vendor documentation.

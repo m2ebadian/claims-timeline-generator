@@ -1,0 +1,240 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-76929322952c5a85b8296c280f6a6db9",
+  "level": 1,
+  "line_of_business": "Personal Auto",
+  "claim_id": "AC9-20817",
+  "origin": "reference/test_data/level_1/answer_keys/auto_claims/auto_claim_09.json (hand-written by Mint Menakanit; converted by eval/import_mint_keys.py)",
+  "events": [
+    {
+      "event_id": "auto_claim_9-01",
+      "event_date": "2026-09-02",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Insured backed into a light pole",
+      "source": "art-63805536bea4501dbbf4783fed503c58",
+      "artifact_date": null,
+      "source_excerpt": "Loss date: September 2, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-63805536bea4501dbbf4783fed503c58",
+          "artifact_date": null,
+          "excerpt": "Loss date: September 2, 2026."
+        },
+        {
+          "artifact_id": "art-0438f2e38e0f58ecaf48bcedc2349dcd",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_9-02",
+      "event_date": "2026-09-03",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Claim reported online",
+      "source": "art-63805536bea4501dbbf4783fed503c58",
+      "artifact_date": null,
+      "source_excerpt": "Reported online: September 3, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-63805536bea4501dbbf4783fed503c58",
+          "artifact_date": null,
+          "excerpt": "Reported online: September 3, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_9-03",
+      "event_date": "2026-09-05",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "Body shop inspected vehicle",
+      "source": "art-bdd7543177aa5d4bb19579a5a999469f",
+      "artifact_date": null,
+      "source_excerpt": "Inspection performed: September 5, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-bdd7543177aa5d4bb19579a5a999469f",
+          "artifact_date": null,
+          "excerpt": "Inspection performed: September 5, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_9-04",
+      "event_date": "2026-09-05",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "Estimate of $1,486.72 prepared",
+      "source": "art-bdd7543177aa5d4bb19579a5a999469f",
+      "artifact_date": null,
+      "source_excerpt": "Estimate prepared: September 5, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-bdd7543177aa5d4bb19579a5a999469f",
+          "artifact_date": null,
+          "excerpt": "Estimate prepared: September 5, 2026."
+        },
+        {
+          "artifact_id": "art-8fc52f329dcb593a888364932569322a",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_9-05",
+      "event_date": "2026-09-06",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Coverage confirmed",
+      "source": "art-8fc52f329dcb593a888364932569322a",
+      "artifact_date": null,
+      "source_excerpt": "Coverage confirmed on September 6, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-8fc52f329dcb593a888364932569322a",
+          "artifact_date": null,
+          "excerpt": "Coverage confirmed on September 6, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_9-06",
+      "event_date": "2026-09-06",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Repair authorization sent to shop",
+      "source": "art-8fc52f329dcb593a888364932569322a",
+      "artifact_date": null,
+      "source_excerpt": "Repair authorization sent to shop on September 6, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-8fc52f329dcb593a888364932569322a",
+          "artifact_date": null,
+          "excerpt": "Repair authorization sent to shop on September 6, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_9-07",
+      "event_date": "2026-09-12",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Vehicle dropped off at shop",
+      "source": "art-055d3f7b287951c5ab2493262bb912dc",
+      "artifact_date": null,
+      "source_excerpt": "Vehicle dropped off: September 12, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-055d3f7b287951c5ab2493262bb912dc",
+          "artifact_date": null,
+          "excerpt": "Vehicle dropped off: September 12, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_9-08",
+      "event_date": "2026-09-13",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Repairs completed",
+      "source": "art-055d3f7b287951c5ab2493262bb912dc",
+      "artifact_date": null,
+      "source_excerpt": "Repairs completed: September 13, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-055d3f7b287951c5ab2493262bb912dc",
+          "artifact_date": null,
+          "excerpt": "Repairs completed: September 13, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_9-09",
+      "event_date": "2026-09-13",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Insured picked up vehicle",
+      "source": "art-055d3f7b287951c5ab2493262bb912dc",
+      "artifact_date": null,
+      "source_excerpt": "Customer picked up vehicle on September 13, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-055d3f7b287951c5ab2493262bb912dc",
+          "artifact_date": null,
+          "excerpt": "Customer picked up vehicle on September 13, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_9-10",
+      "event_date": "2026-09-14",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "Payment of $986.72 issued to shop",
+      "source": "art-5289597e4525536b82b0106647147169",
+      "artifact_date": null,
+      "source_excerpt": "Payment of $986.72 was issued to the repair facility on September 14, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-5289597e4525536b82b0106647147169",
+          "artifact_date": null,
+          "excerpt": "Payment of $986.72 was issued to the repair facility on September 14, 2026"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    }
+  ]
+}

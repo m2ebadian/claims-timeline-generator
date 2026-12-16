@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-24acc31df7dc5b33a8ce4f320e5e9ff3",
+  "level": 6,
+  "line_of_business": "Commercial Auto",
+  "claim_id": "DEV-L6-003",
+  "origin": "generated: data/generated/build_level5_6.py (developer-made, not AO data)",
+  "events": [
+    {
+      "event_id": "dev-l6-003-01",
+      "event_date": "2026-06-11",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "June 11, 2026",
+      "event_type": "contact",
+      "summary": "Incident reported",
+      "source": "art-b78cd321502a5d97af82f7ce655268c0",
+      "artifact_date": "2026-06-11",
+      "source_excerpt": "Claim: DEV-L6-003 | Report date: June 11, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-b78cd321502a5d97af82f7ce655268c0",
+          "artifact_date": "2026-06-11",
+          "excerpt": "Claim: DEV-L6-003 | Report date: June 11, 2026"
+        }
+      ],
+      "amounts": [],
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l6-003-02",
+      "event_date": "2026-06-10",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "June 10, 2026",
+      "event_type": "loss",
+      "summary": "Delivery van sideswiped a guard rail",
+      "source": "art-b78cd321502a5d97af82f7ce655268c0",
+      "artifact_date": "2026-06-11",
+      "source_excerpt": "Delivery van 14 sideswiped a guard rail on June 10, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-b78cd321502a5d97af82f7ce655268c0",
+          "artifact_date": "2026-06-11",
+          "excerpt": "Delivery van 14 sideswiped a guard rail on June 10, 2026."
+        }
+      ],
+      "amounts": [],
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l6-003-03",
+      "event_date": "2026-06-15",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "June 15, 2026",
+      "event_type": "estimate",
+      "summary": "Shop estimate prepared",
+      "source": "art-7c2c288db9065d7eb7bd8f3939334400",
+      "artifact_date": "2026-06-15",
+      "source_excerpt": "Estimate prepared on June 15, 2026: $4,050.00 for the right side panels.",
+      "evidence": [
+        {
+          "artifact_id": "art-7c2c288db9065d7eb7bd8f3939334400",
+          "artifact_date": "2026-06-15",
+          "excerpt": "Estimate prepared on June 15, 2026: $4,050.00 for the right side panels."
+        }
+      ],
+      "amounts": [
+        "$4,050.00"
+      ],
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l6-003-04",
+      "event_date": null,
+      "date_precision": "unknown",
+      "date_basis": "relative",
+      "date_text": "three days after the inspection",
+      "event_type": "repair",
+      "summary": "Repairs started, dated only relative to an inspection that isn't recorded",
+      "source": "art-1b4f2592199e5d47b8352a2c9c0857c6",
+      "artifact_date": null,
+      "source_excerpt": "Repairs started three days after the inspection.",
+      "evidence": [
+        {
+          "artifact_id": "art-1b4f2592199e5d47b8352a2c9c0857c6",
+          "artifact_date": null,
+          "excerpt": "Repairs started three days after the inspection."
+        }
+      ],
+      "amounts": [],
+      "flags": [
+        "undated",
+        "missing_artifact_date"
+      ],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l6-003-05",
+      "event_date": "2026-06-30",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "2026-06-30",
+      "event_type": "payment",
+      "summary": "Payment issued to the body shop",
+      "source": "art-269391f7f7dd5a68b4bf7f121ebf1601",
+      "artifact_date": null,
+      "source_excerpt": "Payment of $4,050.00 issued to Fleet Body Shop.",
+      "evidence": [
+        {
+          "artifact_id": "art-269391f7f7dd5a68b4bf7f121ebf1601",
+          "artifact_date": null,
+          "excerpt": "Payment of $4,050.00 issued to Fleet Body Shop."
+        }
+      ],
+      "amounts": [
+        "$4,050.00"
+      ],
+      "flags": [],
+      "conflicts": []
+    }
+  ]
+}

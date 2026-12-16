@@ -1,0 +1,8 @@
+Claim: SYN-L4-015
+Policy line: Commercial Auto
+Loss description: service truck intersection crash
+Record date: May 17, 2026
+
+RE: WO-015-B
+Work for WO-015-B was completed 5 calendar days after the start date recorded on the work order.
+The completion message does not separately list the completion date.

@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-023,2026-06-13,Loss occurred: visitor trip hazard,Referenced,01_First_Notice_of_Loss.jpg,2026-06-18,CGL
+SYN-L2-023,2026-06-15,emergency service completed,Referenced,02_Adjuster_Diary.txt; 07_Incident_Report.csv,2026-06-21; 2026-07-08,CGL
+SYN-L2-023,2026-06-18,adjuster inspected,Referenced,03_Insured_Email.csv,2026-06-25,CGL
+SYN-L2-023,2026-06-22,estimate received,Referenced,04_Vendor_Work_Order.txt,2026-06-28,CGL
+SYN-L2-023,2026-06-27,restoration completed,Referenced,05_Inspection_Report.csv,2026-07-08,CGL
+SYN-L2-023,2026-07-04,payment issued,Referenced,06_Payment_Advice.docx; 07_Incident_Report.csv,2026-07-12; 2026-07-08,CGL

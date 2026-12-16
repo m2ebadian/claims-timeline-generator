@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-7732eb61e979551f909bfcf91deb4877",
+  "level": 2,
+  "line_of_business": "Personal Auto",
+  "claim_id": null,
+  "origin": "reference/test_data/level_1/answer_keys/auto_claim_test_cases/L1test-MINT-01.json (hand-written by Mint Menakanit; converted by eval/import_mint_keys.py)",
+  "events": [
+    {
+      "event_id": "l1test-mint-01-01",
+      "event_date": "2026-06-06",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Parked vehicle struck in Frandor lot (hit and run)",
+      "source": "art-8d4f4843d28f5d469ab2d93cc4c752c7",
+      "artifact_date": null,
+      "source_excerpt": "Date of Loss: 06/06/2026",
+      "evidence": [
+        {
+          "artifact_id": "art-8d4f4843d28f5d469ab2d93cc4c752c7",
+          "artifact_date": null,
+          "excerpt": "Date of Loss: 06/06/2026"
+        },
+        {
+          "artifact_id": "art-193e2dfcf09c51a19d307315b508cd4f",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-01-02",
+      "event_date": "2026-06-07",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Owner reported hit and run to Lansing Police",
+      "source": "art-193e2dfcf09c51a19d307315b508cd4f",
+      "artifact_date": null,
+      "source_excerpt": "Incident reported to LPD on June 7 by the vehicle owner.",
+      "evidence": [
+        {
+          "artifact_id": "art-193e2dfcf09c51a19d307315b508cd4f",
+          "artifact_date": null,
+          "excerpt": "Incident reported to LPD on June 7 by the vehicle owner."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-01-03",
+      "event_date": "2026-06-08",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Claim reported to insurer",
+      "source": "art-8d4f4843d28f5d469ab2d93cc4c752c7",
+      "artifact_date": null,
+      "source_excerpt": "Date Reported: June 8, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-8d4f4843d28f5d469ab2d93cc4c752c7",
+          "artifact_date": null,
+          "excerpt": "Date Reported: June 8, 2026"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-01-04",
+      "event_date": "2026-06-08",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Adjuster set up claim and spoke with insured",
+      "source": "art-d2b004c08c575935991d07262c074c9c",
+      "artifact_date": null,
+      "source_excerpt": "Claim set up. Spoke with insured, who confirmed the vehicle is drivable.",
+      "evidence": [
+        {
+          "artifact_id": "art-d2b004c08c575935991d07262c074c9c",
+          "artifact_date": null,
+          "excerpt": "Claim set up. Spoke with insured, who confirmed the vehicle is drivable."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-01-05",
+      "event_date": "2026-06-10",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "Vehicle inspected at insured's workplace",
+      "source": "art-d2b004c08c575935991d07262c074c9c",
+      "artifact_date": null,
+      "source_excerpt": "inspection was done 6/10 at insured's workplace",
+      "evidence": [
+        {
+          "artifact_id": "art-d2b004c08c575935991d07262c074c9c",
+          "artifact_date": null,
+          "excerpt": "inspection was done 6/10 at insured's workplace"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-01-06",
+      "event_date": "2026-06-11",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "Repair estimate of $3,214.88 prepared",
+      "source": "art-39c227208bce5e6488b254a6694a1da5",
+      "artifact_date": null,
+      "source_excerpt": "Estimate Prepared: 11-Jun-2026",
+      "evidence": [
+        {
+          "artifact_id": "art-39c227208bce5e6488b254a6694a1da5",
+          "artifact_date": null,
+          "excerpt": "Estimate Prepared: 11-Jun-2026"
+        },
+        {
+          "artifact_id": "art-d2b004c08c575935991d07262c074c9c",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-01-07",
+      "event_date": "2026-06-12",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Repair estimate approved",
+      "source": "art-d2b004c08c575935991d07262c074c9c",
+      "artifact_date": null,
+      "source_excerpt": "estimate approved 6/12",
+      "evidence": [
+        {
+          "artifact_id": "art-d2b004c08c575935991d07262c074c9c",
+          "artifact_date": null,
+          "excerpt": "estimate approved 6/12"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-01-08",
+      "event_date": "2026-06-22",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Repairs started",
+      "source": "art-d2b004c08c575935991d07262c074c9c",
+      "artifact_date": null,
+      "source_excerpt": "Shop confirmed by phone that repairs started June 22",
+      "evidence": [
+        {
+          "artifact_id": "art-d2b004c08c575935991d07262c074c9c",
+          "artifact_date": null,
+          "excerpt": "Shop confirmed by phone that repairs started June 22"
+        },
+        {
+          "artifact_id": "art-2b8c2a0843335f08bf1c1e1f34d00810",
+          "artifact_date": null,
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-8dfa2b2bfc565601823d2ff54a95b841",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-01-09",
+      "event_date": "2026-06-26",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Repairs completed",
+      "source": "art-d2b004c08c575935991d07262c074c9c",
+      "artifact_date": null,
+      "source_excerpt": "wrapped up on the 26th",
+      "evidence": [
+        {
+          "artifact_id": "art-d2b004c08c575935991d07262c074c9c",
+          "artifact_date": null,
+          "excerpt": "wrapped up on the 26th"
+        },
+        {
+          "artifact_id": "art-2b8c2a0843335f08bf1c1e1f34d00810",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-01-10",
+      "event_date": "2026-06-27",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Insured picked up repaired vehicle",
+      "source": "art-8dfa2b2bfc565601823d2ff54a95b841",
+      "artifact_date": null,
+      "source_excerpt": "I picked the car up on June 27.",
+      "evidence": [
+        {
+          "artifact_id": "art-8dfa2b2bfc565601823d2ff54a95b841",
+          "artifact_date": null,
+          "excerpt": "I picked the car up on June 27."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "l1test-mint-01-11",
+      "event_date": "2026-07-01",
+      "date_precision": "day",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "Payment of $2,714.88 issued",
+      "source": "art-f9d048d9f7765d69bce8f53e00af7e4a",
+      "artifact_date": null,
+      "source_excerpt": "Payment issued 7/1/26 for claim SYN-AUTO-2026-0141.",
+      "evidence": [
+        {
+          "artifact_id": "art-f9d048d9f7765d69bce8f53e00af7e4a",
+          "artifact_date": null,
+          "excerpt": "Payment issued 7/1/26 for claim SYN-AUTO-2026-0141."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    }
+  ]
+}

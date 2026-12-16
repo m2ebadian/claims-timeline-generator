@@ -1,0 +1,8 @@
+Claim: SYN-L4-023
+Policy line: CGL
+Loss description: restaurant patron injury
+Record date: July 20, 2026
+
+RE: WO-023-B
+Work for WO-023-B was completed 5 calendar days after the start date recorded on the work order.
+The completion message does not separately list the completion date.

@@ -1,0 +1,96 @@
+{
+  "case": "L3_packet_27",
+  "claim_id": "SYN-L3-027-2026",
+  "level": 3,
+  "line": "Commercial Auto",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 27 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-07-07",
+      "event_type": "loss",
+      "summary": "trailer overturned",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-06-30",
+      "ao_event_label": "trailer overturned"
+    },
+    {
+      "event_date": "2026-07-07",
+      "event_type": "other",
+      "summary": "roadway response",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-06-26",
+      "ao_event_label": "roadway response"
+    },
+    {
+      "event_date": "2026-07-07",
+      "event_type": "other",
+      "summary": "cargo salvage",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-06-29",
+      "ao_event_label": "cargo salvage",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-07-07",
+      "event_type": "contact",
+      "summary": "driver statement",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-02",
+      "ao_event_label": "driver statement"
+    },
+    {
+      "event_date": "2026-07-07",
+      "event_type": "inspection",
+      "summary": "fleet inspection",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-07-05",
+      "ao_event_label": "fleet inspection",
+      "date_text": "four days ago"
+    },
+    {
+      "event_date": "2026-07-07",
+      "event_type": "estimate",
+      "summary": "cargo valuation",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-07-14",
+      "ao_event_label": "cargo valuation",
+      "date_text": "ten days ago"
+    },
+    {
+      "event_date": "2026-07-07",
+      "event_type": "decision",
+      "summary": "liability review",
+      "source": [
+        "07_Contractor_Status"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-10",
+      "ao_event_label": "liability review"
+    }
+  ]
+}

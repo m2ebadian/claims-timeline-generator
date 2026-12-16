@@ -1,0 +1,109 @@
+{
+  "case": "L3-MINT-01",
+  "level": 3,
+  "what_makes_it_hard": "Loss, rental, inspection, approval, repair completion and payment are dated only relative to their artifact; the planned Monday inspection did NOT happen",
+  "events": [
+    {
+      "event_date": "2026-08-13",
+      "event_type": "loss",
+      "summary": "Insured struck a deer on Meridian Road",
+      "source": [
+        "01_FNOL"
+      ],
+      "source_excerpt": "Insured states he struck a deer last night at about 9:40 PM on Meridian Road near Williamston."
+    },
+    {
+      "event_date": "2026-08-14",
+      "event_type": "contact",
+      "summary": "Loss reported by phone",
+      "source": [
+        "01_FNOL"
+      ],
+      "source_excerpt": "Loss reported by phone this morning at 8:05 AM."
+    },
+    {
+      "event_date": "2026-08-14",
+      "event_type": "other",
+      "summary": "Vehicle towed to Williamston Collision & Glass",
+      "source": [
+        "02_Tow_Receipt",
+        "04_Adjuster_Activity_Log"
+      ],
+      "source_excerpt": "Service Date: 08/14/2026"
+    },
+    {
+      "event_date": "2026-08-14",
+      "event_type": "contact",
+      "summary": "Adjuster called insured",
+      "source": [
+        "04_Adjuster_Activity_Log"
+      ],
+      "source_excerpt": "Called insured. Vehicle towed to Williamston Collision & Glass."
+    },
+    {
+      "event_date": "2026-08-15",
+      "event_type": "other",
+      "summary": "Insured picked up rental vehicle",
+      "source": [
+        "03_Insured_Email"
+      ],
+      "source_excerpt": "I picked up the rental this past Saturday from Spartan Car Rental."
+    },
+    {
+      "event_date": "2026-08-19",
+      "event_type": "inspection",
+      "summary": "Vehicle inspected (rescheduled from Monday)",
+      "source": [
+        "04_Adjuster_Activity_Log",
+        "05_Repair_Estimate"
+      ],
+      "source_excerpt": "Vehicle inspected yesterday afternoon."
+    },
+    {
+      "event_date": "2026-08-19",
+      "event_type": "estimate",
+      "summary": "Repair estimate of $4,560.30 prepared",
+      "source": [
+        "05_Repair_Estimate",
+        "04_Adjuster_Activity_Log"
+      ],
+      "source_excerpt": "Estimate Prepared: August 19, 2026"
+    },
+    {
+      "event_date": "2026-08-20",
+      "event_type": "decision",
+      "summary": "Estimate reviewed and approved",
+      "source": [
+        "04_Adjuster_Activity_Log"
+      ],
+      "source_excerpt": "Shop estimate written the same day was reviewed and approved this morning."
+    },
+    {
+      "event_date": "2026-08-31",
+      "event_type": "repair",
+      "summary": "Repairs completed",
+      "source": [
+        "04_Adjuster_Activity_Log"
+      ],
+      "source_excerpt": "Shop called: repairs finished yesterday."
+    },
+    {
+      "event_date": "2026-09-01",
+      "event_type": "contact",
+      "summary": "Insured told vehicle is ready",
+      "source": [
+        "04_Adjuster_Activity_Log"
+      ],
+      "source_excerpt": "Insured notified vehicle is ready."
+    },
+    {
+      "event_date": "2026-09-04",
+      "event_type": "payment",
+      "summary": "Final payment of $4,310.30 issued",
+      "source": [
+        "06_Payment_Letter"
+      ],
+      "source_excerpt": "Final payment for claim SYN-AUTO-2026-0188 was issued today."
+    }
+  ]
+}

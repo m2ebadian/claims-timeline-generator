@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-52d702c3e90e5342b17d8801f986e502",
+  "level": 3,
+  "line_of_business": "Homeowners",
+  "claim_id": "SYN-L3-014-2026",
+  "origin": "reference/test_data/level_3/Packet C/Ground Truth/Level 3 Claim Packet 14 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-04-17",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "stove fire",
+      "source": "art-a29083ead83d5178bdd909c75676cd90",
+      "artifact_date": "2026-04-13",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-a29083ead83d5178bdd909c75676cd90",
+          "artifact_date": "2026-04-13",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-04-17",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "three days ago",
+      "event_type": "other",
+      "summary": "fire crew arrival",
+      "source": "art-45ffffecf8a55544b981d5a02240d632",
+      "artifact_date": "2026-04-12",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-45ffffecf8a55544b981d5a02240d632",
+          "artifact_date": "2026-04-12",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "three days ago (anchor 2026-04-12)"
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-04-17",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "four days ago",
+      "event_type": "other",
+      "summary": "temporary lodging check-in",
+      "source": "art-8d517b0f4f8b57ba8c507a0343e68938",
+      "artifact_date": "2026-04-14",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-8d517b0f4f8b57ba8c507a0343e68938",
+          "artifact_date": "2026-04-14",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "four days ago (anchor 2026-04-14)"
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-04-17",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "adjuster inspection",
+      "source": "art-4bb59c296d0557e08c96ab2974f53b54",
+      "artifact_date": "2026-04-15",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-4bb59c296d0557e08c96ab2974f53b54",
+          "artifact_date": "2026-04-15",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-04-17",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "two days ago",
+      "event_type": "estimate",
+      "summary": "cleaning estimate",
+      "source": "art-2f4e5748ea0e5b75a2e573d194a31e83",
+      "artifact_date": "2026-04-16",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-2f4e5748ea0e5b75a2e573d194a31e83",
+          "artifact_date": "2026-04-16",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "two days ago (anchor 2026-04-16)"
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-04-17",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "contractor mobilization",
+      "source": "art-6a5902bc63415b7a99055e1ca341ac00",
+      "artifact_date": "2026-04-17",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-6a5902bc63415b7a99055e1ca341ac00",
+          "artifact_date": "2026-04-17",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

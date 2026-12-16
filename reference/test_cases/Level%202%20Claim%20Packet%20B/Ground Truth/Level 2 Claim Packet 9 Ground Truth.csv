@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-009,2026-03-07,Loss occurred: tractor trailer cargo shift,Referenced,01_First_Notice_of_Loss.docx; 08_Contractor_Letter.pdf,2026-03-09; 2026-03-15,Commercial Auto
+SYN-L2-009,2026-03-09,incident report filed,Referenced,02_Adjuster_Diary.txt; 07_Incident_Report.jpg,2026-03-13; 2026-03-18,Commercial Auto
+SYN-L2-009,2026-03-12,third party contacted,Referenced,03_Insured_Email.pdf,2026-03-16,Commercial Auto
+SYN-L2-009,2026-03-16,assessment completed,Referenced,04_Vendor_Work_Order.docx; 07_Incident_Report.jpg,2026-03-27; 2026-03-18,Commercial Auto
+SYN-L2-009,2026-03-21,review concluded,Referenced,05_Inspection_Report.docx,2026-03-22,Commercial Auto
+SYN-L2-009,2026-03-28,settlement paid,Referenced,06_Payment_Advice.docx; 09_Service_Invoice.csv,2026-04-05; 2026-04-01,Commercial Auto

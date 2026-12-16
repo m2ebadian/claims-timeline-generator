@@ -1,0 +1,8 @@
+Vendor Work Order
+Claim: SYN-L3-025-2026 | Policy: Personal Auto | Record date: June 20, 2026
+
+Loss type: Hail and windshield. Reference: SYN-L3-025-2026. This is a synthetic claim record for evaluation.
+
+Case update: Claim filed occurred five days ago. The responsible team confirmed the activity was completed.
+
+Follow-up routed to the claim file.

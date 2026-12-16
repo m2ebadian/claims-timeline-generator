@@ -1,0 +1,454 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-a5eec634d9c75c58b204f4039d700b05",
+  "level": 1,
+  "line_of_business": "Personal Auto",
+  "claim_id": "SYN-AUTO-2026-0017",
+  "origin": "reference/test_data/level_1/answer_keys/auto_claims/auto_claim_01.json (hand-written by Mint Menakanit; converted by eval/import_mint_keys.py)",
+  "events": [
+    {
+      "event_id": "auto_claim_1-01",
+      "event_date": "2026-09-08",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Insured stopped at red light was rear-ended by an F-150",
+      "source": "art-6625f6ff68c65eb897f452e3bdccd312",
+      "artifact_date": null,
+      "source_excerpt": "Date of Loss September 8, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-6625f6ff68c65eb897f452e3bdccd312",
+          "artifact_date": null,
+          "excerpt": "Date of Loss September 8, 2026"
+        },
+        {
+          "artifact_id": "art-51dcffa5fe7d5f20ac98934aba753b6d",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_1-02",
+      "event_date": "2026-09-08",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Lansing Police responded; other driver cited",
+      "source": "art-6625f6ff68c65eb897f452e3bdccd312",
+      "artifact_date": null,
+      "source_excerpt": "Police Response: Lansing Police Department responded on September 8, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-6625f6ff68c65eb897f452e3bdccd312",
+          "artifact_date": null,
+          "excerpt": "Police Response: Lansing Police Department responded on September 8, 2026."
+        },
+        {
+          "artifact_id": "art-51dcffa5fe7d5f20ac98934aba753b6d",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_1-03",
+      "event_date": "2026-09-08",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Vehicle towed to Lansing Collision Center",
+      "source": "art-6625f6ff68c65eb897f452e3bdccd312",
+      "artifact_date": null,
+      "source_excerpt": "Capital City Towing removed the insured vehicle from the loss location",
+      "evidence": [
+        {
+          "artifact_id": "art-6625f6ff68c65eb897f452e3bdccd312",
+          "artifact_date": null,
+          "excerpt": "Capital City Towing removed the insured vehicle from the loss location"
+        },
+        {
+          "artifact_id": "art-51dcffa5fe7d5f20ac98934aba753b6d",
+          "artifact_date": null,
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-a007c8098b4d5217b2376e0e5d28e189",
+          "artifact_date": null,
+          "excerpt": null
+        },
+        {
+          "artifact_id": "art-d0de636fc6d053b59ac83ba76f0fa8ca",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_1-04",
+      "event_date": "2026-09-08",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Claim reported",
+      "source": "art-6625f6ff68c65eb897f452e3bdccd312",
+      "artifact_date": null,
+      "source_excerpt": "Date Reported September 8, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-6625f6ff68c65eb897f452e3bdccd312",
+          "artifact_date": null,
+          "excerpt": "Date Reported September 8, 2026"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_1-05",
+      "event_date": "2026-09-08",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Adjuster spoke with insured",
+      "source": "art-314dac1e2b0454c88f6ed4382a48e805",
+      "artifact_date": null,
+      "source_excerpt": "Spoke with Jordan Ellis on September 8, 2026 at 11:05 AM.",
+      "evidence": [
+        {
+          "artifact_id": "art-314dac1e2b0454c88f6ed4382a48e805",
+          "artifact_date": null,
+          "excerpt": "Spoke with Jordan Ellis on September 8, 2026 at 11:05 AM."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_1-06",
+      "event_date": "2026-09-09",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Insured picked up rental car",
+      "source": "art-a007c8098b4d5217b2376e0e5d28e189",
+      "artifact_date": null,
+      "source_excerpt": "I also picked up a rental vehicle from Mid-Michigan Rental on September 9, 2026 at 9:30 AM.",
+      "evidence": [
+        {
+          "artifact_id": "art-a007c8098b4d5217b2376e0e5d28e189",
+          "artifact_date": null,
+          "excerpt": "I also picked up a rental vehicle from Mid-Michigan Rental on September 9, 2026 at 9:30 AM."
+        },
+        {
+          "artifact_id": "art-fcd946de939a5d71b380aa3b3d0ee17b",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_1-07",
+      "event_date": "2026-09-10",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "Vehicle inspected at Lansing Collision Center",
+      "source": "art-314dac1e2b0454c88f6ed4382a48e805",
+      "artifact_date": null,
+      "source_excerpt": "Vehicle inspection was completed on September 10, 2026 at 2:15 PM at Lansing Collision Center.",
+      "evidence": [
+        {
+          "artifact_id": "art-314dac1e2b0454c88f6ed4382a48e805",
+          "artifact_date": null,
+          "excerpt": "Vehicle inspection was completed on September 10, 2026 at 2:15 PM at Lansing Collision Center."
+        },
+        {
+          "artifact_id": "art-7b9d238fb9055d04bc183ee97f8f92b7",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_1-08",
+      "event_date": "2026-09-10",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "Initial estimate of $6,842.17 prepared",
+      "source": "art-7b9d238fb9055d04bc183ee97f8f92b7",
+      "artifact_date": null,
+      "source_excerpt": "Estimate Prepared September 10, 2026 at 3:05 PM",
+      "evidence": [
+        {
+          "artifact_id": "art-7b9d238fb9055d04bc183ee97f8f92b7",
+          "artifact_date": null,
+          "excerpt": "Estimate Prepared September 10, 2026 at 3:05 PM"
+        },
+        {
+          "artifact_id": "art-314dac1e2b0454c88f6ed4382a48e805",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_1-09",
+      "event_date": "2026-09-11",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Initial estimate approved",
+      "source": "art-314dac1e2b0454c88f6ed4382a48e805",
+      "artifact_date": null,
+      "source_excerpt": "Initial repair estimate dated September 10, 2026 was reviewed and approved on September 11, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-314dac1e2b0454c88f6ed4382a48e805",
+          "artifact_date": null,
+          "excerpt": "Initial repair estimate dated September 10, 2026 was reviewed and approved on September 11, 2026."
+        },
+        {
+          "artifact_id": "art-7b9d238fb9055d04bc183ee97f8f92b7",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_1-10",
+      "event_date": "2026-09-11",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Repairs began",
+      "source": "art-7b9d238fb9055d04bc183ee97f8f92b7",
+      "artifact_date": null,
+      "source_excerpt": "Repairs began on September 11, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-7b9d238fb9055d04bc183ee97f8f92b7",
+          "artifact_date": null,
+          "excerpt": "Repairs began on September 11, 2026"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_1-11",
+      "event_date": "2026-09-14",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "Supplement of $1,126.44 submitted after teardown",
+      "source": "art-3cbcd860f93650268ace3c5b87c448ee",
+      "artifact_date": null,
+      "source_excerpt": "The supplemental estimate was submitted to the insurer on September 14, 2026 at 3:55 PM.",
+      "evidence": [
+        {
+          "artifact_id": "art-3cbcd860f93650268ace3c5b87c448ee",
+          "artifact_date": null,
+          "excerpt": "The supplemental estimate was submitted to the insurer on September 14, 2026 at 3:55 PM."
+        },
+        {
+          "artifact_id": "art-314dac1e2b0454c88f6ed4382a48e805",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_1-12",
+      "event_date": "2026-09-15",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Supplement approved",
+      "source": "art-314dac1e2b0454c88f6ed4382a48e805",
+      "artifact_date": null,
+      "source_excerpt": "Supplemental estimate was reviewed and approved on September 15, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-314dac1e2b0454c88f6ed4382a48e805",
+          "artifact_date": null,
+          "excerpt": "Supplemental estimate was reviewed and approved on September 15, 2026."
+        },
+        {
+          "artifact_id": "art-3cbcd860f93650268ace3c5b87c448ee",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_1-13",
+      "event_date": "2026-09-22",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Repairs completed",
+      "source": "art-314dac1e2b0454c88f6ed4382a48e805",
+      "artifact_date": null,
+      "source_excerpt": "Lansing Collision Center confirmed on September 22, 2026 that repairs were completed.",
+      "evidence": [
+        {
+          "artifact_id": "art-314dac1e2b0454c88f6ed4382a48e805",
+          "artifact_date": null,
+          "excerpt": "Lansing Collision Center confirmed on September 22, 2026 that repairs were completed."
+        },
+        {
+          "artifact_id": "art-667e0079a7e450cc818e0d4b88a228ac",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_1-14",
+      "event_date": "2026-09-22",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Insured told vehicle is ready",
+      "source": "art-314dac1e2b0454c88f6ed4382a48e805",
+      "artifact_date": null,
+      "source_excerpt": "Insured was notified on September 22, 2026 that the vehicle was ready for pickup.",
+      "evidence": [
+        {
+          "artifact_id": "art-314dac1e2b0454c88f6ed4382a48e805",
+          "artifact_date": null,
+          "excerpt": "Insured was notified on September 22, 2026 that the vehicle was ready for pickup."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_1-15",
+      "event_date": "2026-09-23",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Insured picked up repaired vehicle",
+      "source": "art-314dac1e2b0454c88f6ed4382a48e805",
+      "artifact_date": null,
+      "source_excerpt": "Jordan Ellis confirmed on September 23, 2026 that the repaired vehicle was picked up from Lansing Collision Center at 12:40 PM.",
+      "evidence": [
+        {
+          "artifact_id": "art-314dac1e2b0454c88f6ed4382a48e805",
+          "artifact_date": null,
+          "excerpt": "Jordan Ellis confirmed on September 23, 2026 that the repaired vehicle was picked up from Lansing Collision Center at 12:40 PM."
+        },
+        {
+          "artifact_id": "art-667e0079a7e450cc818e0d4b88a228ac",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_1-16",
+      "event_date": "2026-09-23",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Rental car returned",
+      "source": "art-fcd946de939a5d71b380aa3b3d0ee17b",
+      "artifact_date": null,
+      "source_excerpt": "Jordan Ellis returned the rental vehicle on September 23, 2026 at 1:15 PM.",
+      "evidence": [
+        {
+          "artifact_id": "art-fcd946de939a5d71b380aa3b3d0ee17b",
+          "artifact_date": null,
+          "excerpt": "Jordan Ellis returned the rental vehicle on September 23, 2026 at 1:15 PM."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_1-17",
+      "event_date": "2026-09-24",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "Final repair payment of $7,468.61 issued",
+      "source": "art-667e0079a7e450cc818e0d4b88a228ac",
+      "artifact_date": null,
+      "source_excerpt": "final repair payment for claim SYN-AUTO-2026-0017 was issued on September 24, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-667e0079a7e450cc818e0d4b88a228ac",
+          "artifact_date": null,
+          "excerpt": "final repair payment for claim SYN-AUTO-2026-0017 was issued on September 24, 2026."
+        },
+        {
+          "artifact_id": "art-314dac1e2b0454c88f6ed4382a48e805",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    }
+  ]
+}

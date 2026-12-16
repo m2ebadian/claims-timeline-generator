@@ -1,0 +1,97 @@
+{
+  "case": "L3_packet_28",
+  "claim_id": "SYN-L3-028-2026",
+  "level": 3,
+  "line": "BOP",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 28 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-07-13",
+      "event_type": "loss",
+      "summary": "dishwasher supply break",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-04",
+      "ao_event_label": "dishwasher supply break"
+    },
+    {
+      "event_date": "2026-07-13",
+      "event_type": "repair",
+      "summary": "water isolated",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-07-07",
+      "ao_event_label": "water isolated",
+      "date_text": "five days ago"
+    },
+    {
+      "event_date": "2026-07-13",
+      "event_type": "repair",
+      "summary": "mitigation dispatch",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-07-13",
+      "ao_event_label": "mitigation dispatch",
+      "date_text": "ten days ago"
+    },
+    {
+      "event_date": "2026-07-13",
+      "event_type": "inspection",
+      "summary": "adjuster inspection",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-08",
+      "ao_event_label": "adjuster inspection"
+    },
+    {
+      "event_date": "2026-07-13",
+      "event_type": "inspection",
+      "summary": "kitchen equipment assessment",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-07-10",
+      "ao_event_label": "kitchen equipment assessment",
+      "date_text": "three days ago"
+    },
+    {
+      "event_date": "2026-07-13",
+      "event_type": "estimate",
+      "summary": "repair proposal",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-07-15",
+      "ao_event_label": "repair proposal",
+      "date_text": "five days ago"
+    },
+    {
+      "event_date": "2026-07-13",
+      "event_type": "other",
+      "summary": "restaurant reopened",
+      "source": [
+        "07_Contractor_Status"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-07-16",
+      "ao_event_label": "restaurant reopened"
+    }
+  ]
+}

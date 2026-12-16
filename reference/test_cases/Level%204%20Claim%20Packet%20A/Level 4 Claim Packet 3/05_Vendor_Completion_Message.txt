@@ -1,0 +1,8 @@
+Claim: SYN-L4-003
+Policy line: Personal Auto
+Loss description: parking-lot hit-and-run
+Record date: February 10, 2026
+
+RE: WO-003-B
+Work for WO-003-B was completed 5 calendar days after the start date recorded on the work order.
+The completion message does not separately list the completion date.

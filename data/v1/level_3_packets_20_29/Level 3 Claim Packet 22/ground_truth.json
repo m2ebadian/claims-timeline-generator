@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-d57fcfcfad7c50178eb0f77ac7c5809d",
+  "level": 3,
+  "line_of_business": "BOP",
+  "claim_id": "SYN-L3-022-2026",
+  "origin": "reference/test_data/level_3/Packets 20-29/Ground Truth/Level 3 Claim Packet 22 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-06-07",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "smoke detected",
+      "source": "art-8ba534e3973f55fcad48609c584bb986",
+      "artifact_date": "2026-05-27",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-8ba534e3973f55fcad48609c584bb986",
+          "artifact_date": "2026-05-27",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-06-07",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "two days ago",
+      "event_type": "other",
+      "summary": "fire crew cleared building",
+      "source": "art-4a941954219b5528b6ba70e784e29811",
+      "artifact_date": "2026-05-29",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-4a941954219b5528b6ba70e784e29811",
+          "artifact_date": "2026-05-29",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "two days ago (anchor 2026-05-29)"
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-06-07",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "two days ago",
+      "event_type": "other",
+      "summary": "HVAC shutdown",
+      "source": "art-19c656fa700b5df98a2843dcbcd6af8a",
+      "artifact_date": "2026-05-30",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-19c656fa700b5df98a2843dcbcd6af8a",
+          "artifact_date": "2026-05-30",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "two days ago (anchor 2026-05-30)"
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-06-07",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "restoration inspection",
+      "source": "art-ad3334fc77d057b883da722494cd8242",
+      "artifact_date": "2026-05-31",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-ad3334fc77d057b883da722494cd8242",
+          "artifact_date": "2026-05-31",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-06-07",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "four days ago",
+      "event_type": "estimate",
+      "summary": "cleaning proposal",
+      "source": "art-f38b16d9f3315b3691fc144198863f96",
+      "artifact_date": "2026-06-05",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-f38b16d9f3315b3691fc144198863f96",
+          "artifact_date": "2026-06-05",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "four days ago (anchor 2026-06-05)"
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-06-07",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "two days ago",
+      "event_type": "decision",
+      "summary": "business interruption review",
+      "source": "art-6f002b1c4bd35375ad23fa8567eaa0c1",
+      "artifact_date": "2026-06-06",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-6f002b1c4bd35375ad23fa8567eaa0c1",
+          "artifact_date": "2026-06-06",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "two days ago (anchor 2026-06-06)"
+    },
+    {
+      "event_id": "gt_007",
+      "event_date": "2026-06-07",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "office reopened",
+      "source": "art-e3b10128b072556c912a9731d48b167b",
+      "artifact_date": "2026-06-12",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-e3b10128b072556c912a9731d48b167b",
+          "artifact_date": "2026-06-12",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

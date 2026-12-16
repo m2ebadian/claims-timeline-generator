@@ -1,0 +1,31 @@
+Packet,Claim ID,Policy Line,Scenario,Documents,Timeline Events,Cross-artifact Events,Packet ZIP,Ground Truth CSV
+1,SYN-L4-001,Personal Auto,rear-end collision with rental,6,6,2,Level 4 Claim Packet 1.zip,Level 4 Claim Packet 1 Ground Truth.csv
+2,SYN-L4-002,Personal Auto,deer strike and towing,9,9,2,Level 4 Claim Packet 2.zip,Level 4 Claim Packet 2 Ground Truth.csv
+3,SYN-L4-003,Personal Auto,parking-lot hit-and-run,12,12,2,Level 4 Claim Packet 3.zip,Level 4 Claim Packet 3 Ground Truth.csv
+4,SYN-L4-004,Personal Auto,hail damage to vehicle,7,7,2,Level 4 Claim Packet 4.zip,Level 4 Claim Packet 4 Ground Truth.csv
+5,SYN-L4-005,Personal Auto,two-car intersection collision,14,14,2,Level 4 Claim Packet 5.zip,Level 4 Claim Packet 5 Ground Truth.csv
+6,SYN-L4-006,Homeowners,water heater supply line failure,8,8,2,Level 4 Claim Packet 6.zip,Level 4 Claim Packet 6 Ground Truth.csv
+7,SYN-L4-007,Homeowners,tree damage to roof,11,11,2,Level 4 Claim Packet 7.zip,Level 4 Claim Packet 7 Ground Truth.csv
+8,SYN-L4-008,Homeowners,kitchen smoke and fire,15,15,2,Level 4 Claim Packet 8.zip,Level 4 Claim Packet 8 Ground Truth.csv
+9,SYN-L4-009,Homeowners,residential burglary,10,10,2,Level 4 Claim Packet 9.zip,Level 4 Claim Packet 9 Ground Truth.csv
+10,SYN-L4-010,Homeowners,sewer backup and mitigation,13,13,2,Level 4 Claim Packet 10.zip,Level 4 Claim Packet 10 Ground Truth.csv
+11,SYN-L4-011,Commercial Auto,box truck loading-dock collision,6,6,2,Level 4 Claim Packet 11.zip,Level 4 Claim Packet 11 Ground Truth.csv
+12,SYN-L4-012,Commercial Auto,delivery van sideswipe,9,9,2,Level 4 Claim Packet 12.zip,Level 4 Claim Packet 12 Ground Truth.csv
+13,SYN-L4-013,Commercial Auto,fleet vehicle windshield damage,12,12,2,Level 4 Claim Packet 13.zip,Level 4 Claim Packet 13 Ground Truth.csv
+14,SYN-L4-014,Commercial Auto,tractor-trailer backing accident,7,7,2,Level 4 Claim Packet 14.zip,Level 4 Claim Packet 14 Ground Truth.csv
+15,SYN-L4-015,Commercial Auto,service truck intersection crash,14,14,2,Level 4 Claim Packet 15.zip,Level 4 Claim Packet 15 Ground Truth.csv
+16,SYN-L4-016,BOP,retail sprinkler discharge,8,8,2,Level 4 Claim Packet 16.zip,Level 4 Claim Packet 16 Ground Truth.csv
+17,SYN-L4-017,BOP,restaurant hood fire,11,11,2,Level 4 Claim Packet 17.zip,Level 4 Claim Packet 17 Ground Truth.csv
+18,SYN-L4-018,BOP,office break-in,15,15,2,Level 4 Claim Packet 18.zip,Level 4 Claim Packet 18 Ground Truth.csv
+19,SYN-L4-019,BOP,bakery refrigeration loss,10,10,2,Level 4 Claim Packet 19.zip,Level 4 Claim Packet 19 Ground Truth.csv
+20,SYN-L4-020,BOP,salon water damage,13,13,2,Level 4 Claim Packet 20.zip,Level 4 Claim Packet 20 Ground Truth.csv
+21,SYN-L4-021,CGL,customer slip and fall,6,6,2,Level 4 Claim Packet 21.zip,Level 4 Claim Packet 21 Ground Truth.csv
+22,SYN-L4-022,CGL,contractor damage to client flooring,9,9,2,Level 4 Claim Packet 22.zip,Level 4 Claim Packet 22 Ground Truth.csv
+23,SYN-L4-023,CGL,restaurant patron injury,12,12,2,Level 4 Claim Packet 23.zip,Level 4 Claim Packet 23 Ground Truth.csv
+24,SYN-L4-024,CGL,completed-work water damage,7,7,2,Level 4 Claim Packet 24.zip,Level 4 Claim Packet 24 Ground Truth.csv
+25,SYN-L4-025,CGL,vendor trip hazard injury,14,14,2,Level 4 Claim Packet 25.zip,Level 4 Claim Packet 25 Ground Truth.csv
+26,SYN-L4-026,Commercial Property / TPP,warehouse windstorm damage,8,8,2,Level 4 Claim Packet 26.zip,Level 4 Claim Packet 26 Ground Truth.csv
+27,SYN-L4-027,Commercial Property / TPP,tenant equipment water damage,11,11,2,Level 4 Claim Packet 27.zip,Level 4 Claim Packet 27 Ground Truth.csv
+28,SYN-L4-028,Commercial Property / TPP,machine shop electrical fire,15,15,2,Level 4 Claim Packet 28.zip,Level 4 Claim Packet 28 Ground Truth.csv
+29,SYN-L4-029,Commercial Property / TPP,commercial roof hail damage,10,10,2,Level 4 Claim Packet 29.zip,Level 4 Claim Packet 29 Ground Truth.csv
+30,SYN-L4-030,Commercial Property / TPP,inventory damage from burst pipe,13,13,2,Level 4 Claim Packet 30.zip,Level 4 Claim Packet 30 Ground Truth.csv

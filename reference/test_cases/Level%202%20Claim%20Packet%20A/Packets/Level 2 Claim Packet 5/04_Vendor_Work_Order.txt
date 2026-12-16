@@ -1,0 +1,7 @@
+Vendor Work Order
+
+Claim: SYN-L2-005
+Policy line: CGL
+Loss category: customer slip and fall
+Document date: February 27, 2026
+Event referenced: Estimate received on February 16, 2026. 

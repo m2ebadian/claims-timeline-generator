@@ -1,0 +1,108 @@
+{
+  "case": "L3_packet_09",
+  "claim_id": "SYN-L3-009-2026",
+  "level": 3,
+  "line": "Commercial Auto",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 9 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-03-26",
+      "event_type": "loss",
+      "summary": "lane-change collision",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-03-14",
+      "ao_event_label": "lane-change collision"
+    },
+    {
+      "event_date": "2026-03-26",
+      "event_type": "other",
+      "summary": "police report",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-03-10",
+      "ao_event_label": "police report"
+    },
+    {
+      "event_date": "2026-03-26",
+      "event_type": "other",
+      "summary": "fleet dispatch review",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-03-15",
+      "ao_event_label": "fleet dispatch review",
+      "date_text": "four days ago"
+    },
+    {
+      "event_date": "2026-03-26",
+      "event_type": "inspection",
+      "summary": "vehicle inspection",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-03-14",
+      "ao_event_label": "vehicle inspection"
+    },
+    {
+      "event_date": "2026-03-26",
+      "event_type": "inspection",
+      "summary": "cargo inspection",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-03-20",
+      "ao_event_label": "cargo inspection",
+      "date_text": "five days ago"
+    },
+    {
+      "event_date": "2026-03-26",
+      "event_type": "estimate",
+      "summary": "repair estimate",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-03-18",
+      "ao_event_label": "repair estimate"
+    },
+    {
+      "event_date": "2026-03-26",
+      "event_type": "other",
+      "summary": "vehicle released",
+      "source": [
+        "07_Contractor_Status"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-03-26",
+      "ao_event_label": "vehicle released",
+      "date_text": "five days ago"
+    },
+    {
+      "event_date": "2026-03-26",
+      "event_type": "payment",
+      "summary": "payment issued",
+      "source": [
+        "08_Claim_Review"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-03-26",
+      "ao_event_label": "payment issued"
+    }
+  ]
+}

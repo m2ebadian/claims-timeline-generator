@@ -1,0 +1,9 @@
+Packet,Claim ID,Policy Type,Scenario,Event,Event Date,Source Document,Source Document Date,Extraction Type,Relative Expression,Anchor Date,Relative Unit,Status
+30,SYN-L3-030-2026,Commercial Property / TPP,Electrical surge equipment loss,electrical surge,"July 30, 2026",01_First_Notice_of_Loss.pdf,"July 14, 2026",Referenced,,,,Completed
+30,SYN-L3-030-2026,Commercial Property / TPP,Electrical surge equipment loss,electrician dispatched,"July 30, 2026",02_Adjuster_Activity.txt,"July 17, 2026",Relative,three days ago,"July 17, 2026",day,Completed
+30,SYN-L3-030-2026,Commercial Property / TPP,Electrical surge equipment loss,equipment shutdown,"July 30, 2026",03_Vendor_Work_Order.jpg,"July 22, 2026",Relative,one week ago,"July 22, 2026",day,Completed
+30,SYN-L3-030-2026,Commercial Property / TPP,Electrical surge equipment loss,diagnostic report,"July 30, 2026",04_Insured_Email.docx,"July 18, 2026",Referenced,,,,Completed
+30,SYN-L3-030-2026,Commercial Property / TPP,Electrical surge equipment loss,adjuster inspection,"July 30, 2026",05_Field_Inspection.csv,"July 24, 2026",Relative,five days ago,"July 24, 2026",day,Completed
+30,SYN-L3-030-2026,Commercial Property / TPP,Electrical surge equipment loss,replacement quote,"July 30, 2026",06_Claims_Correspondence.pdf,"July 22, 2026",Explicit,,,,Completed
+30,SYN-L3-030-2026,Commercial Property / TPP,Electrical surge equipment loss,equipment installed,"July 30, 2026",07_Contractor_Status.txt,"August 4, 2026",Relative,ten days ago,"August 4, 2026",day,Completed
+30,SYN-L3-030-2026,Commercial Property / TPP,Electrical surge equipment loss,payment issued,"July 30, 2026",08_Claim_Review.jpg,"July 30, 2026",Explicit,,,,Issued

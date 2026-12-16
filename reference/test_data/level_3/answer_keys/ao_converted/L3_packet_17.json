@@ -1,0 +1,83 @@
+{
+  "case": "L3_packet_17",
+  "claim_id": "SYN-L3-017-2026",
+  "level": 3,
+  "line": "CGL",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 17 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-05-05",
+      "event_type": "loss",
+      "summary": "pipe fitting failure",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-01",
+      "ao_event_label": "pipe fitting failure"
+    },
+    {
+      "event_date": "2026-05-05",
+      "event_type": "contact",
+      "summary": "property manager complaint",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-04-27",
+      "ao_event_label": "property manager complaint"
+    },
+    {
+      "event_date": "2026-05-05",
+      "event_type": "inspection",
+      "summary": "contractor site visit",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-05",
+      "ao_event_label": "contractor site visit",
+      "date_text": "one week ago"
+    },
+    {
+      "event_date": "2026-05-05",
+      "event_type": "repair",
+      "summary": "mitigation started",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-05-01",
+      "ao_event_label": "mitigation started"
+    },
+    {
+      "event_date": "2026-05-05",
+      "event_type": "estimate",
+      "summary": "expert evaluation",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-05-06",
+      "ao_event_label": "expert evaluation",
+      "date_text": "four days ago"
+    },
+    {
+      "event_date": "2026-05-05",
+      "event_type": "decision",
+      "summary": "liability determination",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "explicit",
+      "artifact_date": "2026-05-05",
+      "ao_event_label": "liability determination"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Claim: SYN-L4-015
+Policy line: Commercial Auto
+Loss description: service truck intersection crash
+Record date: May 13, 2026
+
+On May 13, 2026, adjuster reviewed coverage and vendor documentation.

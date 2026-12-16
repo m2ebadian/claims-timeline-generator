@@ -1,0 +1,7 @@
+Packet,Claim ID,Policy Type,Scenario,Event,Event Date,Source Document,Source Document Date,Extraction Type,Relative Expression,Anchor Date,Relative Unit,Status
+8,SYN-L3-008-2026,Homeowners,Wind-damaged roof,wind damage discovered,"March 12, 2026",01_First_Notice_of_Loss.txt,"March 8, 2026",Referenced,,,,Completed
+8,SYN-L3-008-2026,Homeowners,Wind-damaged roof,emergency tarp,"March 12, 2026",02_Adjuster_Activity.jpg,"March 6, 2026",Relative,two days ago,"March 6, 2026",day,Completed
+8,SYN-L3-008-2026,Homeowners,Wind-damaged roof,claim reported,"March 12, 2026",03_Vendor_Work_Order.docx,"March 10, 2026",Relative,five days ago,"March 10, 2026",day,Completed
+8,SYN-L3-008-2026,Homeowners,Wind-damaged roof,roofer inspection,"March 12, 2026",04_Insured_Email.csv,"March 8, 2026",Referenced,,,,Completed
+8,SYN-L3-008-2026,Homeowners,Wind-damaged roof,adjuster inspection,"March 12, 2026",05_Field_Inspection.pdf,"March 11, 2026",Relative,two days ago,"March 11, 2026",day,Completed
+8,SYN-L3-008-2026,Homeowners,Wind-damaged roof,roof replacement,"March 12, 2026",06_Claims_Correspondence.txt,"March 12, 2026",Explicit,,,,Completed

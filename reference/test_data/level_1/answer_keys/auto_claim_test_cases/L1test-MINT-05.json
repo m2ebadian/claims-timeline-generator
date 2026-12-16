@@ -1,0 +1,115 @@
+{
+  "case": "L4-MINT-01",
+  "level": 4,
+  "what_makes_it_hard": "Undated adjuster log and estimate: inspection = tow delivery + 3 days; estimate = inspection + 1 (chain); approval = supplement + 2 business days; rental return and payment need other artifacts. Estimate 'Printed' date is a trap.",
+  "events": [
+    {
+      "event_date": "2026-05-04",
+      "event_type": "loss",
+      "summary": "Sideswiped while merging on I-496",
+      "source": [
+        "01_FNOL"
+      ],
+      "source_excerpt": "Date of Loss: May 4, 2026"
+    },
+    {
+      "event_date": "2026-05-04",
+      "event_type": "contact",
+      "summary": "Claim reported to insurer",
+      "source": [
+        "01_FNOL"
+      ],
+      "source_excerpt": "Date Reported: May 4, 2026"
+    },
+    {
+      "event_date": "2026-05-04",
+      "event_type": "contact",
+      "summary": "Adjuster spoke with insured",
+      "source": [
+        "03_Adjuster_Log_2026-05-18"
+      ],
+      "source_excerpt": "Spoke with insured on the day of loss."
+    },
+    {
+      "event_date": "2026-05-04",
+      "event_type": "other",
+      "summary": "Vehicle towed to Eastside Auto Body",
+      "source": [
+        "02_Tow_Receipt"
+      ],
+      "source_excerpt": "Delivered to Eastside Auto Body: May 4, 2026 at 6:10 PM"
+    },
+    {
+      "event_date": "2026-05-07",
+      "event_type": "inspection",
+      "summary": "Field inspection at Eastside Auto Body",
+      "source": [
+        "03_Adjuster_Log_2026-05-18"
+      ],
+      "source_excerpt": "Field inspection completed three days after the vehicle arrived at Eastside Auto Body."
+    },
+    {
+      "event_date": "2026-05-08",
+      "event_type": "estimate",
+      "summary": "Initial estimate of $4,000.70 prepared",
+      "source": [
+        "04_Repair_Estimate"
+      ],
+      "source_excerpt": "Estimate prepared the day after the field inspection."
+    },
+    {
+      "event_date": "2026-05-12",
+      "event_type": "estimate",
+      "summary": "Supplement of $1,318.25 submitted (airbag sensor)",
+      "source": [
+        "05_Supplemental_Request"
+      ],
+      "source_excerpt": "Supplement submitted: 05/12/2026"
+    },
+    {
+      "event_date": "2026-05-14",
+      "event_type": "decision",
+      "summary": "Supplement approved",
+      "source": [
+        "03_Adjuster_Log_2026-05-18"
+      ],
+      "source_excerpt": "Supplement approved two business days after the shop submitted it."
+    },
+    {
+      "event_date": "2026-05-22",
+      "event_type": "repair",
+      "summary": "Repairs completed",
+      "source": [
+        "06_Final_Invoice"
+      ],
+      "source_excerpt": "Repairs completed May 22, 2026."
+    },
+    {
+      "event_date": "2026-05-23",
+      "event_type": "other",
+      "summary": "Insured picked up repaired vehicle",
+      "source": [
+        "07_Insured_Email"
+      ],
+      "source_excerpt": "I picked up my Tucson on Saturday, May 23."
+    },
+    {
+      "event_date": "2026-05-23",
+      "event_type": "other",
+      "summary": "Rental vehicle returned",
+      "source": [
+        "08_Rental_Invoice"
+      ],
+      "source_excerpt": "Rental returned the same day the renter picked up her repaired vehicle."
+    },
+    {
+      "event_date": "2026-05-29",
+      "event_type": "payment",
+      "summary": "Final payment of $4,818.95 issued",
+      "source": [
+        "09_Payment_Letter"
+      ],
+      "source_excerpt": "Payment was issued one week after the repair facility reported completion."
+    }
+  ]
+}

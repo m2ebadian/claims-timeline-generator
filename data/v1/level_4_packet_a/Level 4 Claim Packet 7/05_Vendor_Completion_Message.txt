@@ -1,0 +1,8 @@
+Claim: SYN-L4-007
+Policy line: Homeowners
+Loss description: tree damage to roof
+Record date: March 14, 2026
+
+RE: WO-007-B
+Work for WO-007-B was completed 5 calendar days after the start date recorded on the work order.
+The completion message does not separately list the completion date.

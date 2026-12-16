@@ -1,0 +1,8 @@
+Claim Review
+Claim: SYN-L3-011-2026 | Policy: CGL | Record date: April 7, 2026
+
+Loss type: Contractor property damage. Reference: SYN-L3-011-2026. This is a synthetic claim record for evaluation.
+
+Activity record: Settlement issued occurred on April 7, 2026. The event was recorded at the time of occurrence.
+
+Supporting information was received from the relevant party.

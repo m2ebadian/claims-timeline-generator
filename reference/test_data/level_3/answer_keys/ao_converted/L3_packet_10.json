@@ -1,0 +1,97 @@
+{
+  "case": "L3_packet_10",
+  "claim_id": "SYN-L3-010-2026",
+  "level": 3,
+  "line": "BOP",
+  "note": "Converted from Auto-Owners' 'Level 3 Claim Packet 10 Ground Truth.csv'. event_type was added by us from the event label; the dates, events and sources are Auto-Owners'.",
+  "events": [
+    {
+      "event_date": "2026-03-27",
+      "event_type": "loss",
+      "summary": "forced entry discovered",
+      "source": [
+        "01_First_Notice_of_Loss"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-03-20",
+      "ao_event_label": "forced entry discovered"
+    },
+    {
+      "event_date": "2026-03-27",
+      "event_type": "other",
+      "summary": "police response",
+      "source": [
+        "02_Adjuster_Activity"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-03-23",
+      "ao_event_label": "police response",
+      "date_text": "one week ago"
+    },
+    {
+      "event_date": "2026-03-27",
+      "event_type": "repair",
+      "summary": "door secured",
+      "source": [
+        "03_Vendor_Work_Order"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-03-24",
+      "ao_event_label": "door secured",
+      "date_text": "one week ago"
+    },
+    {
+      "event_date": "2026-03-27",
+      "event_type": "other",
+      "summary": "inventory count",
+      "source": [
+        "04_Insured_Email"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-03-20",
+      "ao_event_label": "inventory count"
+    },
+    {
+      "event_date": "2026-03-27",
+      "event_type": "decision",
+      "summary": "security review",
+      "source": [
+        "05_Field_Inspection"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-03-28",
+      "ao_event_label": "security review",
+      "date_text": "one week ago"
+    },
+    {
+      "event_date": "2026-03-27",
+      "event_type": "estimate",
+      "summary": "contents valuation",
+      "source": [
+        "06_Claims_Correspondence"
+      ],
+      "source_excerpt": "",
+      "date_basis": "relative",
+      "artifact_date": "2026-03-26",
+      "ao_event_label": "contents valuation",
+      "date_text": "two days ago"
+    },
+    {
+      "event_date": "2026-03-27",
+      "event_type": "repair",
+      "summary": "door replacement",
+      "source": [
+        "07_Contractor_Status"
+      ],
+      "source_excerpt": "",
+      "date_basis": "referenced",
+      "artifact_date": "2026-03-30",
+      "ao_event_label": "door replacement"
+    }
+  ]
+}

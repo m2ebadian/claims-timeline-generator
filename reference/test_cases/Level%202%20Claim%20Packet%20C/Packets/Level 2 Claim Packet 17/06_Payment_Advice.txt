@@ -1,0 +1,7 @@
+Payment Advice
+
+Claim: SYN-L2-017
+Policy line: CGL
+Loss category: restaurant scald injury
+Document date: May 27, 2026
+Event referenced: Payment issued on May 23, 2026. 

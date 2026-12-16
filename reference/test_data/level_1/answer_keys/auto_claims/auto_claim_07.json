@@ -1,0 +1,151 @@
+{
+  "case": "Auto Claim 7",
+  "claim_number": "SYN-AUTO-007",
+  "level": 1,
+  "events": [
+    {
+      "event_date": "2026-06-03",
+      "event_type": "loss",
+      "summary": "Parked Subaru hit by a pickup that drove off",
+      "source": [
+        "01_FNOL",
+        "04_Witness_Statement",
+        "05_Surveillance_Still"
+      ],
+      "source_excerpt": "on June 3, 2026 at approximately 6:40 PM, the vehicle was struck while parked"
+    },
+    {
+      "event_date": "2026-06-03",
+      "event_type": "contact",
+      "summary": "Claim reported",
+      "source": [
+        "01_FNOL"
+      ],
+      "source_excerpt": "The claim was reported on June 3, 2026 at 8:12 PM."
+    },
+    {
+      "event_date": "2026-06-03",
+      "event_type": "other",
+      "summary": "Police responded to Lakeside Market",
+      "source": [
+        "02_Police_Incident_Report"
+      ],
+      "source_excerpt": "On June 3, 2026 at 7:05 PM, Officer Lena Ortiz responded to Lakeside Market"
+    },
+    {
+      "event_date": "2026-06-04",
+      "event_type": "contact",
+      "summary": "Adjuster's first contact with insured",
+      "source": [
+        "06_Adjuster_Activity"
+      ],
+      "source_excerpt": "Initial contact completed with insured."
+    },
+    {
+      "event_date": "2026-06-04",
+      "event_type": "other",
+      "summary": "Witness gave statement",
+      "source": [
+        "04_Witness_Statement"
+      ],
+      "source_excerpt": "Statement obtained: June 4, 2026"
+    },
+    {
+      "event_date": "2026-06-05",
+      "event_type": "other",
+      "summary": "Police reviewed video and found a partial plate",
+      "source": [
+        "07_Police_Followup",
+        "06_Adjuster_Activity"
+      ],
+      "source_excerpt": "Police reviewed preserved surveillance footage on June 5, 2026 and identified a partial license plate."
+    },
+    {
+      "event_date": "2026-06-08",
+      "event_type": "inspection",
+      "summary": "Vehicle inspected at Northside Collision",
+      "source": [
+        "08_Repair_Estimate",
+        "03_Insured_Text_Transcript",
+        "06_Adjuster_Activity"
+      ],
+      "source_excerpt": "Vehicle inspected: June 8, 2026"
+    },
+    {
+      "event_date": "2026-06-08",
+      "event_type": "estimate",
+      "summary": "Repair estimate of $4,286.70 prepared",
+      "source": [
+        "08_Repair_Estimate"
+      ],
+      "source_excerpt": "Estimate prepared: June 8, 2026"
+    },
+    {
+      "event_date": "2026-06-10",
+      "event_type": "other",
+      "summary": "Police identified other vehicle and driver",
+      "source": [
+        "07_Police_Followup",
+        "06_Adjuster_Activity"
+      ],
+      "source_excerpt": "On June 10, 2026, investigators identified the other vehicle as a 2020 Ford F-150 and identified its driver."
+    },
+    {
+      "event_date": "2026-06-11",
+      "event_type": "decision",
+      "summary": "Repairs authorized to begin",
+      "source": [
+        "08_Repair_Estimate"
+      ],
+      "source_excerpt": "Repairs authorized to begin June 11, 2026."
+    },
+    {
+      "event_date": "2026-06-11",
+      "event_type": "other",
+      "summary": "Other driver's insurer opened liability investigation",
+      "source": [
+        "09_Other_Carrier_Letter"
+      ],
+      "source_excerpt": "Prairie Mutual confirmed that its liability investigation was opened on June 11, 2026."
+    },
+    {
+      "event_date": "2026-06-12",
+      "event_type": "other",
+      "summary": "Subrogation referral opened",
+      "source": [
+        "10_Subrogation_Referral",
+        "06_Adjuster_Activity"
+      ],
+      "source_excerpt": "The subrogation referral was opened on June 12, 2026"
+    },
+    {
+      "event_date": "2026-06-18",
+      "event_type": "repair",
+      "summary": "Repairs completed",
+      "source": [
+        "11_Repair_Completion",
+        "06_Adjuster_Activity"
+      ],
+      "source_excerpt": "Repairs were completed on June 18, 2026."
+    },
+    {
+      "event_date": "2026-06-19",
+      "event_type": "other",
+      "summary": "Insured picked up repaired vehicle",
+      "source": [
+        "11_Repair_Completion"
+      ],
+      "source_excerpt": "Jordan Mercer picked up the repaired vehicle on June 19, 2026."
+    },
+    {
+      "event_date": "2026-06-20",
+      "event_type": "payment",
+      "summary": "Repair payment of $3,786.70 issued to shop",
+      "source": [
+        "12_Payment_Summary",
+        "06_Adjuster_Activity"
+      ],
+      "source_excerpt": "Payment was issued to Northside Collision on June 20, 2026."
+    }
+  ]
+}

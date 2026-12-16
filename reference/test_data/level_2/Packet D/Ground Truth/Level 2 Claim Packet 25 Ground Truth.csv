@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-025,2026-06-27,Loss occurred: intersection injury crash,Referenced,01_First_Notice_of_Loss.txt; 07_Incident_Report.pdf; 09_Service_Invoice.csv,2026-07-03; 2026-07-06; 2026-07-07,Personal Auto
+SYN-L2-025,2026-06-29,claim reported,Referenced,02_Adjuster_Diary.jpg; 10_Recorded_Call_Summary.docx,2026-07-01; 2026-07-06,Personal Auto
+SYN-L2-025,2026-07-02,inspection completed,Referenced,03_Insured_Email.pdf; 07_Incident_Report.pdf,2026-07-12; 2026-07-06,Personal Auto
+SYN-L2-025,2026-07-06,estimate prepared,Referenced,04_Vendor_Work_Order.pdf; 10_Recorded_Call_Summary.docx,2026-07-12; 2026-07-06,Personal Auto
+SYN-L2-025,2026-07-11,repairs authorized,Referenced,05_Inspection_Report.txt,2026-07-16,Personal Auto
+SYN-L2-025,2026-07-18,payment issued,Referenced,06_Payment_Advice.csv; 08_Contractor_Letter.docx; 11_Repair_Update.docx,2026-07-20; 2026-07-24; 2026-07-30,Personal Auto

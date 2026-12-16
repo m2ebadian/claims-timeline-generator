@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-002,2026-01-17,Loss occurred: burst kitchen supply line,Referenced,01_First_Notice_of_Loss.docx; 08_Contractor_Letter.docx,2026-01-18; 2026-01-23,Homeowners
+SYN-L2-002,2026-01-19,emergency service completed,Referenced,02_Adjuster_Diary.jpg; 07_Incident_Report.jpg; 10_Recorded_Call_Summary.csv,2026-01-29; 2026-02-17; 2026-02-08,Homeowners
+SYN-L2-002,2026-01-22,adjuster inspected,Referenced,03_Insured_Email.csv,2026-01-31,Homeowners
+SYN-L2-002,2026-01-26,estimate received,Referenced,04_Vendor_Work_Order.pdf,2026-01-28,Homeowners
+SYN-L2-002,2026-01-31,restoration completed,Referenced,05_Inspection_Report.pdf; 09_Service_Invoice.pdf,2026-02-01; 2026-02-03,Homeowners
+SYN-L2-002,2026-02-07,payment issued,Referenced,06_Payment_Advice.csv; 07_Incident_Report.jpg; 10_Recorded_Call_Summary.csv,2026-02-13; 2026-02-17; 2026-02-08,Homeowners

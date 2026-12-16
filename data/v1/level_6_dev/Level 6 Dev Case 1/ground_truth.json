@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-f14062ebccbf59a2898c483b63cafeaf",
+  "level": 6,
+  "line_of_business": "Personal Auto",
+  "claim_id": "DEV-L6-001",
+  "origin": "generated: data/generated/build_level5_6.py (developer-made, not AO data)",
+  "events": [
+    {
+      "event_id": "dev-l6-001-01",
+      "event_date": "2026-08-03",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "August 3, 2026",
+      "event_type": "contact",
+      "summary": "Claim reported",
+      "source": "art-59fea73acc2552ecab7253ac7153c19c",
+      "artifact_date": "2026-08-03",
+      "source_excerpt": "Claim: DEV-L6-001 | Reported: August 3, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-59fea73acc2552ecab7253ac7153c19c",
+          "artifact_date": "2026-08-03",
+          "excerpt": "Claim: DEV-L6-001 | Reported: August 3, 2026"
+        }
+      ],
+      "amounts": [],
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l6-001-02",
+      "event_date": "2026-08-02",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "August 2, 2026",
+      "event_type": "loss",
+      "summary": "Car hit in a parking lot",
+      "source": "art-59fea73acc2552ecab7253ac7153c19c",
+      "artifact_date": "2026-08-03",
+      "source_excerpt": "The insured's car was hit in a parking lot on August 2, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-59fea73acc2552ecab7253ac7153c19c",
+          "artifact_date": "2026-08-03",
+          "excerpt": "The insured's car was hit in a parking lot on August 2, 2026."
+        }
+      ],
+      "amounts": [],
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l6-001-03",
+      "event_date": null,
+      "date_precision": "unknown",
+      "date_basis": "unknown",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Repairs to the car completed",
+      "source": "art-839eee23bb9550359490096cf7333fd3",
+      "artifact_date": "2026-08-20",
+      "source_excerpt": "Repairs to the car were completed.",
+      "evidence": [
+        {
+          "artifact_id": "art-839eee23bb9550359490096cf7333fd3",
+          "artifact_date": "2026-08-20",
+          "excerpt": "Repairs to the car were completed."
+        }
+      ],
+      "amounts": [],
+      "flags": [
+        "undated"
+      ],
+      "conflicts": []
+    },
+    {
+      "event_id": "dev-l6-001-04",
+      "event_date": "2026-08-21",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": "2026-08-21",
+      "event_type": "payment",
+      "summary": "Payment issued to the insured",
+      "source": "art-55194a35d447591f8611e0eb2c0bb4c2",
+      "artifact_date": null,
+      "source_excerpt": "Payment of $1,750.00 issued to the insured.",
+      "evidence": [
+        {
+          "artifact_id": "art-55194a35d447591f8611e0eb2c0bb4c2",
+          "artifact_date": null,
+          "excerpt": "Payment of $1,750.00 issued to the insured."
+        }
+      ],
+      "amounts": [
+        "$1,750.00"
+      ],
+      "flags": [
+        "gap"
+      ],
+      "conflicts": []
+    }
+  ]
+}

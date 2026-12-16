@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-029,2026-07-25,Loss occurred: landscaper property damage,Referenced,01_First_Notice_of_Loss.txt,2026-07-29,CGL
+SYN-L2-029,2026-07-27,emergency service completed,Referenced,02_Adjuster_Diary.docx; 09_Service_Invoice.docx,2026-07-28; 2026-08-08,CGL
+SYN-L2-029,2026-07-30,adjuster inspected,Referenced,03_Insured_Email.txt; 07_Incident_Report.pdf,2026-08-03; 2026-08-07,CGL
+SYN-L2-029,2026-08-03,estimate received,Referenced,04_Vendor_Work_Order.pdf; 08_Contractor_Letter.csv,2026-08-06; 2026-08-09,CGL
+SYN-L2-029,2026-08-08,restoration completed,Referenced,05_Inspection_Report.docx,2026-08-16,CGL
+SYN-L2-029,2026-08-15,payment issued,Referenced,06_Payment_Advice.txt,2026-08-26,CGL

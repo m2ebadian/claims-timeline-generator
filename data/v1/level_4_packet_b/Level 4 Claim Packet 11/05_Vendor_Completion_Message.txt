@@ -1,0 +1,8 @@
+Claim: SYN-L4-011
+Policy line: Commercial Auto
+Loss description: box truck loading-dock collision
+Record date: April 15, 2026
+
+RE: WO-011-B
+Work for WO-011-B was completed 5 calendar days after the start date recorded on the work order.
+The completion message does not separately list the completion date.

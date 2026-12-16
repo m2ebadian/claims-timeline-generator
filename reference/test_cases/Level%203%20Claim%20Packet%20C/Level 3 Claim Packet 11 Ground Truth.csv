@@ -1,0 +1,9 @@
+Packet,Claim ID,Policy Type,Scenario,Event,Event Date,Source Document,Source Document Date,Extraction Type,Relative Expression,Anchor Date,Relative Unit,Status
+11,SYN-L3-011-2026,CGL,Contractor property damage,customer property damaged,"April 7, 2026",01_First_Notice_of_Loss.csv,"March 22, 2026",Referenced,,,,Completed
+11,SYN-L3-011-2026,CGL,Contractor property damage,job supervisor report,"April 7, 2026",02_Adjuster_Activity.pdf,"March 22, 2026",Explicit,,,,Completed
+11,SYN-L3-011-2026,CGL,Contractor property damage,site photos reviewed,"April 7, 2026",03_Vendor_Work_Order.txt,"March 25, 2026",Relative,two days ago,"March 25, 2026",day,Completed
+11,SYN-L3-011-2026,CGL,Contractor property damage,property owner contacted,"April 7, 2026",04_Insured_Email.jpg,"March 30, 2026",Referenced,,,,Completed
+11,SYN-L3-011-2026,CGL,Contractor property damage,expert inspection,"April 7, 2026",05_Field_Inspection.docx,"April 3, 2026",Relative,one week ago,"April 3, 2026",day,Completed
+11,SYN-L3-011-2026,CGL,Contractor property damage,liability review,"April 7, 2026",06_Claims_Correspondence.csv,"March 30, 2026",Explicit,,,,Completed
+11,SYN-L3-011-2026,CGL,Contractor property damage,repair authorization,"April 7, 2026",07_Contractor_Status.pdf,"April 5, 2026",Relative,three days ago,"April 5, 2026",day,Completed
+11,SYN-L3-011-2026,CGL,Contractor property damage,settlement issued,"April 7, 2026",08_Claim_Review.txt,"April 7, 2026",Explicit,,,,Completed

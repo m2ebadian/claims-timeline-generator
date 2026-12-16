@@ -1,0 +1,7 @@
+Packet,Claim ID,Policy Type,Scenario,Event,Event Date,Source Document,Source Document Date,Extraction Type,Relative Expression,Anchor Date,Relative Unit,Status
+12,SYN-L3-012-2026,Commercial Property / TPP,Sprinkler discharge,sprinkler release,"April 5, 2026",01_First_Notice_of_Loss.jpg,"March 30, 2026",Referenced,,,,Completed
+12,SYN-L3-012-2026,Commercial Property / TPP,Sprinkler discharge,facility shutdown,"April 5, 2026",02_Adjuster_Activity.docx,"April 7, 2026",Relative,ten days ago,"April 7, 2026",day,Completed
+12,SYN-L3-012-2026,Commercial Property / TPP,Sprinkler discharge,water extraction,"April 5, 2026",03_Vendor_Work_Order.csv,"April 1, 2026",Relative,three days ago,"April 1, 2026",day,Completed
+12,SYN-L3-012-2026,Commercial Property / TPP,Sprinkler discharge,equipment assessment,"April 5, 2026",04_Insured_Email.pdf,"April 3, 2026",Referenced,,,,Completed
+12,SYN-L3-012-2026,Commercial Property / TPP,Sprinkler discharge,adjuster inspection,"April 5, 2026",05_Field_Inspection.txt,"April 5, 2026",Relative,three days ago,"April 5, 2026",day,Completed
+12,SYN-L3-012-2026,Commercial Property / TPP,Sprinkler discharge,inventory reconciliation,"April 5, 2026",06_Claims_Correspondence.jpg,"April 5, 2026",Explicit,,,,Completed

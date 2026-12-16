@@ -1,0 +1,7 @@
+Vendor Work Order
+
+Claim: SYN-L2-017
+Policy line: CGL
+Loss category: restaurant scald injury
+Document date: May 18, 2026
+Event referenced: Estimate received on May 11, 2026. 

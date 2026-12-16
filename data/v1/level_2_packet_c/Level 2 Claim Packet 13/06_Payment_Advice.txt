@@ -1,0 +1,7 @@
+Payment Advice
+
+Claim: SYN-L2-013
+Policy line: Personal Auto
+Loss category: deer strike
+Document date: April 30, 2026
+Event referenced: Payment issued on April 25, 2026. 

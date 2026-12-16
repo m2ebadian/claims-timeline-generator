@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-58dd18adf3925ddfaada41e3d508df9b",
+  "level": 3,
+  "line_of_business": "BOP",
+  "claim_id": "SYN-L3-010-2026",
+  "origin": "reference/test_data/level_3/Packet B/Ground Truth/Level 3 Claim Packet 10 Ground Truth.csv",
+  "events": [
+    {
+      "event_id": "gt_001",
+      "event_date": "2026-03-27",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "forced entry discovered",
+      "source": "art-2c1be776860f50ffa68a053635ca740b",
+      "artifact_date": "2026-03-20",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-2c1be776860f50ffa68a053635ca740b",
+          "artifact_date": "2026-03-20",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_002",
+      "event_date": "2026-03-27",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "one week ago",
+      "event_type": "other",
+      "summary": "police response",
+      "source": "art-24d99384c32e5f5d9763018ac7fbf273",
+      "artifact_date": "2026-03-23",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-24d99384c32e5f5d9763018ac7fbf273",
+          "artifact_date": "2026-03-23",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "one week ago (anchor 2026-03-23)"
+    },
+    {
+      "event_id": "gt_003",
+      "event_date": "2026-03-27",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "one week ago",
+      "event_type": "repair",
+      "summary": "door secured",
+      "source": "art-908fbdb580ac5c9a824adcceed35b819",
+      "artifact_date": "2026-03-24",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-908fbdb580ac5c9a824adcceed35b819",
+          "artifact_date": "2026-03-24",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "one week ago (anchor 2026-03-24)"
+    },
+    {
+      "event_id": "gt_004",
+      "event_date": "2026-03-27",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "inventory count",
+      "source": "art-8a9bf88ccbac50ba91a08d12a76bdad6",
+      "artifact_date": "2026-03-20",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-8a9bf88ccbac50ba91a08d12a76bdad6",
+          "artifact_date": "2026-03-20",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    },
+    {
+      "event_id": "gt_005",
+      "event_date": "2026-03-27",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "one week ago",
+      "event_type": "inspection",
+      "summary": "security review",
+      "source": "art-c2bcd414e96e599e8f6e7e85fc43e2a5",
+      "artifact_date": "2026-03-28",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-c2bcd414e96e599e8f6e7e85fc43e2a5",
+          "artifact_date": "2026-03-28",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "one week ago (anchor 2026-03-28)"
+    },
+    {
+      "event_id": "gt_006",
+      "event_date": "2026-03-27",
+      "date_precision": "day",
+      "date_basis": "relative",
+      "date_text": "two days ago",
+      "event_type": "estimate",
+      "summary": "contents valuation",
+      "source": "art-ab53fb2d03cf5005830d4a0c1837aee9",
+      "artifact_date": "2026-03-26",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-ab53fb2d03cf5005830d4a0c1837aee9",
+          "artifact_date": "2026-03-26",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": "two days ago (anchor 2026-03-26)"
+    },
+    {
+      "event_id": "gt_007",
+      "event_date": "2026-03-27",
+      "date_precision": "day",
+      "date_basis": "referenced",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "door replacement",
+      "source": "art-a397a19d7eb956c8ac9466bfbf412e65",
+      "artifact_date": "2026-03-30",
+      "source_excerpt": null,
+      "evidence": [
+        {
+          "artifact_id": "art-a397a19d7eb956c8ac9466bfbf412e65",
+          "artifact_date": "2026-03-30",
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": [],
+      "dependency_chain": null
+    }
+  ]
+}

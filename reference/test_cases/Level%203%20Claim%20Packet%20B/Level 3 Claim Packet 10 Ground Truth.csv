@@ -1,0 +1,8 @@
+Packet,Claim ID,Policy Type,Scenario,Event,Event Date,Source Document,Source Document Date,Extraction Type,Relative Expression,Anchor Date,Relative Unit,Status
+10,SYN-L3-010-2026,BOP,Retail burglary,forced entry discovered,"March 27, 2026",01_First_Notice_of_Loss.csv,"March 20, 2026",Referenced,,,,Completed
+10,SYN-L3-010-2026,BOP,Retail burglary,police response,"March 27, 2026",02_Adjuster_Activity.pdf,"March 23, 2026",Relative,one week ago,"March 23, 2026",day,Completed
+10,SYN-L3-010-2026,BOP,Retail burglary,door secured,"March 27, 2026",03_Vendor_Work_Order.txt,"March 24, 2026",Relative,one week ago,"March 24, 2026",day,Completed
+10,SYN-L3-010-2026,BOP,Retail burglary,inventory count,"March 27, 2026",04_Insured_Email.jpg,"March 20, 2026",Referenced,,,,Completed
+10,SYN-L3-010-2026,BOP,Retail burglary,security review,"March 27, 2026",05_Field_Inspection.docx,"March 28, 2026",Relative,one week ago,"March 28, 2026",day,Completed
+10,SYN-L3-010-2026,BOP,Retail burglary,contents valuation,"March 27, 2026",06_Claims_Correspondence.csv,"March 26, 2026",Relative,two days ago,"March 26, 2026",day,Completed
+10,SYN-L3-010-2026,BOP,Retail burglary,door replacement,"March 27, 2026",07_Contractor_Status.pdf,"March 30, 2026",Referenced,,,,Completed

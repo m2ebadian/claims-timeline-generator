@@ -1,0 +1,7 @@
+Claim ID,Event Date,Event,Date Extraction Type,Source Document(s),Source Document Date(s),Policy Type
+SYN-L2-016,2026-04-25,Loss occurred: salon burglary,Referenced,01_First_Notice_of_Loss.txt,2026-04-27,BOP
+SYN-L2-016,2026-04-27,claim reported,Referenced,02_Adjuster_Diary.pdf,2026-04-30,BOP
+SYN-L2-016,2026-04-30,inspection completed,Referenced,03_Insured_Email.jpg; 07_Incident_Report.csv,2026-05-08; 2026-05-03,BOP
+SYN-L2-016,2026-05-04,estimate prepared,Referenced,04_Vendor_Work_Order.pdf,2026-05-05,BOP
+SYN-L2-016,2026-05-09,repairs authorized,Referenced,05_Inspection_Report.jpg,2026-05-17,BOP
+SYN-L2-016,2026-05-16,payment issued,Referenced,06_Payment_Advice.jpg; 08_Contractor_Letter.csv,2026-05-22; 2026-05-26,BOP

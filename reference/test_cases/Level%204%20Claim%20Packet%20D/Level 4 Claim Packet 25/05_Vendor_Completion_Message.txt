@@ -1,0 +1,8 @@
+Claim: SYN-L4-025
+Policy line: CGL
+Loss description: vendor trip hazard injury
+Record date: August 3, 2026
+
+RE: WO-025-B
+Work for WO-025-B was completed 3 calendar days after the start date recorded on the work order.
+The completion message does not separately list the completion date.

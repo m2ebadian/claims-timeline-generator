@@ -1,0 +1,311 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case-4e8aef2d2d0a56cb96599f15b12ce986",
+  "level": 1,
+  "line_of_business": "Personal Auto",
+  "claim_id": "SYN-AUTO-006",
+  "origin": "reference/test_data/level_1/answer_keys/auto_claims/auto_claim_06.json (hand-written by Mint Menakanit; converted by eval/import_mint_keys.py)",
+  "events": [
+    {
+      "event_id": "auto_claim_6-01",
+      "event_date": "2026-05-06",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "loss",
+      "summary": "Hail damaged windshield and roof while parked",
+      "source": "art-cf63a8650ec452d381cc86e74e5f9db9",
+      "artifact_date": null,
+      "source_excerpt": "on May 6, 2026 at 4:35 PM, the vehicle was parked at 8800 Westfield Road",
+      "evidence": [
+        {
+          "artifact_id": "art-cf63a8650ec452d381cc86e74e5f9db9",
+          "artifact_date": null,
+          "excerpt": "on May 6, 2026 at 4:35 PM, the vehicle was parked at 8800 Westfield Road"
+        },
+        {
+          "artifact_id": "art-113b49d787b753c492c40f9a19dd8e27",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_6-02",
+      "event_date": "2026-05-07",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Claim reported",
+      "source": "art-cf63a8650ec452d381cc86e74e5f9db9",
+      "artifact_date": null,
+      "source_excerpt": "The claim was reported on May 7, 2026 at 8:12 AM.",
+      "evidence": [
+        {
+          "artifact_id": "art-cf63a8650ec452d381cc86e74e5f9db9",
+          "artifact_date": null,
+          "excerpt": "The claim was reported on May 7, 2026 at 8:12 AM."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_6-03",
+      "event_date": "2026-05-07",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "contact",
+      "summary": "Insured uploaded damage photos",
+      "source": "art-02110c4eca2a510ea4ae9f5febbd4ad4",
+      "artifact_date": null,
+      "source_excerpt": "I uploaded pictures of the windshield and roof damage today, May 7, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-02110c4eca2a510ea4ae9f5febbd4ad4",
+          "artifact_date": null,
+          "excerpt": "I uploaded pictures of the windshield and roof damage today, May 7, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_6-04",
+      "event_date": "2026-05-07",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Coverage verified",
+      "source": "art-3566dd96c66a517789c0f910e795becf",
+      "artifact_date": null,
+      "source_excerpt": "Coverage verified and weather report requested.",
+      "evidence": [
+        {
+          "artifact_id": "art-3566dd96c66a517789c0f910e795becf",
+          "artifact_date": null,
+          "excerpt": "Coverage verified and weather report requested."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_6-05",
+      "event_date": "2026-05-08",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Windshield replaced and camera calibrated",
+      "source": "art-e0dd1e93c58d5bc59160417fde260b3c",
+      "artifact_date": null,
+      "source_excerpt": "Windshield replacement May 8, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-e0dd1e93c58d5bc59160417fde260b3c",
+          "artifact_date": null,
+          "excerpt": "Windshield replacement May 8, 2026"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_6-06",
+      "event_date": "2026-05-11",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "inspection",
+      "summary": "Dent repair shop inspected hail dents",
+      "source": "art-5409a5ca154b5387a1a057f12b674f46",
+      "artifact_date": null,
+      "source_excerpt": "Inspection date: May 11, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-5409a5ca154b5387a1a057f12b674f46",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_6-07",
+      "event_date": "2026-05-11",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "estimate",
+      "summary": "Dent repair estimate of $1,486.00 prepared",
+      "source": "art-5409a5ca154b5387a1a057f12b674f46",
+      "artifact_date": null,
+      "source_excerpt": "Estimate prepared May 11, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-5409a5ca154b5387a1a057f12b674f46",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_6-08",
+      "event_date": "2026-05-12",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Dent repair estimate approved",
+      "source": "art-3566dd96c66a517789c0f910e795becf",
+      "artifact_date": null,
+      "source_excerpt": "PDR estimate reviewed and approved on May 12, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-3566dd96c66a517789c0f910e795becf",
+          "artifact_date": null,
+          "excerpt": "PDR estimate reviewed and approved on May 12, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_6-09",
+      "event_date": "2026-05-14",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "repair",
+      "summary": "Hood and roof dent repairs completed",
+      "source": "art-b46e6621d666533c9e5d4c73bf58548d",
+      "artifact_date": null,
+      "source_excerpt": "Northside Paintless Dent Repair completed hood and roof repairs on May 14, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-b46e6621d666533c9e5d4c73bf58548d",
+          "artifact_date": null,
+          "excerpt": "Northside Paintless Dent Repair completed hood and roof repairs on May 14, 2026."
+        },
+        {
+          "artifact_id": "art-3566dd96c66a517789c0f910e795becf",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_6-10",
+      "event_date": "2026-05-14",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "other",
+      "summary": "Vehicle returned to insured",
+      "source": "art-b46e6621d666533c9e5d4c73bf58548d",
+      "artifact_date": null,
+      "source_excerpt": "Vehicle returned May 14, 2026",
+      "evidence": [
+        {
+          "artifact_id": "art-b46e6621d666533c9e5d4c73bf58548d",
+          "artifact_date": null,
+          "excerpt": "Vehicle returned May 14, 2026"
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_6-11",
+      "event_date": "2026-05-15",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "Dent repair payment of $1,486.00 issued",
+      "source": "art-b46e6621d666533c9e5d4c73bf58548d",
+      "artifact_date": null,
+      "source_excerpt": "The insurer issued payment of $1,486.00 for paintless dent repair on May 15, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-b46e6621d666533c9e5d4c73bf58548d",
+          "artifact_date": null,
+          "excerpt": "The insurer issued payment of $1,486.00 for paintless dent repair on May 15, 2026."
+        },
+        {
+          "artifact_id": "art-3566dd96c66a517789c0f910e795becf",
+          "artifact_date": null,
+          "excerpt": null
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_6-12",
+      "event_date": "2026-05-15",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "payment",
+      "summary": "Glass invoice of $684.20 paid to ClearView",
+      "source": "art-b46e6621d666533c9e5d4c73bf58548d",
+      "artifact_date": null,
+      "source_excerpt": "was paid directly to ClearView Mobile Glass on May 15, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-b46e6621d666533c9e5d4c73bf58548d",
+          "artifact_date": null,
+          "excerpt": "was paid directly to ClearView Mobile Glass on May 15, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "auto_claim_6-13",
+      "event_date": "2026-05-15",
+      "date_precision": "day",
+      "date_basis": "explicit",
+      "date_text": null,
+      "event_type": "decision",
+      "summary": "Claim closed",
+      "source": "art-b46e6621d666533c9e5d4c73bf58548d",
+      "artifact_date": null,
+      "source_excerpt": "Claim status was changed to closed on May 15, 2026.",
+      "evidence": [
+        {
+          "artifact_id": "art-b46e6621d666533c9e5d4c73bf58548d",
+          "artifact_date": null,
+          "excerpt": "Claim status was changed to closed on May 15, 2026."
+        }
+      ],
+      "amounts": null,
+      "flags": [],
+      "conflicts": []
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+/* Streamlit has no props for these, so some rules target its data-testid selectors.
+   Re-check them after a Streamlit upgrade. */
+:root {
+    --muted: rgba(227, 227, 227, 0.62);
+    --faint: rgba(227, 227, 227, 0.10);
+    --line: rgba(227, 227, 227, 0.14);
+    --warn: #e3a65c;
+    --ok: #8cc47a;
+}
+[data-testid="stSidebar"] { background-color: #17181a; min-width: 360px; }
+/* collapsed: Streamlit only slides the sidebar 300px left, so the min-width above left a 60px strip
+   on screen. Take its width away and hide it fully; the » button in the header opens it again. */
+[data-testid="stSidebar"][data-collapsed="true"] { min-width: 0 !important; width: 0 !important;
+                                                   visibility: hidden; border: 0 !important; }
+div[data-testid="stFileUploaderDropzone"] { min-height: 140px; }
+/* use the whole screen width, so more of the timeline and its picture fits on screen */
+.block-container, [data-testid="stMainBlockContainer"] {
+    padding-top: 4rem; padding-left: 2.5rem; padding-right: 2.5rem; max-width: 100%; }
+
+.eyebrow { color: var(--muted); font-size: 0.78rem; letter-spacing: 0.08em;
+           text-transform: uppercase; margin-bottom: 0.2rem; }
+.page-title { font-size: 2.1rem; font-weight: 700; line-height: 1.15; margin: 0 0 1rem 0;
+              overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem;
+         margin-bottom: 0.9rem; }
+.stat { border: 1px solid var(--line); border-radius: 10px; padding: 0.7rem 0.9rem; }
+.stat-label { color: var(--muted); font-size: 0.75rem; text-transform: uppercase;
+              letter-spacing: 0.06em; }
+.stat-value { font-size: 1.35rem; font-weight: 650; margin-top: 0.15rem; }
+.stat-sub { color: var(--muted); font-size: 0.8rem; margin-top: 0.1rem;
+            overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tone-ok { color: var(--ok); }
+.tone-warn { color: var(--warn); }
+.tone-muted { color: var(--muted); }
+.tone-bad { color: #e0787a; }
+
+.mode { display: inline-block; font-size: 0.82rem; color: var(--muted);
+        border: 1px solid var(--line); border-radius: 999px; padding: 0.15rem 0.7rem;
+        margin-bottom: 0.4rem; }
+.mode b { color: #e3e3e3; font-weight: 600; }
+
+.day { display: flex; align-items: baseline; gap: 0.6rem; margin: 1.4rem 0 0.5rem 0;
+       padding-bottom: 0.35rem; border-bottom: 1px solid var(--line); }
+.day-name { font-size: 1.05rem; font-weight: 650; }
+.day-count { color: var(--muted); font-size: 0.82rem; }
+
+.event-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem;
+              margin-bottom: 0.35rem; }
+.pill { font-size: 0.74rem; font-weight: 650; letter-spacing: 0.03em; text-transform: uppercase;
+        padding: 0.1rem 0.55rem; border-radius: 999px; color: var(--c);
+        background: color-mix(in srgb, var(--c) 14%, transparent);
+        border: 1px solid color-mix(in srgb, var(--c) 40%, transparent); }
+.chip { font-size: 0.74rem; padding: 0.08rem 0.5rem; border-radius: 6px;
+        color: var(--muted); border: 1px solid var(--line); }
+.chip.warn { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 45%, transparent); }
+.event-summary { font-size: 1rem; line-height: 1.5; margin-bottom: 0.3rem; }
+.event-meta { color: var(--muted); font-size: 0.84rem; line-height: 1.5; }
+.event-meta b { color: #e3e3e3; font-weight: 600; }
+.conflict { color: var(--warn); font-size: 0.84rem; margin-top: 0.25rem; }
+
+.evidence-source { font-size: 0.86rem; margin-bottom: 0.35rem; }
+.evidence-source span { color: var(--muted); }
+.evidence-text { white-space: pre-wrap; font-size: 0.86rem; line-height: 1.55;
+                 background: var(--faint); border-radius: 8px; padding: 0.7rem 0.85rem;
+                 max-height: 420px; overflow-y: auto; }
+.evidence-mark { background: rgba(227, 166, 92, 0.30); color: #fff; border-radius: 3px;
+                 padding: 0 1px; box-shadow: inset 0 -2px 0 rgba(227, 166, 92, 0.85); }
+.evidence-quote { border-left: 3px solid var(--line); padding: 0.2rem 0 0.2rem 0.8rem;
+                  font-size: 0.86rem; white-space: pre-wrap; }
+.result-count { color: var(--muted); font-size: 0.9rem; padding-top: 0.45rem; }
+
+.card-title { font-size: 1.05rem; font-weight: 650; margin-bottom: 0.15rem;
+              overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.card-meta { color: var(--muted); font-size: 0.85rem; line-height: 1.5; }
+
+/* tags explain themselves on hover (title attribute) */
+.pill[title], .chip[title] { cursor: help; }
+
+/* "Picture" view: a horizontal timeline. Cards are <details>, so a click opens them with no script */
+.pic-hint { color: var(--muted); font-size: 0.84rem; margin: 0 0 0.6rem 0.1rem; }
+.pic-red { color: #e0787a; }
+.pic-scroller { overflow-x: auto; padding-bottom: 0.5rem; }
+.pic-track { position: relative; display: flex; align-items: flex-start; gap: 1.1rem;
+             padding: 0 0.8rem; width: max-content; min-width: 100%; }
+.pic-track::before { content: ""; position: absolute; left: 0; right: 0; top: 2.95rem; height: 2px;
+                     background: rgba(227, 227, 227, 0.22); }
+.pic-day { position: relative; flex: 0 0 auto; width: 13.5rem; transition: width 0.15s; }
+.pic-day:has(details[open]) { width: 22rem; }
+.pic-label { height: 2.25rem; font-weight: 650; font-size: 0.82rem; white-space: nowrap; }
+.pic-label small { display: block; font-weight: 400; color: var(--muted); font-size: 0.72rem; }
+.pic-dot { position: relative; z-index: 1; width: 1rem; height: 1rem; border-radius: 50%; margin: 0.2rem 0 0.9rem 0.25rem;
+           background: #3a3d42; border: 2px solid rgba(227, 227, 227, 0.35); }
+.pic-day.problem .pic-dot { background: #e0787a; border-color: #e0787a; box-shadow: 0 0 0 4px rgba(224, 120, 122, 0.2); }
+.pic-day.undated .pic-dot { border-style: dashed; }
+.pic-card { border: 1px solid rgba(227, 227, 227, 0.16); border-radius: 10px; padding: 0.5rem 0.65rem;
+            margin-bottom: 0.5rem; background: rgba(255, 255, 255, 0.02); }
+.pic-card:hover { border-color: rgba(227, 227, 227, 0.38); background: rgba(255, 255, 255, 0.05); }
+.pic-card.problem { border-color: rgba(224, 120, 122, 0.75); background: rgba(224, 120, 122, 0.10); }
+.pic-card summary { list-style: none; cursor: pointer; }
+.pic-card summary::-webkit-details-marker { display: none; }
+.pic-warn { float: right; color: #e0787a; font-size: 0.75rem; font-weight: 700; }
+.pic-summary { font-size: 0.86rem; line-height: 1.4; margin-top: 0.3rem; display: -webkit-box;
+               -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.pic-card[open] .pic-summary { -webkit-line-clamp: unset; display: block; }
+.pic-more { margin-top: 0.5rem; border-top: 1px solid var(--line); padding-top: 0.45rem; font-size: 0.8rem; }
+.pic-row { margin-bottom: 0.4rem; line-height: 1.45; }
+.pic-key { display: block; color: var(--muted); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.pic-chips { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.15rem; }
+.pic-issues { margin: 0.1rem 0 0 1rem; padding: 0; color: #e0787a; }
+.pic-quote { border-left: 2px solid var(--line); padding: 0.15rem 0 0.15rem 0.5rem; margin-top: 0.25rem; }
+.pic-quote div { color: rgba(227, 227, 227, 0.82); white-space: pre-wrap; }
+.pic-empty { color: var(--muted); font-size: 0.9rem; }
+
+/* TL monogram (replaces the old photo logo) */
+.logo { display: grid; place-items: center; border-radius: 10px; background: #e3e3e3; color: #111214 !important;
+        font-weight: 800; letter-spacing: -0.02em; text-decoration: none !important; line-height: 1; }
+.logo:hover { background: #ffffff; }
+/* the Auto-Owners logo image: no box behind it in any theme (the theme files colour .logo) */
+.logo.logo-img, .logo.logo-img:hover { background: transparent !important; border-radius: 50%; overflow: hidden; }
+.logo.logo-img img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.logo.logo-img:hover img { filter: brightness(1.08); }
+
+/* Evidence tab: one event next to its whole source */
+.spot-summary { font-size: 1.15rem; font-weight: 600; line-height: 1.45; margin: 0.2rem 0 0.4rem 0; }
+.source-reader { max-height: 640px; }
+
+/* document viewer (#46): where each PDF page starts */
+.page-break { margin: 1rem 0 0.4rem; padding-top: 0.4rem; border-top: 1px dashed var(--line);
+              color: var(--muted); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; }
+/* legend (#44): every tag in text, reachable with the keyboard */
+.legend dt { margin-top: 0.7rem; font-weight: 700; font-size: 0.8rem; text-transform: uppercase;
+             letter-spacing: 0.05em; color: var(--muted); }
+.legend dd { margin: 0.2rem 0 0.2rem 0; font-size: 0.86rem; line-height: 1.45; }
+/* reviewer decisions (#49) */
+.chip.decision { color: var(--muted); }
+.chip.decision-confirmed { border-color: var(--ok); color: var(--ok); }
+.chip.decision-edited { border-color: #7aaee8; color: #7aaee8; }
+.chip.decision-rejected { border-color: #e0787a; color: #e0787a; }
+.rejected-text { opacity: 0.7; }
+.model-said { color: var(--muted); font-size: 0.82rem; margin-top: 0.25rem; }
+.qa-row { border-top: 1px solid var(--line); padding: 0.5rem 0; font-size: 0.9rem; }
+
+/* document names link to the whole document (opens in a new tab) */
+a.doc-link { color: inherit !important; text-decoration: underline; text-decoration-style: dotted;
+             text-underline-offset: 3px; }
+a.doc-link:hover { text-decoration-style: solid; }
+.document-page { max-height: none; font-size: 0.95rem; line-height: 1.65; }
