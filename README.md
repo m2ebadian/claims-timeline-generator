@@ -9,6 +9,12 @@ Built as an **MSU AI Club × Auto-Owners proof of concept**. This is Mehrshad Ba
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
+## Showcase awards
+
+Our team received **Most Technical** and **Best Use of AI** at the MSU AI Club showcase, earning **$500** for the project.
+
+<img src="docs/assets/awards/most-technical-best-use-of-ai.png" alt="Original certificates recognizing the Auto-Owners project for Most Technical and Best Use of AI" width="780">
+
 ## What it does
 
 A claim can span reports, emails, estimates, invoices, and scanned documents. The application extracts events from those files, assembles a chronological timeline, and keeps the source passages available for review.
@@ -26,6 +32,52 @@ A claim can span reports, emails, estimates, invoices, and scanned documents. Th
 I worked on multi-format ingestion and FastAPI integration; UUID-based document identity and validation; evidence grounding, date handling, duplicate policies, confidence scoring and timeline/report output; LlamaIndex and Pinecone retrieval; passage validation and indexing freshness; targeted contradiction and unconfirmed-assignment rules; and Docker/Azure deployment with GitHub Actions.
 
 These contributions build on the team's shared schemas, extraction, prompt engineering, OCR integration, datasets, evaluation, and UI work. See [Credits](CREDITS.md) for attribution and snapshot provenance.
+
+## Application walkthrough
+
+Screenshots from the Azure-deployed proof of concept using synthetic claim documents.
+
+### Visual claims timeline
+
+Chronological event cards group the loss, inspections, estimates, repairs, and decisions by date.
+
+![Visual claims timeline](docs/assets/screenshots/01-visual-timeline.jpg)
+
+<details>
+<summary><strong>Source evidence and merged accounts</strong></summary>
+
+Expand an event to inspect highlighted passages from its supporting documents. Merged events retain multiple evidence links for comparison and review.
+
+![Source evidence and merged accounts](docs/assets/screenshots/02-source-evidence.jpg)
+
+</details>
+
+<details>
+<summary><strong>RAG-powered case Q&A</strong></summary>
+
+Ask natural-language questions using LlamaIndex and Pinecone retrieval. Answers draw from the case's documents and pass a verbatim source-quote check before display.
+
+![RAG-powered case question answering](docs/assets/screenshots/03-rag-case-qa.jpg)
+
+</details>
+
+<details>
+<summary><strong>Claim review dashboard</strong></summary>
+
+Inspect document and event counts, processing status, and run costs. Filter the timeline by type, source, flags, or confidence and record reviewer decisions.
+
+![Claim review dashboard](docs/assets/screenshots/04-claim-review-dashboard.jpg)
+
+</details>
+
+<details>
+<summary><strong>Case workspace</strong></summary>
+
+Create a claim or reopen a saved run from a searchable workspace showing source counts, extracted events, and review indicators.
+
+![Case management workspace](docs/assets/screenshots/05-case-workspace.jpg)
+
+</details>
 
 ## Architecture
 
